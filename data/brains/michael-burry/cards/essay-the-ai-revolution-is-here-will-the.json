@@ -1,0 +1,39 @@
+{
+  "id": "essay-the-ai-revolution-is-here-will-the",
+  "title": "How Burry argues the AI capex boom is a ROIC, depreciation and FOMO problem",
+  "summary": "In a Google-doc debate with Jack Clark and Dwarkesh Patel, Burry argues AI spending is faith-based and bounded by GDP-sized pies. He stresses ROIC trends, stock comp, short asset lives, and construction-in-progress accounting. Durable competitive advantage, not technology, decides who captures value.",
+  "principles": [
+    {
+      "text": "Economies have arithmetically constrained pies; AI revenue must come from real customer spending that grows at GDP rates.",
+      "quote": "Economies don’t have magically expanding pies. They have arithmetically constrained pies. Nothing fancy."
+    },
+    {
+      "text": "Compare infrastructure spend to end-user revenue; capex with no numbers that work is faith and FOMO.",
+      "quote": "The capital expenditure spending cycle is faith-based and FOMO-based. No one is pointing to numbers that work. Yet."
+    },
+    {
+      "text": "Track stock-based compensation's true cost; it can erase much of reported profit and flatter productivity and margins.",
+      "quote": "At Nvidia, I calculated that roughly half of its profit is eliminated by compensation linked to stock that transferred value to those employees."
+    },
+    {
+      "text": "ROIC and its trend predict long-term market outcomes; heavy capex turns high-ROIC software firms into low-ROIC hardware firms.",
+      "quote": "Nothing predicts long-term trends in the markets like the direction of ROIC—up or down, and at what speed."
+    },
+    {
+      "text": "Read accounting closely: short-lived chips argue for faster depreciation, and construction in progress can hide stranded assets.",
+      "quote": "Capital equipment not yet “placed into service” does not start depreciating or counting against income. And it can be there forever."
+    },
+    {
+      "text": "Value accrues only to durable competitive advantage; if rivals spend equally, only customers benefit (Buffett's escalator).",
+      "quote": "value accrues, historically, in all industries, to those with a durable competitive advantage manifesting as either pricing power or an untouchable cost or distribution advantage."
+    }
+  ],
+  "topics": [
+    "bubbles",
+    "accounting",
+    "valuation",
+    "ai"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

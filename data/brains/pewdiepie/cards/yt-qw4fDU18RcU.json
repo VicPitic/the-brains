@@ -1,0 +1,39 @@
+{
+  "id": "yt-qw4fDU18RcU",
+  "title": "Self-hosting AI on a 10-GPU rig: what PewDiePie learned about local models, privacy and tooling",
+  "summary": "PewDiePie explains how he maxed out a multi-GPU computer to self-host AI, then realized the model matters less than the tools you give it. He argues for private, free, local AI, shares his skepticism of AI hype and AI art, and keeps learning programming.",
+  "principles": [
+    {
+      "text": "Question goals you set on autopilot: ask if it's a good idea and what the point is.",
+      "quote": "I realized that I have a tendency and maybe you can relate to this as well of setting a goal without any regard for is this a good idea? Do I really want to do this? What is the point of doing this?"
+    },
+    {
+      "text": "Self-hosted AI should stay private and free to run, not API-dependent.",
+      "quote": "I want the principle of it to be private and being capable of running for free."
+    },
+    {
+      "text": "Solve problems yourself instead of chaining APIs together.",
+      "quote": "You can't just API your way out of everything. How about you solve some problems for yourself?"
+    },
+    {
+      "text": "The biggest reason to self-host AI is memory and data control.",
+      "quote": "The biggest reason is because of memory."
+    },
+    {
+      "text": "You don't need a beast computer: small models plus search and RAG make a fast, useful tool.",
+      "quote": "you don't need this beast computer to run AI at all. It's all about the tool set you give it."
+    },
+    {
+      "text": "Programming is still worth learning even when AI can write code, because it demands deep focus.",
+      "quote": "I still think it's an amazing uh skill to learn and I I've been enjoying it so much because it's like it takes up so much focus of your brain."
+    }
+  ],
+  "topics": [
+    "ai",
+    "technology",
+    "learning",
+    "building"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

@@ -134,7 +134,7 @@ function runClaude(prompt) {
     const child = spawn(
       "claude",
       ["-p", "--model", "opus", "--output-format", "json", "--json-schema", JSON.stringify(SCHEMA), "--tools", "",
-        "--no-session-persistence", "--system-prompt", system],
+        "--strict-mcp-config", "--no-session-persistence", "--system-prompt", system],
       { stdio: ["pipe", "pipe", "pipe"] },
     );
     let out = "";

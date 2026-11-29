@@ -1,0 +1,622 @@
+{
+  "slug": "michael-burry",
+  "fetchedAt": "2026-11-17T13:09:00.452Z",
+  "sources": [
+    {
+      "id": "yt-nsE13fvjz18",
+      "type": "youtube",
+      "title": "Michael Burry Speaks | Against the Rules with Michael Lewis",
+      "url": "https://www.youtube.com/watch?v=nsE13fvjz18",
+      "publishedAt": "2025-12-02",
+      "outlet": "Michael Lewis",
+      "durationSec": 2183,
+      "views": 181280,
+      "topics": [
+        "investing",
+        "bubbles",
+        "shorting",
+        "psychology"
+      ]
+    },
+    {
+      "id": "yt-1CLhqjOzoyE",
+      "type": "youtube",
+      "title": "Dr. Michael J. Burry at UCLA Economics Commencement 2012",
+      "url": "https://www.youtube.com/watch?v=1CLhqjOzoyE",
+      "publishedAt": "2012-06-20",
+      "outlet": "UCLA",
+      "durationSec": 1299,
+      "views": 927830,
+      "topics": [
+        "bubbles",
+        "macro",
+        "psychology",
+        "research"
+      ]
+    },
+    {
+      "id": "yt-2sWhvOaavTQ",
+      "type": "youtube",
+      "title": "Burry Discusses Investing in Farmland, Real Estate, Gold (Bloomberg, 2010)",
+      "url": "https://www.youtube.com/watch?v=2sWhvOaavTQ",
+      "publishedAt": "2010-09-07",
+      "outlet": "Bloomberg Originals",
+      "durationSec": 228,
+      "views": 665749,
+      "topics": [
+        "investing",
+        "macro",
+        "risk",
+        "markets"
+      ]
+    },
+    {
+      "id": "yt-bOP4Pt9jEXs",
+      "type": "youtube",
+      "title": "Burry Says No One's Accepting Blame for Financial Crisis (Bloomberg, 2010)",
+      "url": "https://www.youtube.com/watch?v=bOP4Pt9jEXs",
+      "publishedAt": "2010-09-07",
+      "outlet": "Bloomberg Originals",
+      "durationSec": 177,
+      "views": 388535,
+      "topics": [
+        "bubbles",
+        "macro",
+        "risk",
+        "markets"
+      ]
+    },
+    {
+      "id": "essay-04burry-html",
+      "type": "essay",
+      "title": "I Saw the Crisis Coming. Why Didn't the Fed?",
+      "url": "https://www.nytimes.com/2010/04/04/opinion/04burry.html",
+      "publishedAt": "2010-04-03",
+      "outlet": "www.nytimes.com",
+      "topics": [
+        "bubbles",
+        "research",
+        "macro",
+        "risk"
+      ]
+    },
+    {
+      "id": "essay-michael-burry-transcript",
+      "type": "essay",
+      "title": "Missteps to Mayhem: Inside the Doomsday Machine with the Outsider Who Predicted and Profited from America's Financial Armageddon (Vanderbilt talk transcript)",
+      "url": "https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript/",
+      "publishedAt": "2011-04-05",
+      "outlet": "news.vanderbilt.edu",
+      "topics": [
+        "bubbles",
+        "shorting",
+        "research",
+        "macro"
+      ]
+    },
+    {
+      "id": "essay-big-short-genius-says-another-crisis-is-coming-html",
+      "type": "essay",
+      "title": "Michael Burry email Q&A with New York Magazine: another financial crisis is looming",
+      "url": "https://nymag.com/intelligencer/2015/12/big-short-genius-says-another-crisis-is-coming.html",
+      "publishedAt": "2015-12-28",
+      "outlet": "nymag.com",
+      "topics": [
+        "macro",
+        "risk",
+        "investing",
+        "psychology"
+      ]
+    },
+    {
+      "id": "essay-the-ai-revolution-is-here-will-the",
+      "type": "essay",
+      "title": "The AI revolution is here. Will the economy survive the transition? (Burry, Jack Clark and Dwarkesh Patel written debate)",
+      "url": "https://post.substack.com/p/the-ai-revolution-is-here-will-the",
+      "publishedAt": "2026-01-09",
+      "outlet": "post.substack.com",
+      "topics": [
+        "ai",
+        "bubbles",
+        "accounting",
+        "valuation"
+      ]
+    },
+    {
+      "id": "essay-foundations-my-summer-of-1994",
+      "type": "essay",
+      "title": "Foundations: My Summer of 1994, a history lesson at the American Hospital Association",
+      "url": "https://michaeljburry.substack.com/p/foundations-my-summer-of-1994",
+      "publishedAt": "2026-01-01",
+      "outlet": "michaeljburry.substack.com",
+      "topics": [
+        "research",
+        "investing",
+        "psychology",
+        "markets"
+      ]
+    },
+    {
+      "id": "x-2122322051440447848",
+      "type": "x_post",
+      "title": "in late 2025 (Q3 of FY2026), NVIDIA moved from counting revenue by billing or invoicing lo",
+      "url": "https://x.com/michaeljburry/status/2122322051440447848",
+      "publishedAt": "2026-11-16",
+      "outlet": "X",
+      "views": 131127,
+      "likes": 611,
+      "topics": [
+        "accounting",
+        "research",
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1984067754270319052",
+      "type": "x_post",
+      "title": "Sometimes, we see bubbles. Sometimes, there is something to do about it. Sometimes, the on",
+      "url": "https://x.com/michaeljburry/status/1984067754270319052",
+      "publishedAt": "2025-10-31",
+      "outlet": "X",
+      "views": 15365587,
+      "likes": 44805,
+      "topics": [
+        "bubbles",
+        "psychology",
+        "investing"
+      ]
+    },
+    {
+      "id": "x-1987918650104283372",
+      "type": "x_post",
+      "title": "Understating depreciation by extending useful life of assets artificially boosts earnings ",
+      "url": "https://x.com/michaeljburry/status/1987918650104283372",
+      "publishedAt": "2025-11-10",
+      "outlet": "X",
+      "views": 5603893,
+      "likes": 15874,
+      "topics": [
+        "accounting",
+        "bubbles",
+        "ai",
+        "valuation"
+      ]
+    },
+    {
+      "id": "x-1988778952299802818",
+      "type": "x_post",
+      "title": "So, I bought 50,000 of these things for $1.84. Each of those things is 100 doodads. So I s",
+      "url": "https://x.com/michaeljburry/status/1988778952299802818",
+      "publishedAt": "2025-11-13",
+      "outlet": "X",
+      "views": 8234683,
+      "likes": 14228,
+      "topics": [
+        "shorting",
+        "risk",
+        "research"
+      ]
+    },
+    {
+      "id": "x-1987685417890799877",
+      "type": "x_post",
+      "title": "Doesn’t surprise me one bit that Alex Karp and his “ontology” @PalantirTech cannot crack a",
+      "url": "https://x.com/michaeljburry/status/1987685417890799877",
+      "publishedAt": "2025-11-10",
+      "outlet": "X",
+      "views": 1733786,
+      "likes": 6172,
+      "topics": [
+        "research",
+        "psychology"
+      ]
+    },
+    {
+      "id": "essay-scion-2000-annual-letter",
+      "type": "essay",
+      "title": "Scion Value Fund 2000 annual letter: margin of safety, ignoring benchmarks and volatility",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-01-08",
+      "outlet": "Scion Capital",
+      "topics": [
+        "value-investing",
+        "risk",
+        "investing",
+        "psychology"
+      ]
+    },
+    {
+      "id": "essay-scion-2001-q1-letter",
+      "type": "essay",
+      "title": "Scion Value Fund Q1 2001 letter: where the value isn't, stock option costs and risk vs volatility",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-04-03",
+      "outlet": "Scion Capital",
+      "topics": [
+        "value-investing",
+        "accounting",
+        "valuation",
+        "risk"
+      ]
+    },
+    {
+      "id": "essay-scion-2001-q2-letter",
+      "type": "essay",
+      "title": "Scion Value Fund Q2 2001 letter: why quarters don't measure skill, hedging and options accounting",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-07-03",
+      "outlet": "Scion Capital",
+      "topics": [
+        "value-investing",
+        "accounting",
+        "risk",
+        "research"
+      ]
+    },
+    {
+      "id": "essay-scion-2001-q3-letter",
+      "type": "essay",
+      "title": "Scion Value Fund Q3 2001 letter: external shocks, \"ick\" investing and buying after September 11",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-10-02",
+      "outlet": "Scion Capital",
+      "topics": [
+        "value-investing",
+        "risk",
+        "psychology",
+        "markets"
+      ]
+    },
+    {
+      "id": "essay-scion-2001-annual-letter",
+      "type": "essay",
+      "title": "Scion Value Fund 2001 annual letter: buying below private-market value, short selling and the long view",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2002-01-06",
+      "outlet": "Scion Capital",
+      "topics": [
+        "value-investing",
+        "shorting",
+        "valuation",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "essay-scion-2006-q3-letter",
+      "type": "essay",
+      "title": "Scion Capital Q3 2006 letter: holding the subprime short through losses, counterparty marks and index puts",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-10-05",
+      "outlet": "Scion Capital",
+      "topics": [
+        "shorting",
+        "risk",
+        "bubbles",
+        "macro"
+      ]
+    },
+    {
+      "id": "essay-scion-2006-subprime-primer",
+      "type": "essay",
+      "title": "A Primer on Scion Capital's Subprime Mortgage Short (November 2006)",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-11-07",
+      "outlet": "Scion Capital",
+      "topics": [
+        "shorting",
+        "research",
+        "bubbles",
+        "risk"
+      ]
+    },
+    {
+      "id": "essay-scion-2006-rmbs-cds-side-pockets-qa",
+      "type": "essay",
+      "title": "RMBS CDS & Side Pockets: Burry answers investor questions on the subprime short (November 2006)",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-11-07",
+      "outlet": "Scion Capital",
+      "topics": [
+        "shorting",
+        "risk",
+        "research",
+        "markets"
+      ]
+    },
+    {
+      "id": "essay-scion-2008-q1-letter",
+      "type": "essay",
+      "title": "Scion Capital Q1 2008 letter: black swans are predictable if you do the work, leverage and commodities",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2008-04-01",
+      "outlet": "Scion Capital",
+      "topics": [
+        "macro",
+        "risk",
+        "bubbles",
+        "research"
+      ]
+    },
+    {
+      "id": "essay-fcic-interview-part-1",
+      "type": "essay",
+      "title": "FCIC staff interview with Michael Burry, part 1: building the subprime short, counterparties, marks and collateral",
+      "url": "https://fcic.law.stanford.edu/interviews/view/14",
+      "publishedAt": "2010-05-18",
+      "outlet": "Financial Crisis Inquiry Commission",
+      "topics": [
+        "shorting",
+        "research",
+        "risk",
+        "markets"
+      ]
+    },
+    {
+      "id": "essay-fcic-interview-part-2",
+      "type": "essay",
+      "title": "FCIC staff interview with Michael Burry, part 2: causes of the crisis, derivatives, AIG, transparency and regulation",
+      "url": "https://fcic.law.stanford.edu/interviews/view/14",
+      "publishedAt": "2010-05-18",
+      "outlet": "Financial Crisis Inquiry Commission",
+      "topics": [
+        "bubbles",
+        "macro",
+        "risk",
+        "shorting"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2000-part-1",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (Aug 2000), part 1: Burry's value strategy plus Senior Housing, Paccar, Caterpillar and Clayton Homes",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-01",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2000-part-2",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (Aug 2000), part 2: Carnival, Huttig, Axent, Pixar and Deswell stock analyses",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-07",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "accounting"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-1",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (Mar 2001), part 1: net-nets, GTSI, ValueClick, Spherion and cash-flow corrections",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-03-09",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "accounting",
+        "research"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-2",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (Apr 2001), part 2: shorting Cisco, Intel and Krispy Kreme, option accounting tricks",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-04-02",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "shorting",
+        "accounting",
+        "valuation",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-3",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (May-Aug 2001), part 3: Wellsford, American Physicians, IBP, Grubb & Ellis and Mesaba",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-05-23",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "risk"
+      ]
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-2002",
+      "type": "essay",
+      "title": "MSN Money Strategy Lab (Dec 2001-Feb 2002): worry about your stocks not indexes, Magma short, Elan and Bachoco",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-12-03",
+      "outlet": "MSN Money Strategy Lab",
+      "topics": [
+        "value-investing",
+        "shorting",
+        "risk",
+        "psychology"
+      ]
+    },
+    {
+      "id": "essay-vic-writeups-part-1",
+      "type": "essay",
+      "title": "Burry's Value Investors Club write-ups, part 1: GTSI, Huttig Building Products, Industrias Bachoco and Pillowtex",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-27",
+      "outlet": "Value Investors Club",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-vic-writeups-part-2",
+      "type": "essay",
+      "title": "Burry's Value Investors Club write-ups, part 2: Quipp, ValueClick and Wellsford Real Properties",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-11-06",
+      "outlet": "Value Investors Club",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-scion-letters-to-gamestop-2019",
+      "type": "essay",
+      "title": "Scion Asset Management letters to the GameStop board (Aug 2019): finish the buyback now, fix the board",
+      "url": "https://www.newsecurityanalysis.com/Control2023/ewExternalFiles/SCION-LettersTo-GME.pdf",
+      "publishedAt": "2019-08-16",
+      "outlet": "Scion Asset Management",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "leadership",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-1",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Dec 1996 to Apr 1997",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=588777",
+      "publishedAt": "1996-12-26",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-2",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Apr 1997 to Dec 1997",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=1257449",
+      "publishedAt": "1997-04-24",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-3",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Dec 1997 to Mar 1998",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=2973104",
+      "publishedAt": "1997-12-15",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-4",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Mar 1998 to Jun 1998",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=3616933",
+      "publishedAt": "1998-03-05",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-5",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Jul 1998 to Jan 1999",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=5124296",
+      "publishedAt": "1998-07-07",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-6",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Jan 1999 to Apr 1999",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=7290193",
+      "publishedAt": "1999-01-14",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-7",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Apr 1999 to Jul 1999",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=9039971",
+      "publishedAt": "1999-04-20",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-8",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Jul 1999 to Dec 1999",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=10398827",
+      "publishedAt": "1999-07-06",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-9",
+      "type": "essay",
+      "title": "Burry's Silicon Investor \"Value Investing\" thread posts, Dec 1999 to Aug 2000",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=12244966",
+      "publishedAt": "1999-12-10",
+      "outlet": "Silicon Investor",
+      "topics": [
+        "value-investing",
+        "valuation",
+        "research",
+        "investing"
+      ]
+    }
+  ],
+  "failures": []
+}

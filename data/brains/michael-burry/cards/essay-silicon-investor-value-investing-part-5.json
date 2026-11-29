@@ -1,0 +1,39 @@
+{
+  "id": "essay-silicon-investor-value-investing-part-5",
+  "title": "How Burry practiced Graham value investing in 1998: margin of safety, USEC, and shorting Amazon",
+  "summary": "Young Burry's Silicon Investor posts from 1998 show him adjusting book value asset by asset, defining margin of safety, buying despised stocks, and taking painful losses. He also shorts Amazon as a bad business and says he's been a permabear since mid-1997. They show his early research habits and the psychology of standing alone.",
+  "principles": [
+    {
+      "text": "Build a margin of safety by restating every asset line by line, then confirm the business won't be liquidated.",
+      "quote": "the rest comes from time-consuming research that confirms liquidation won't occur and that the business should be valued much higher for one reason or another"
+    },
+    {
+      "text": "Liquidation value is only one component of safety; value stocks often sell near it because they are poor businesses.",
+      "quote": "Even on value stocks, the liquidation value is often a fraction of the price paid. In a liquidation, even value investors lose a large part of their collective shirt."
+    },
+    {
+      "text": "The hard discipline is waiting for virtually nil downside, not buying when the story still offers hope.",
+      "quote": "we buy value stocks when they are still in the \"small\" or \"medium\" downside risk category, i.e. the story still offers some hope, and see the stock get halved."
+    },
+    {
+      "text": "Graham-style value means selling at fair value; holding a cheap stock through a 50% fall wrecks returns.",
+      "quote": "Value in the Graham sense means buying undervalued and awaiting fair value. If you get to fair value in a few months, then take it"
+    },
+    {
+      "text": "Short a bad business whose economics are priced as great: price-only competition, losses growing with sales, no barriers.",
+      "quote": "Amazon.com's sole benefit is is its low prices, and hey, an industry that competes on price only..."
+    },
+    {
+      "text": "Avoid shorting companies that have shown they can profit; short only those with no profit model.",
+      "quote": "I would never short an internet company that has shown it can profit at all."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "valuation",
+    "psychology",
+    "shorting"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 1,
+  "slug": "mrbeast",
+  "name": "MrBeast",
+  "shortName": "MrBeast",
+  "tagline": "Founder of Beast Industries and creator of the largest YouTube channel",
+  "role": "YouTuber & Founder",
+  "company": "Beast Industries",
+  "categories": [
+    "marketers",
+    "ceos",
+    "operators"
+  ],
+  "quote": {
+    "text": "stop studying the algorithm and start studying human psychology and you'll crush it",
+    "sourceId": "yt-WGrk7Mzm4uo"
+  },
+  "topics": [
+    {
+      "id": "ideas-and-originality",
+      "label": "Ideas and originality",
+      "summary": "Why the idea beats effort, purple cow concepts, and brainstorming systems like random words.",
+      "sampleQuestion": "How do I come up with video ideas that actually get views?",
+      "sourceIds": [
+        "yt-cLRLEnPaJLM",
+        "yt-jOP0VDb2rAg",
+        "yt-sHaJFMbgxu4",
+        "yt-FjrJ2DJN_pA",
+        "yt-2VYqpgU6vS8",
+        "yt-SN5Ipf1YUXs",
+        "yt-SOq05_6w0ig",
+        "yt-hwGsbLKxit4"
+      ]
+    },
+    {
+      "id": "titles-and-thumbnails",
+      "label": "Titles and thumbnails",
+      "summary": "Sketching packaging before filming, simple thumbnails, testing variations, and paying off the title.",
+      "sampleQuestion": "What makes a thumbnail and title get clicked?",
+      "sourceIds": [
+        "yt-fiwxm66BeGo",
+        "yt-WGrk7Mzm4uo",
+        "yt-4FRYox-sPP8",
+        "yt-IXEewFEDieU",
+        "yt-Z3_PwvvfxIU",
+        "yt-t3pI3JLsdpA",
+        "yt-3ezEDkuo8F4",
+        "yt-zVohi5HMfog"
+      ]
+    },
+    {
+      "id": "retention-and-storytelling",
+      "label": "Retention and storytelling",
+      "summary": "First 10 seconds, retention charts, foreshadowing, slower pacing, and stories over spectacle.",
+      "sampleQuestion": "Why do viewers drop off in my videos and how do I fix it?",
+      "sourceIds": [
+        "yt-c8VcUnz3nVc",
+        "yt-CGCwu2ovbAo",
+        "yt-fQPUH2Ylb88",
+        "yt-FjrJ2DJN_pA",
+        "yt-9IQ_ldV9z_A",
+        "yt-xf0Mli0LVgI",
+        "yt-N9gSO66oC6U",
+        "yt-4xrfkdO4fBI"
+      ]
+    },
+    {
+      "id": "reinvesting-and-obsession",
+      "label": "Reinvesting and obsession",
+      "summary": "Putting every dollar back into content, keeping a cheap lifestyle, and single-minded focus.",
+      "sampleQuestion": "Should I reinvest all my creator income back into videos?",
+      "sourceIds": [
+        "yt-c8VcUnz3nVc",
+        "yt-t6ETJjVNP4M",
+        "yt-jaKINKK09FY",
+        "yt-rTKu9wxEFFo",
+        "yt-xlwwhAeknkA",
+        "yt-dSAJPNCZLp8",
+        "yt-UYvmvr5_smQ",
+        "x-1137482029942083586"
+      ]
+    },
+    {
+      "id": "building-a-team",
+      "label": "Building a creator team",
+      "summary": "Hiring coachable obsessed people, training shadows for years, and bringing in experienced executives.",
+      "sampleQuestion": "Who should I hire first when scaling my channel?",
+      "sourceIds": [
+        "yt-Z3_PwvvfxIU",
+        "yt-WGrk7Mzm4uo",
+        "yt-FjrJ2DJN_pA",
+        "yt-UYvmvr5_smQ",
+        "yt-oWpAWnNjoWA",
+        "yt-iRrEglgrmQo",
+        "yt-hwGsbLKxit4",
+        "yt-t3pI3JLsdpA"
+      ]
+    },
+    {
+      "id": "businesses-and-philanthropy",
+      "label": "Feastables, businesses and philanthropy",
+      "summary": "Side businesses that fund the channel, creator CPG advice, ethical cocoa, and giving at scale.",
+      "sampleQuestion": "Should I launch my own product brand as a creator?",
+      "sourceIds": [
+        "yt-xf0Mli0LVgI",
+        "yt-hCmveoGig50",
+        "yt-JwqM3crbaGM",
+        "yt-5XwYPQ9Un1A",
+        "yt-t6ETJjVNP4M",
+        "x-1292818598424129536",
+        "x-1620195967008907264",
+        "x-1941802940768850033"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "Stop studying the algorithm and study human psychology. Make videos people want to watch and YouTube promotes them.",
+      "sourceIds": [
+        "yt-WGrk7Mzm4uo",
+        "yt-JwqM3crbaGM",
+        "yt-fQPUH2Ylb88",
+        "yt-paIr5TQNIp0"
+      ]
+    },
+    {
+      "text": "The idea matters more than effort. Make purple cow ideas people can't find anywhere else.",
+      "sourceIds": [
+        "yt-cLRLEnPaJLM",
+        "yt-jOP0VDb2rAg",
+        "yt-sHaJFMbgxu4",
+        "yt-zVohi5HMfog"
+      ]
+    },
+    {
+      "text": "If they don't click, nothing else counts. Sketch the title and thumbnail before you film.",
+      "sourceIds": [
+        "yt-4FRYox-sPP8",
+        "yt-fiwxm66BeGo",
+        "yt-fQPUH2Ylb88"
+      ]
+    },
+    {
+      "text": "Reinvest every dollar into content and keep your lifestyle cheap so you can go all in.",
+      "sourceIds": [
+        "yt-c8VcUnz3nVc",
+        "yt-rTKu9wxEFFo",
+        "yt-jOP0VDb2rAg",
+        "x-1137482029942083586"
+      ]
+    },
+    {
+      "text": "Hire coachable, obsessed people and train them beside you for years until they think like you.",
+      "sourceIds": [
+        "yt-Z3_PwvvfxIU",
+        "yt-WGrk7Mzm4uo",
+        "yt-xlwwhAeknkA",
+        "yt-t6ETJjVNP4M"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "I'm a small creator. How should I start?",
+      "answer": [
+        {
+          "text": "Make 100 videos and improve one thing in each one. Skill comes before tuning for the algorithm.",
+          "sourceIds": [
+            "yt-fQPUH2Ylb88",
+            "yt-xlwwhAeknkA"
+          ]
+        },
+        {
+          "text": "After each upload, check the retention chart for where you lost viewers and take notes.",
+          "sourceIds": [
+            "yt-fQPUH2Ylb88"
+          ]
+        },
+        {
+          "text": "Find a few obsessed peers and study together. His 1,000 days of daily calls were the biggest accelerant of his channel.",
+          "sourceIds": [
+            "yt-cLRLEnPaJLM",
+            "yt-oWpAWnNjoWA"
+          ]
+        },
+        {
+          "text": "Ignore subscriber milestones. Views per video and making better videos are what matter.",
+          "sourceIds": [
+            "yt-xlwwhAeknkA",
+            "yt-fiwxm66BeGo"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I make thumbnails that get clicked?",
+      "answer": [
+        {
+          "text": "Sketch the thumbnail and title before an idea goes on the calendar, so you don't spend months on an unclickable video.",
+          "sourceIds": [
+            "yt-fiwxm66BeGo",
+            "yt-fQPUH2Ylb88"
+          ]
+        },
+        {
+          "text": "Keep it simple: one big Lamborghini beats six. Viral titles tend to be under 50 characters.",
+          "sourceIds": [
+            "yt-fiwxm66BeGo",
+            "yt-Z3_PwvvfxIU"
+          ]
+        },
+        {
+          "text": "Check it at phone size by placing it next to other thumbnails in a phone screenshot. Noisy backgrounds get hard to read.",
+          "sourceIds": [
+            "yt-t3pI3JLsdpA",
+            "yt-5XwYPQ9Un1A"
+          ]
+        },
+        {
+          "text": "Make the first five seconds match the thumbnail, since autoplay can replace it, and confirm what the title promised.",
+          "sourceIds": [
+            "yt-9IQ_ldV9z_A",
+            "yt-3ezEDkuo8F4"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Should I launch my own product brand like Feastables?",
+      "answer": [
+        {
+          "text": "For almost every creator, partner with an expert who runs the business and you do the marketing.",
+          "sourceIds": [
+            "yt-xf0Mli0LVgI"
+          ]
+        },
+        {
+          "text": "A business is repeat purchase for years. If it's a one-time spike, just do a brand deal.",
+          "sourceIds": [
+            "yt-xf0Mli0LVgI"
+          ]
+        },
+        {
+          "text": "Hire the best operators in the field and fund them. For Feastables he assembled people who already knew the snack space.",
+          "sourceIds": [
+            "yt-JwqM3crbaGM",
+            "yt-dSAJPNCZLp8"
+          ]
+        },
+        {
+          "text": "The videos come first. If he stops making the best videos, Feastables becomes irrelevant.",
+          "sourceIds": [
+            "yt-N26B7IHLpJA"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-WGrk7Mzm4uo",
+    "yt-cLRLEnPaJLM",
+    "yt-Z3_PwvvfxIU",
+    "yt-9IQ_ldV9z_A",
+    "yt-c8VcUnz3nVc",
+    "yt-fiwxm66BeGo"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/2109534182598733824/lxdYUUP5_400x400.jpg",
+    "alt": "Photo of MrBeast"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/MrBeast",
+      "label": "@MrBeast"
+    }
+  ],
+  "followers": {
+    "x": 35003840,
+    "asOf": "2026-11-15"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 42,
+    "xPostCount": 15,
+    "linkedinPostCount": 0,
+    "byType": {
+      "x_post": 15,
+      "linkedin_post": 0,
+      "x_article": 0,
+      "youtube": 42,
+      "podcast": 0,
+      "essay": 0
+    },
+    "transcriptMinutes": 2881,
+    "dateRange": {
+      "from": "2019-06",
+      "to": "2026-08"
+    }
+  },
+  "createdAt": "2026-11-15T13:27:58.082Z",
+  "updatedAt": "2026-11-15T13:30:17.583Z",
+  "sources": [
+    {
+      "id": "yt-WGrk7Mzm4uo",
+      "type": "youtube",
+      "title": "MrBeast on Flagrant: obsession, retention, team building, Squid Game and giving it all away",
+      "url": "https://www.youtube.com/watch?v=WGrk7Mzm4uo",
+      "publishedAt": "2022-11-15",
+      "outlet": "FLAGRANT",
+      "durationSec": 13470,
+      "views": 23618040,
+      "topicIds": [
+        "titles-and-thumbnails",
+        "building-a-team"
+      ],
+      "excerpt": "A long, loose podcast where MrBeast explains why he reinvests everything, studies retention obsessively, hires specialists, trains a clone-like second-in-command, and spends $5-10K per thumbnail. He a"
+    },
+    {
+      "id": "yt-rTKu9wxEFFo",
+      "type": "youtube",
+      "title": "MrBeast on Rogan: best content over money, heart rate effect, reinvesting, creator careers",
+      "url": "https://www.youtube.com/watch?v=rTKu9wxEFFo",
+      "publishedAt": "2026-08-15",
+      "outlet": "PowerfulJRE",
+      "durationSec": 10124,
+      "views": 2000613,
+      "topicIds": [
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "MrBeast explains going above and beyond on production, refusing to say no before costing time and money, and testing ideas by his heart rate. He also covers reinvesting everything, the four-part path "
+    },
+    {
+      "id": "yt-cLRLEnPaJLM",
+      "type": "youtube",
+      "title": "How MrBeast built Beast Industries: ideas, obsession and reinvesting (Joe Rogan #1788)",
+      "url": "https://www.youtube.com/watch?v=cLRLEnPaJLM",
+      "publishedAt": "2022-03-08",
+      "outlet": "PowerfulJRE",
+      "durationSec": 9154,
+      "views": 3438846,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "MrBeast tells Joe Rogan why ideas matter more than effort, how a 1,000-day daily mastermind taught him virality, and why he reinvests everything. He also covers rotating production teams, funding big "
+    },
+    {
+      "id": "yt-Z3_PwvvfxIU",
+      "type": "youtube",
+      "title": "MrBeast on Lex Fridman: engineering viral videos, cloning taste into a team, reinvesting everything",
+      "url": "https://www.youtube.com/watch?v=Z3_PwvvfxIU",
+      "publishedAt": "2023-01-11",
+      "outlet": "Lex Fridman",
+      "durationSec": 8267,
+      "views": 5139802,
+      "topicIds": [
+        "titles-and-thumbnails",
+        "building-a-team"
+      ],
+      "excerpt": "MrBeast says virality is a learnable skill. Make one great video instead of many mediocre ones, study top videos daily, and develop title, thumbnail and idea together. He also covers cloning his judgm"
+    },
+    {
+      "id": "yt-JwqM3crbaGM",
+      "type": "youtube",
+      "title": "MrBeast on the YouTube formula: study viewers, CTR, retention, and building companies",
+      "url": "https://www.youtube.com/watch?v=JwqM3crbaGM",
+      "publishedAt": "2022-11-15",
+      "outlet": "FULL SEND PODCAST",
+      "durationSec": 7680,
+      "views": 5889545,
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "MrBeast says to study what people want to watch, not the algorithm. He covers click-through rate, average view duration, trust from consistent quality, and dubbing into other languages. He also covers"
+    },
+    {
+      "id": "yt-9IQ_ldV9z_A",
+      "type": "youtube",
+      "title": "MrBeast on obsession, storytelling, thumbnails, Feastables and team (Colin and Samir, 2023)",
+      "url": "https://www.youtube.com/watch?v=9IQ_ldV9z_A",
+      "publishedAt": "2023-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 7574,
+      "views": 8628208,
+      "topicIds": [
+        "retention-and-storytelling"
+      ],
+      "excerpt": "A long 2023 conversation where MrBeast explains his single-minded focus on making the best video possible. He covers reinvesting everything, autoplay-first hooks, adding storytelling, short-form as a "
+    },
+    {
+      "id": "yt-jOP0VDb2rAg",
+      "type": "youtube",
+      "title": "How MrBeast thinks about ideas, reinvesting, and obsession (Theo Von #548)",
+      "url": "https://www.youtube.com/watch?v=jOP0VDb2rAg",
+      "publishedAt": "2025-11-15",
+      "outlet": "Theo Von",
+      "durationSec": 7362,
+      "views": 3509675,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "MrBeast explains why the idea matters more than effort, how he feeds an idea pipeline, and why he reinvested every dollar into videos. He also covers Beast Games scale, team-building mistakes, ethical"
+    },
+    {
+      "id": "yt-c8VcUnz3nVc",
+      "type": "youtube",
+      "title": "How MrBeast built his channel: reinvest everything, obsess over retention, hire slowly",
+      "url": "https://www.youtube.com/watch?v=c8VcUnz3nVc",
+      "publishedAt": "2021-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 6932,
+      "views": 22610300,
+      "topicIds": [
+        "retention-and-storytelling",
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "A 72-hour interview at MrBeast's new studio. He explains reinvesting every dollar into videos, obsessing over the first 10 seconds and retention, hiring about one person a month, and why a creator's r"
+    },
+    {
+      "id": "yt-FjrJ2DJN_pA",
+      "type": "youtube",
+      "title": "MrBeast on Diary of a CEO: purple cows, obsession, Feastables detail, Beast Games losses",
+      "url": "https://www.youtube.com/watch?v=FjrJ2DJN_pA",
+      "publishedAt": "2025-11-15",
+      "outlet": "The Diary Of A CEO",
+      "durationSec": 6195,
+      "views": 5475317,
+      "topicIds": [
+        "ideas-and-originality",
+        "retention-and-storytelling",
+        "building-a-team"
+      ],
+      "excerpt": "MrBeast explains his obsession-driven approach: purple cow ideas, after action reports on retention and CTR, training great people for a decade, and reinvesting everything. He also covers Feastables e"
+    },
+    {
+      "id": "yt-oWpAWnNjoWA",
+      "type": "youtube",
+      "title": "How MrBeast handles hate, obsesses over great videos, and builds a mastermind-driven empire",
+      "url": "https://www.youtube.com/watch?v=oWpAWnNjoWA",
+      "publishedAt": "2025-11-15",
+      "outlet": "Lewis Howes",
+      "durationSec": 6013,
+      "views": 195758,
+      "topicIds": [
+        "building-a-team"
+      ],
+      "excerpt": "MrBeast explains filtering criticism by objectivity, why YouTube strategy reduces to studying human psychology and making the greatest video possible, and how a 1,000-day mastermind multiplied his gro"
+    },
+    {
+      "id": "yt-4FRYox-sPP8",
+      "type": "youtube",
+      "title": "MrBeast on Beast Games: slower pacing, packaging, creative control, and reinvesting everything",
+      "url": "https://www.youtube.com/watch?v=4FRYox-sPP8",
+      "publishedAt": "2024-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 5448,
+      "views": 2660425,
+      "topicIds": [
+        "titles-and-thumbnails"
+      ],
+      "excerpt": "MrBeast explains why he put his pride on the line for the Amazon show Beast Games. He covers how his videos got twice as long and slower, why titles and thumbnails always matter more than you think, h"
+    },
+    {
+      "id": "yt-IXEewFEDieU",
+      "type": "youtube",
+      "title": "How MrBeast finds ideas, tests thumbnails and runs production (ViewStats interview)",
+      "url": "https://www.youtube.com/watch?v=IXEewFEDieU",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei and MrBeast",
+      "durationSec": 5146,
+      "views": 3770227,
+      "topicIds": [
+        "titles-and-thumbnails"
+      ],
+      "excerpt": "MrBeast explains his outlier-based idea process, thumbnail A/B/C testing, ending series early, and balancing content over clickbait. He also covers storytelling weaknesses, 300-camera coverage, his al"
+    },
+    {
+      "id": "yt-xf0Mli0LVgI",
+      "type": "youtube",
+      "title": "MrBeast on Beast Games, streaming vs YouTube, and why creators shouldn't run CPG brands",
+      "url": "https://www.youtube.com/watch?v=xf0Mli0LVgI",
+      "publishedAt": "2025-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 4775,
+      "views": 523837,
+      "topicIds": [
+        "retention-and-storytelling",
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "MrBeast explains why Beast Games needed weekly streaming rather than YouTube, how his storytelling shifted from retention metrics to making people feel, and how Feastables and ethical sourcing fit his"
+    },
+    {
+      "id": "yt-sHaJFMbgxu4",
+      "type": "youtube",
+      "title": "MrBeast on Raj Shamani: purple cow ideas, obsession, Beast Games and Feastables lessons",
+      "url": "https://www.youtube.com/watch?v=sHaJFMbgxu4",
+      "publishedAt": "2025-11-15",
+      "outlet": "Raj Shamani",
+      "durationSec": 4087,
+      "views": 3023950,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "MrBeast explains his three pre-video questions (original, max effort, improving), why volume and relentless product obsession beat hacks, how he lost tens of millions making Beast Games, and Feastable"
+    },
+    {
+      "id": "yt-xlwwhAeknkA",
+      "type": "youtube",
+      "title": "MrBeast on obsession, reinvesting everything, and cloning himself through a team",
+      "url": "https://www.youtube.com/watch?v=xlwwhAeknkA",
+      "publishedAt": "2024-11-15",
+      "outlet": "How to Take Over the World",
+      "durationSec": 3858,
+      "views": 346798,
+      "topicIds": [
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "MrBeast talks with the How to Take Over the World podcast about obsession, eight years of failure before his breakthrough, and reinvesting all his money into videos. He explains his three content pill"
+    },
+    {
+      "id": "yt-fQPUH2Ylb88",
+      "type": "youtube",
+      "title": "MrBeast at VidCon: make 100 videos, swap \"algorithm\" for \"audience\", study retention",
+      "url": "https://www.youtube.com/watch?v=fQPUH2Ylb88",
+      "publishedAt": "2022-11-15",
+      "outlet": "VidCon",
+      "durationSec": 3706,
+      "topicIds": [
+        "retention-and-storytelling"
+      ],
+      "excerpt": "In a VidCon chat with YouTube's head of discovery, MrBeast says to focus on getting better at making videos rather than gaming the algorithm. He covers retention charts, thumbnails, pivoting slowly, v"
+    },
+    {
+      "id": "yt-hCmveoGig50",
+      "type": "youtube",
+      "title": "How MrBeast uses YouTube as the nucleus of his empire: Beast Games, Feastables, Beast Land",
+      "url": "https://www.youtube.com/watch?v=hCmveoGig50",
+      "publishedAt": "2026-01-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 3116,
+      "views": 415328,
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "MrBeast walks Jon Youshaei through his Disney-style map: YouTube channels feed Beast Games, Beast Land, Feastables, Viewstats and Beast Mobile. He explains testing ideas cheaply on YouTube before spen"
+    },
+    {
+      "id": "yt-dSAJPNCZLp8",
+      "type": "youtube",
+      "title": "How MrBeast works: obsess until burnout, never upload a weak video, always keep learning",
+      "url": "https://www.youtube.com/watch?v=dSAJPNCZLp8",
+      "publishedAt": "2022-11-15",
+      "outlet": "My First Million",
+      "durationSec": 2222,
+      "views": 145516,
+      "topicIds": [
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "In a casual group chat at Camp MFM, MrBeast explains his all-in work style, his perfectionism about uploads, and why he pays people to teach him new things for idea generation. He also covers hiring t"
+    },
+    {
+      "id": "yt-N9gSO66oC6U",
+      "type": "youtube",
+      "title": "MrBeast at NYT: studying virality, global ideas, and why great stories beat bigger spectacles",
+      "url": "https://www.youtube.com/watch?v=N9gSO66oC6U",
+      "publishedAt": "2025-12-15",
+      "outlet": "The New York Times and New York Times Events",
+      "durationSec": 2200,
+      "views": 891631,
+      "topicIds": [
+        "retention-and-storytelling"
+      ],
+      "excerpt": "MrBeast explains how a teenage obsession with why videos get views became his edge. He covers universal ideas, longer videos, trust, granular quality levers, and refocusing on stories over spectacle. "
+    },
+    {
+      "id": "yt-t6ETJjVNP4M",
+      "type": "youtube",
+      "title": "How MrBeast reinvests everything and funds spectacle videos with Feastables (All-In Summit)",
+      "url": "https://www.youtube.com/watch?v=t6ETJjVNP4M",
+      "publishedAt": "2023-11-15",
+      "outlet": "All-In Podcast",
+      "durationSec": 2063,
+      "views": 225398,
+      "topicIds": [
+        "reinvesting-and-obsession",
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "MrBeast explains his flywheel: reinvest all earnings into bigger videos, and use Feastables revenue to fund budgets YouTube ads can't cover. He also covers obsessing over details like thumbnails and b"
+    },
+    {
+      "id": "yt-fiwxm66BeGo",
+      "type": "youtube",
+      "title": "MrBeast on thumbnails, first 5 seconds, idea killing and getting better: Vid Summit Q&A with Jon Youshaei",
+      "url": "https://www.youtube.com/watch?v=fiwxm66BeGo",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 2047,
+      "views": 1092581,
+      "topicIds": [
+        "titles-and-thumbnails"
+      ],
+      "excerpt": "MrBeast walks through how his team validates ideas with thumbnail sketches before filming, why simplicity wins in thumbnails, why the first 5 seconds act as a thumbnail via autoplay, and how he balanc"
+    },
+    {
+      "id": "yt-CGCwu2ovbAo",
+      "type": "youtube",
+      "title": "How MrBeast built the Ages 1-100 video: clear concept, foreshadowing, scenes that breathe",
+      "url": "https://www.youtube.com/watch?v=CGCwu2ovbAo",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 1389,
+      "views": 2840009,
+      "topicIds": [
+        "retention-and-storytelling"
+      ],
+      "excerpt": "MrBeast walks through his \"Ages 1-100 decides who wins $250,000\" video shot by shot. He covers making the concept instantly clear, foreshadowing in long videos, rolling cameras everywhere to catch unp"
+    },
+    {
+      "id": "yt-hwGsbLKxit4",
+      "type": "youtube",
+      "title": "MrBeast at TIME100 2026: storytelling obsession, originality, and solving \"impossible\" videos",
+      "url": "https://www.youtube.com/watch?v=hwGsbLKxit4",
+      "publishedAt": "2026-05-15",
+      "outlet": "TIME",
+      "durationSec": 909,
+      "views": 41989,
+      "topicIds": [
+        "ideas-and-originality",
+        "building-a-team"
+      ],
+      "excerpt": "MrBeast explains why Beast Industries is hard to compare to anyone: every video is something new. He covers his current obsession with storytelling, bringing in experienced executives, treating failin"
+    },
+    {
+      "id": "yt-paIr5TQNIp0",
+      "type": "youtube",
+      "title": "MrBeast Unfiltered (Forbes): obsessive YouTube study, reinvesting everything, and adapting",
+      "url": "https://www.youtube.com/watch?v=paIr5TQNIp0",
+      "publishedAt": "2023-11-15",
+      "outlet": "Forbes",
+      "durationSec": 513,
+      "views": 754492,
+      "topicIds": [],
+      "excerpt": "MrBeast describes five years of obsessively studying why videos get views, and why he now ignores the algorithm to ask what 100 million people want to watch. He covers his production timeline, rising "
+    },
+    {
+      "id": "yt-4xrfkdO4fBI",
+      "type": "youtube",
+      "title": "How MrBeast built Beast Games Episode 1: spectacle, suspense, and retention choices",
+      "url": "https://www.youtube.com/watch?v=4xrfkdO4fBI",
+      "publishedAt": "2025-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 3890,
+      "views": 2925997,
+      "topicIds": [
+        "retention-and-storytelling"
+      ],
+      "excerpt": "MrBeast walks through Episode 1 of Beast Games shot by shot. He explains how he front-loads spectacle, uses faces and graphics to hold attention, tests by watching viewers, and admits what he'd fix. Y"
+    },
+    {
+      "id": "yt-jaKINKK09FY",
+      "type": "youtube",
+      "title": "How MrBeast funds ever-bigger videos: side businesses feed the main channel",
+      "url": "https://www.youtube.com/watch?v=jaKINKK09FY",
+      "publishedAt": "2021-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 2646,
+      "views": 3022765,
+      "topicIds": [
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "MrBeast explains why his main channel is unprofitable and every other business exists to fund it. He covers why he runs separate channels, the Beast Philanthropy mission, mentorship, what he looks for"
+    },
+    {
+      "id": "yt-SOq05_6w0ig",
+      "type": "youtube",
+      "title": "How MrBeast sets goals and picks ideas: make the best video possible, nothing else matters",
+      "url": "https://www.youtube.com/watch?v=SOq05_6w0ig",
+      "publishedAt": "2022-11-15",
+      "outlet": "Marques Brownlee",
+      "durationSec": 1052,
+      "views": 4809326,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "In a quick Q&A with Marques Brownlee, MrBeast explains his single goal (the best videos possible), how he mines a dictionary for ideas, why a quarter of filmed videos get scrapped, and the advice that"
+    },
+    {
+      "id": "yt-5XwYPQ9Un1A",
+      "type": "youtube",
+      "title": "MrBeast on Hot Ones: escalation, stories, thumbnails, and ethical Feastables sourcing",
+      "url": "https://www.youtube.com/watch?v=5XwYPQ9Un1A",
+      "publishedAt": "2026-02-15",
+      "outlet": "First We Feast",
+      "durationSec": 1179,
+      "views": 2408178,
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "In a light Hot Ones interview, MrBeast shares a few durable ideas. Bigger prizes and sets stop working once audiences go numb, so stories that make people feel something are the real lever. He also co"
+    },
+    {
+      "id": "yt-FWl-LMxx5sg",
+      "type": "youtube",
+      "title": "MrBeast on quality views, authenticity and reinvesting everything (WIRED interview)",
+      "url": "https://www.youtube.com/watch?v=FWl-LMxx5sg",
+      "publishedAt": "2026-01-15",
+      "outlet": "WIRED",
+      "durationSec": 809,
+      "views": 2446828,
+      "topicIds": [],
+      "excerpt": "MrBeast answers searched questions and shows how he thinks: no video is ever perfect, measure quality views over raw views, spend heavily on infrastructure so contestants stay authentic, reinvest near"
+    },
+    {
+      "id": "yt-5WDxaY1sits",
+      "type": "youtube",
+      "title": "How MrBeast rewatches his old videos: mental toughness, going big on sets, and helping at scale",
+      "url": "https://www.youtube.com/watch?v=5WDxaY1sits",
+      "publishedAt": "2026-02-15",
+      "outlet": "Vanity Fair",
+      "durationSec": 1672,
+      "views": 448907,
+      "topicIds": [],
+      "excerpt": "MrBeast reacts to early and recent videos, from counting to 100,000 to the Chocolate Factory and Beast Games. He explains how he pushes through brutal challenges, why he spends big on sets, how he lan"
+    },
+    {
+      "id": "yt-3ezEDkuo8F4",
+      "type": "youtube",
+      "title": "How MrBeast thinks about titles, mental toughness, and scaling: WSJ Job Interview",
+      "url": "https://www.youtube.com/watch?v=3ezEDkuo8F4",
+      "publishedAt": "2026-01-15",
+      "outlet": "WSJ. Style",
+      "durationSec": 734,
+      "views": 1585627,
+      "topicIds": [
+        "titles-and-thumbnails"
+      ],
+      "excerpt": "A light WSJ interview where MrBeast covers his origin story, title and thumbnail expectations, spending big on single videos, grinding through miserable challenges, and leaning on an experienced CEO t"
+    },
+    {
+      "id": "yt-F-QqW0Th-Lc",
+      "type": "youtube",
+      "title": "MrBeast and iShowSpeed on obsessing over virality, authenticity, and staying in the game",
+      "url": "https://www.youtube.com/watch?v=F-QqW0Th-Lc",
+      "publishedAt": "2025-11-15",
+      "outlet": "Live Speedy",
+      "durationSec": 1730,
+      "views": 861556,
+      "topicIds": [],
+      "excerpt": "MrBeast explains how a decade of obsessing over virality led to global spectacle videos, why authenticity compounds over thousands of hours, and why you need passion, the right people around you, and "
+    },
+    {
+      "id": "yt-rAv5y4DzT7w",
+      "type": "youtube",
+      "title": "MrBeast on elevating a 7-year channel, obsessing over value, and spending on content",
+      "url": "https://www.youtube.com/watch?v=rAv5y4DzT7w",
+      "publishedAt": "2026-01-15",
+      "outlet": "JasonTheWeen",
+      "durationSec": 3139,
+      "views": 1242331,
+      "topicIds": [],
+      "excerpt": "In a casual car interview, MrBeast explains why his channel needs deeper storytelling after years at the top, why he ignores copycats, and why he pours money into content rather than lifestyle. He als"
+    },
+    {
+      "id": "yt-N26B7IHLpJA",
+      "type": "youtube",
+      "title": "How MrBeast spends $200K a day: reinvesting everything and obsessing over the video",
+      "url": "https://www.youtube.com/watch?v=N26B7IHLpJA",
+      "publishedAt": "2022-11-15",
+      "outlet": "The Iced Coffee Hour",
+      "durationSec": 3853,
+      "views": 460637,
+      "topicIds": [],
+      "excerpt": "MrBeast explains why every dollar goes back into making the best videos, how an \"information diet\" feeds original ideas, and how he hired his way from solo creator to a 150-200 person company. He also"
+    },
+    {
+      "id": "yt-UYvmvr5_smQ",
+      "type": "youtube",
+      "title": "MrBeast on IMPAULSIVE: reinvesting everything, escalation levers, dubbing, and shadow hires",
+      "url": "https://www.youtube.com/watch?v=UYvmvr5_smQ",
+      "publishedAt": "2021-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 3855,
+      "views": 8410246,
+      "topicIds": [
+        "reinvesting-and-obsession",
+        "building-a-team"
+      ],
+      "excerpt": "MrBeast explains why he reinvests all income into videos, how he escalates concepts across multiple levers, why dubbing into other languages opened a new audience, and why hiring a shadow scales decis"
+    },
+    {
+      "id": "yt-SN5Ipf1YUXs",
+      "type": "youtube",
+      "title": "Mr. Beast 2019: ideas over upload volume, outsourcing burnout, going all-in on YouTube",
+      "url": "https://www.youtube.com/watch?v=SN5Ipf1YUXs",
+      "publishedAt": "2019-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 3315,
+      "views": 4763842,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "Age-20 MrBeast explains why ideas drive views more than upload frequency, how he brainstorms, and how he avoids burnout by hiring out what he dislikes. He also covers reinvesting income into videos, h"
+    },
+    {
+      "id": "yt-iRrEglgrmQo",
+      "type": "youtube",
+      "title": "How MrBeast builds Beast Games: authentic unscripted footage, elite editors, and relentless anxiety",
+      "url": "https://www.youtube.com/watch?v=iRrEglgrmQo",
+      "publishedAt": "2026-02-15",
+      "outlet": "Steve-O's Wild Ride! - Podcast",
+      "durationSec": 5001,
+      "views": 161229,
+      "topicIds": [
+        "building-a-team"
+      ],
+      "excerpt": "On Steo's podcast MrBeast explains why Beast Games feels authentic (cameras rolling 24/7, story told in post), why he handed editing to better editors, and why YouTube's distribution made his career. "
+    },
+    {
+      "id": "yt-1ScAhpjDcrI",
+      "type": "youtube",
+      "title": "MrBeast on launching Lunchly, Beast Games scale, AI in workflow, and why YouTube stigma vanished",
+      "url": "https://www.youtube.com/watch?v=1ScAhpjDcrI",
+      "publishedAt": "2024-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 4004,
+      "views": 923476,
+      "topicIds": [],
+      "excerpt": "A loose podcast with Logan Paul and KSI at the Lunchly launch. MrBeast shares data-driven retail habits, how his team uses AI, the scale of Beast Games, and why he doesn't celebrate wins. Mostly bante"
+    },
+    {
+      "id": "yt-zVohi5HMfog",
+      "type": "youtube",
+      "title": "How MrBeast makes videos people click and watch: obsession, effort, reinvesting everything",
+      "url": "https://www.youtube.com/watch?v=zVohi5HMfog",
+      "publishedAt": "2021-11-15",
+      "outlet": "mrhackio",
+      "durationSec": 5044,
+      "views": 3121,
+      "topicIds": [
+        "titles-and-thumbnails"
+      ],
+      "excerpt": "MrBeast explains on Clubhouse that YouTube success is making videos people click and watch to the end. He covers unique ideas, click-through math, perfecting the first 30 seconds, effort that pays bac"
+    },
+    {
+      "id": "yt-t3pI3JLsdpA",
+      "type": "youtube",
+      "title": "MrBeast on H3 Podcast 2019: outsourcing, thumbnails, the algorithm, and trusting friends",
+      "url": "https://www.youtube.com/watch?v=t3pI3JLsdpA",
+      "publishedAt": "2019-11-15",
+      "outlet": "H3 Podcast",
+      "durationSec": 4503,
+      "views": 1717816,
+      "topicIds": [
+        "titles-and-thumbnails",
+        "building-a-team"
+      ],
+      "excerpt": "Early MrBeast interview covering his grind from age 12, buying back time by delegating, and how he sees the algorithm (click and watch). He also covers testing thumbnails at phone size, big-budget lon"
+    },
+    {
+      "id": "yt-5nh5JypgqNI",
+      "type": "youtube",
+      "title": "How MrBeast fixed Beast Games Season 2: study audience faces, cut luck, shrink the cast",
+      "url": "https://www.youtube.com/watch?v=5nh5JypgqNI",
+      "publishedAt": "2026-01-15",
+      "outlet": "Collider Interviews",
+      "durationSec": 651,
+      "views": 4367,
+      "topicIds": [],
+      "excerpt": "MrBeast explains how he turned viewer feedback on Beast Games season 1 into season 2 changes: less luck, more skill, fewer contestants and a clear theme. He also covers scheduling his day by priority,"
+    },
+    {
+      "id": "yt-2VYqpgU6vS8",
+      "type": "youtube",
+      "title": "MrBeast on Clubhouse: reinvest everything, brainstorm obsessively, one huge video beats many small ones",
+      "url": "https://www.youtube.com/watch?v=2VYqpgU6vS8",
+      "publishedAt": "2021-11-15",
+      "outlet": "Best Of Clubhouse",
+      "durationSec": 1507,
+      "views": 374,
+      "topicIds": [
+        "ideas-and-originality"
+      ],
+      "excerpt": "MrBeast explains why he pours brand money back into production, goes all-in on YouTube, and spends more time on ideation than filming. He shares his random-word brainstorming method, his low idea hit "
+    },
+    {
+      "id": "x-1941802940768850033",
+      "type": "x_post",
+      "title": "It’s kind of crazy the amount of good we’ve been able to do thru a YouTube channel 23,000,",
+      "url": "https://x.com/MrBeast/status/1941802940768850033",
+      "publishedAt": "2025-07-06",
+      "outlet": "X",
+      "views": 37265752,
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "It’s kind of crazy the amount of good we’ve been able to do thru a YouTube channel\n\n23,000,000 Trees planted\n33,000,000 Pounds of trash from ocean\n10,000,000+ Meals to people in need\n500,000 People ge"
+    },
+    {
+      "id": "x-1620195967008907264",
+      "type": "x_post",
+      "title": "Twitter - Rich people should help others with their money Me - Okay, I’ll use my money to ",
+      "url": "https://x.com/MrBeast/status/1620195967008907264",
+      "publishedAt": "2023-01-30",
+      "outlet": "X",
+      "views": 56007325,
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "Twitter - Rich people should help others with their money\n\nMe - Okay, I’ll use my money to help people and I promise to give away all my money before I die. Every single penny.\n\nTwitter - MrBeast bad"
+    },
+    {
+      "id": "x-1620062824776216577",
+      "type": "x_post",
+      "title": "I don’t understand why curable blindness is a thing. Why don’t governments step in and hel",
+      "url": "https://x.com/MrBeast/status/1620062824776216577",
+      "publishedAt": "2023-01-30",
+      "outlet": "X",
+      "views": 52170877,
+      "topicIds": [],
+      "excerpt": "I don’t understand why curable blindness is a thing. Why don’t governments step in and help? Even if you’re thinking purely from a financial standpoint it’s hard to see how they don’t roi on taxes fro"
+    },
+    {
+      "id": "x-1606341001844387840",
+      "type": "x_post",
+      "title": "My first order of business, make it where creators actually want to post videos on Twitter",
+      "url": "https://x.com/MrBeast/status/1606341001844387840",
+      "publishedAt": "2022-12-23",
+      "outlet": "X",
+      "views": 48015308,
+      "topicIds": [],
+      "excerpt": "My first order of business, make it where creators actually want to post videos on Twitter and not just link to other platforms https://t.co/PR6pEnpv18"
+    },
+    {
+      "id": "x-1292818598424129536",
+      "type": "x_post",
+      "title": "I want to build other channels like beast gaming and beast reacts so I can run my main cha",
+      "url": "https://x.com/MrBeast/status/1292818598424129536",
+      "publishedAt": "2020-08-10",
+      "outlet": "X",
+      "topicIds": [
+        "businesses-and-philanthropy"
+      ],
+      "excerpt": "I want to build other channels like beast gaming and beast reacts so I can run my main channel at a loss and grow as big as possible. And then use my main channel’s influence to one day open hundreds "
+    },
+    {
+      "id": "x-1807397374186098960",
+      "type": "x_post",
+      "title": "When we help people (curing 1000 blind people, building 100 houses, 100 wells, etc) people",
+      "url": "https://x.com/MrBeast/status/1807397374186098960",
+      "publishedAt": "2024-06-30",
+      "outlet": "X",
+      "views": 14018581,
+      "topicIds": [],
+      "excerpt": "When we help people (curing 1000 blind people, building 100 houses, 100 wells, etc) people get mad and say I shouldn’t be doing this and governments should. Yes, ideally a YouTuber isn’t the one fixin"
+    },
+    {
+      "id": "x-1137482029942083586",
+      "type": "x_post",
+      "title": "I started at 13 years old with no money, a horrible laptop, and no microphone. Everyday fo",
+      "url": "https://x.com/MrBeast/status/1137482029942083586",
+      "publishedAt": "2019-06-08",
+      "outlet": "X",
+      "topicIds": [
+        "reinvesting-and-obsession"
+      ],
+      "excerpt": "I started at 13 years old with no money, a horrible laptop, and no microphone. Everyday for 8 years, I’ve obsessed and reinvested everything I’ve made. I’m grateful to wake up happy and excited everyd"
+    },
+    {
+      "id": "x-1345891684954075136",
+      "type": "x_post",
+      "title": "Literally all I do every single hour of every day is obsess over how I can make the best v",
+      "url": "https://x.com/MrBeast/status/1345891684954075136",
+      "publishedAt": "2021-01-04",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Literally all I do every single hour of every day is obsess over how I can make the best videos possible and you have no idea how happy it makes me to see support like this 🥺🥺🥺\n\nWE’RE HALF WAY 🎉 h"
+    },
+    {
+      "id": "x-1207776581491593218",
+      "type": "x_post",
+      "title": "We did it!! Thank you so much to the over 500,000 different people that donated and the hu",
+      "url": "https://x.com/MrBeast/status/1207776581491593218",
+      "publishedAt": "2019-12-19",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "We did it!! Thank you so much to the over 500,000 different people that donated and the hundreds of influential people that promoted the campaign! Teamtrees was more than planting 20 million trees, it"
+    },
+    {
+      "id": "x-1720840900283163032",
+      "type": "x_post",
+      "title": "I already know I’m gonna get canceled because I uploaded a video helping people, and to be",
+      "url": "https://x.com/MrBeast/status/1720840900283163032",
+      "publishedAt": "2023-11-04",
+      "outlet": "X",
+      "views": 31723986,
+      "topicIds": [],
+      "excerpt": "I already know I’m gonna get canceled because I uploaded a video helping people, and to be 100% clear, I don’t care. I’m always going to use my channel to help people and try to inspire my audience to"
+    },
+    {
+      "id": "x-1463969481164832775",
+      "type": "x_post",
+      "title": "42,000,000 views in a day 😮 I remember when I’d be excited if a video broke 10 views lmao",
+      "url": "https://x.com/MrBeast/status/1463969481164832775",
+      "publishedAt": "2021-11-25",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "42,000,000 views in a day 😮\n\nI remember when I’d be excited if a video broke 10 views lmao. I’m literally living the life 13 year old me would dream of every night and I’m super grateful ❤️❤️ https:/"
+    },
+    {
+      "id": "x-1670830281450831880",
+      "type": "x_post",
+      "title": "Sometimes I regret going on podcasts and sharing everything I know about YouTube. I though",
+      "url": "https://x.com/MrBeast/status/1670830281450831880",
+      "publishedAt": "2023-06-19",
+      "outlet": "X",
+      "views": 31300416,
+      "topicIds": [],
+      "excerpt": "Sometimes I regret going on podcasts and sharing everything I know about YouTube. I thought people would use the knowledge to innovate and be inspired but tons just copy exactly what I do and don’t ch"
+    },
+    {
+      "id": "x-1749499065979576613",
+      "type": "x_post",
+      "title": "MY FIRST X VIDEO MADE OVER $250,000! 😲 But it’s a bit of a facade. Advertisers saw the at",
+      "url": "https://x.com/MrBeast/status/1749499065979576613",
+      "publishedAt": "2024-01-22",
+      "outlet": "X",
+      "views": 33042626,
+      "topicIds": [],
+      "excerpt": "MY FIRST X VIDEO MADE OVER $250,000! 😲\n\nBut it’s a bit of a facade. Advertisers saw the attention it was getting and bought ads on my video (I think) and thus my revenue per view is prob higher than "
+    },
+    {
+      "id": "x-1703789620180246965",
+      "type": "x_post",
+      "title": "Here’s how subscribers my channel has had every year on my birthday 12 - 1 13 - 10 14 - 25",
+      "url": "https://x.com/MrBeast/status/1703789620180246965",
+      "publishedAt": "2023-09-18",
+      "outlet": "X",
+      "views": 49466075,
+      "topicIds": [],
+      "excerpt": "Here’s how subscribers my channel has had every year on my birthday\n\n12 - 1\n13 - 10\n14 - 25\n15 - 76\n16 - 1,003\n17 - 1,955\n18 - 28,927\n19 - 1,047,042\n20 - 4,727,599\n21 - 18,073,754\n22 - 34,746,190\n23 -"
+    },
+    {
+      "id": "x-1188443738546298880",
+      "type": "x_post",
+      "title": "Just to be clear we all realize 20 million trees won’t fix climate change. But at the end ",
+      "url": "https://x.com/MrBeast/status/1188443738546298880",
+      "publishedAt": "2019-10-27",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Just to be clear we all realize 20 million trees won’t fix climate change. But at the end of the day 20 million more trees is better then 0! We want to take action because doing nothing is how we got "
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/mrbeast/mcp",
+    "serverName": "mrbeast-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search MrBeast's playbook on YouTube, virality, content and building a creator business.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in MrBeast's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yt-849JnA2U114",
+  "title": "Choosing an affiliate platform for media buyers: self-serve vs full-service networks",
+  "summary": "Fred explains why affiliate media buyers, who spend their own capital on paid ads, are picky about platforms. He lists what they require (fast tracking, fast payouts, direct brand access, split testing) and compares self-serve platforms (Everflow, Square Dance) with full-service networks (DFO, Giddy Up, CX3).",
+  "principles": [
+    {
+      "text": "Media buyers use their own capital on paid ads, so they need pixels, custom event tracking and fast, reliable data to scale.",
+      "quote": "affiliate media buyers run their own money on paid ads and so there are a lot of data points that they need in terms of technical setups pixels custom event tracking that they need in order to scale and optimize"
+    },
+    {
+      "text": "Big media buyers need fast payout terms because they spend heavily; 30-day terms don't work for them.",
+      "quote": "these media buyers especially the bigger ones they're spending a lot of capital they can be spending six figures a week and so they need fast payment terms"
+    },
+    {
+      "text": "Media buyers want to work directly with the brand, not through resold rebrokered offers; more redirects mean less accurate reporting.",
+      "quote": "the more redirects you have in place the less accurate the reporting is"
+    },
+    {
+      "text": "EPC is the key media buyer metric, so split testing live matters: tiny conversion rate gains change profitability and scale.",
+      "quote": "having platforms where you can run split tests live on the Fly is critical because even the slightest increase in conversion rate can have a dramatic effect on the profitability of the campaign"
+    },
+    {
+      "text": "Choose self-serve (Everflow, Square Dance) if you have in-house experience and want direct relationships and lower fees; it isn't beginner friendly.",
+      "quote": "when you're working with a self-served platform you own that relationship with the affiliate you know exactly who you're dealing with you can see their creatives you can speak to them directly"
+    },
+    {
+      "text": "Choose a full-service network (DFO, Giddy Up, CX3) for fast access to proven buyers and quick scale, but accept less control and higher fees or rev shares.",
+      "quote": "you're okay with giving up some control and profit margins in exchange for a high volume traffic Source"
+    }
+  ],
+  "topics": [
+    "affiliate",
+    "recruiting",
+    "commissions",
+    "partnerships"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

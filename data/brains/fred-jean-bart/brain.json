@@ -1,0 +1,1869 @@
+{
+  "schemaVersion": 1,
+  "slug": "fred-jean-bart",
+  "name": "Fred Jean-Bart",
+  "shortName": "Fred",
+  "tagline": "Founder of Performance Partners, an affiliate agency for DTC brands",
+  "role": "Founder & CEO",
+  "company": "Performance Partners",
+  "categories": [
+    "marketers",
+    "operators",
+    "ceos"
+  ],
+  "quote": {
+    "text": "Big affiliates don't care about your brand story. They care about what's in it for them.",
+    "sourceId": "yt-JiDjsKSx_3Y"
+  },
+  "topics": [
+    {
+      "id": "outbound-affiliate-recruitment",
+      "label": "Outbound affiliate recruitment",
+      "summary": "Recruiting like a sales team: competitor research, short outreach, calls and persistent follow-up",
+      "sampleQuestion": "How do I find affiliates who already sell products like mine?",
+      "sourceIds": [
+        "yt-nnbnVB1OzK0",
+        "yt-mE3eJwNIEFE",
+        "essay-how-do-i-find-high-quality-affiliates-beyond-coupon-sites",
+        "yt-B8TULABKerw",
+        "essay-heres-my-1-tip-for-scaling-an-affiliate-program-the-secret-r",
+        "yt-SSh20f6BMgc",
+        "li-7413230047958003713"
+      ]
+    },
+    {
+      "id": "commissions-and-deals",
+      "label": "Commissions and deal structures",
+      "summary": "Setting rates from unit economics, tiers, flat fees, hybrid deals and custom terms for top partners",
+      "sampleQuestion": "What commission rate should my DTC brand offer affiliates?",
+      "sourceIds": [
+        "essay-what-commission-structure-works-best-for-my-industry-vertica",
+        "essay-what-should-i-budget-for-affiliate-commissions-in-my-industr",
+        "essay-should-i-offer-flat-fees-or-stick-to-performance-based-commi",
+        "yt-JiDjsKSx_3Y",
+        "yt-M7Bj3flOxk4",
+        "li-7357381730703454209"
+      ]
+    },
+    {
+      "id": "affiliate-media-buyers",
+      "label": "Affiliate media buyers",
+      "summary": "Working with affiliates who fund their own paid ads: CPA payouts, EPC math, test budgets, platforms",
+      "sampleQuestion": "How do I get affiliate media buyers to test my offer?",
+      "sourceIds": [
+        "yt-VnEq2TTykfs",
+        "yt-bTigdioUhbQ",
+        "yt-849JnA2U114",
+        "essay-the-fastest-way-to-build-a-1-million-affiliate-program",
+        "essay-traditional-affiliates-vs-media-buyers-the-best-starting-poi",
+        "yt-_Ftlz1ZGQH0",
+        "yt-2vE5Pll3Wtw",
+        "li-7444748658669010945"
+      ]
+    },
+    {
+      "id": "readiness-and-conversion",
+      "label": "Readiness, funnels and offers",
+      "summary": "When to launch, and raising conversion rate and AOV with hero-product pages, bundles and upsells",
+      "sampleQuestion": "Is my brand ready to launch an affiliate program?",
+      "sourceIds": [
+        "yt-nvsQ7KbB5B8",
+        "yt-ftSETM7r2t8",
+        "essay-affiliate-marketing-for-dtc-brands-before-you-launch-an-affi",
+        "yt-tezml2CWR-w",
+        "yt-JCwTFa0l9kg",
+        "li-7358836557799198720"
+      ]
+    },
+    {
+      "id": "scaling-and-measuring-top-affiliates",
+      "label": "Scaling and measuring top affiliates",
+      "summary": "Managing the few partners who drive revenue, weekly EPC/AOV loops, and judging incrementality",
+      "sampleQuestion": "Our program is stuck at $10K a month. What should we fix first?",
+      "sourceIds": [
+        "yt-D6JLucjf1mQ",
+        "yt-Fw6ZYPNIrl0",
+        "essay-7-reasons-your-affiliate-program-is-stuck-at-10k-and-how-to-",
+        "essay-why-your-affiliates-arent-scaling-traffic-7-hidden-roadblock",
+        "li-7368257306540638209",
+        "li-7529167950612836352",
+        "yt-Gi9zqhZLkV4"
+      ]
+    },
+    {
+      "id": "running-an-affiliate-agency",
+      "label": "Running a performance agency",
+      "summary": "Staffing accounts, hiring, proof-led selling and keeping clients at Performance Partners",
+      "sampleQuestion": "How should an affiliate agency staff each client account?",
+      "sourceIds": [
+        "yt-xzaSgGtiNQI",
+        "li-7318238940832903168",
+        "li-7528450302375579648",
+        "li-7531344973158400000",
+        "li-7528804612032684033",
+        "yt-sEZFSWumWjQ"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "Affiliate is a sales channel: recruit outbound, build a pipeline, and follow up, because the money is in the follow-up.",
+      "sourceIds": [
+        "yt-nnbnVB1OzK0",
+        "li-7320779039294586880",
+        "yt-B8TULABKerw",
+        "essay-heres-my-1-tip-for-scaling-an-affiliate-program-the-secret-r"
+      ]
+    },
+    {
+      "text": "A handful of affiliates drive most revenue, so give top partners custom deals and VIP treatment instead of one flat rate.",
+      "sourceIds": [
+        "yt-D6JLucjf1mQ",
+        "yt-Fw6ZYPNIrl0",
+        "yt-7ffbcGeaXaw",
+        "essay-what-commission-structure-works-best-for-my-industry-vertica"
+      ]
+    },
+    {
+      "text": "Commission is capped by margin; conversion rate is not. Raise EPC with hero-product landing pages, bundles and upsells.",
+      "sourceIds": [
+        "yt-nvsQ7KbB5B8",
+        "yt-VnEq2TTykfs",
+        "yt-ftSETM7r2t8",
+        "yt-Fw6ZYPNIrl0"
+      ]
+    },
+    {
+      "text": "Affiliates are fuel on a fire already burning: get product-market fit, paid ads and a converting funnel first.",
+      "sourceIds": [
+        "yt-nvsQ7KbB5B8",
+        "yt-tezml2CWR-w",
+        "li-7321141838831099904",
+        "yt-3NlVaAk_Luw"
+      ]
+    },
+    {
+      "text": "To reach 7-8 figures, add media buyers who fund their own ads; pay a CPA they can profit on and cover test-phase losses.",
+      "sourceIds": [
+        "yt-VnEq2TTykfs",
+        "essay-the-fastest-way-to-build-a-1-million-affiliate-program",
+        "li-7444748658669010945",
+        "yt-_Ftlz1ZGQH0"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "We're launching an affiliate program. Should we start with media buyers?",
+      "answer": [
+        {
+          "text": "Usually not. Start with traditional affiliates (content, creators). They are easier to recruit, accept rev share, and perform predictably.",
+          "sourceIds": [
+            "essay-traditional-affiliates-vs-media-buyers-the-best-starting-poi"
+          ]
+        },
+        {
+          "text": "Before you recruit media buyers, have a competitive CPA, funnels converting at 3% or higher, bundles and upsells, and an experienced manager.",
+          "sourceIds": [
+            "essay-traditional-affiliates-vs-media-buyers-the-best-starting-poi"
+          ]
+        },
+        {
+          "text": "When you do recruit them, offer a test budget: if they lose money during testing, the brand covers it, so they at least break even.",
+          "sourceIds": [
+            "li-7444748658669010945",
+            "essay-the-fastest-way-to-build-a-1-million-affiliate-program"
+          ]
+        },
+        {
+          "text": "Mature brands with known LTV can base commissions on LTV rather than AOV, which gives buyers more margin to scale. Small brands should not.",
+          "sourceIds": [
+            "yt-VnEq2TTykfs",
+            "yt-_Ftlz1ZGQH0"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I set affiliate commissions?",
+      "answer": [
+        {
+          "text": "Work backward from gross profit per order (AOV minus COGS) and decide what share you'll spend on acquisition. That is your ceiling.",
+          "sourceIds": [
+            "essay-what-should-i-budget-for-affiliate-commissions-in-my-industr"
+          ]
+        },
+        {
+          "text": "Benchmark competitors and position slightly above them, on rate and on payout speed.",
+          "sourceIds": [
+            "essay-what-commission-structure-works-best-for-my-industry-vertica"
+          ]
+        },
+        {
+          "text": "Use a 90/10 split: a standard competitive offer for most affiliates, custom negotiated deals for the top 10%.",
+          "sourceIds": [
+            "essay-what-commission-structure-works-best-for-my-industry-vertica"
+          ]
+        },
+        {
+          "text": "Add revenue tiers, e.g. 10% under $5K, 15% from $5K to $25K, 20% above, so top affiliates have a reason to scale.",
+          "sourceIds": [
+            "yt-M7Bj3flOxk4",
+            "li-7357381730703454209"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "One partner's sales jumped 6x in a month. Is that a win?",
+      "answer": [
+        {
+          "text": "Check the new-to-file rate first. In one case it came back under 60%, so many of those buyers would likely have bought anyway.",
+          "sourceIds": [
+            "li-7529167950612836352"
+          ]
+        },
+        {
+          "text": "Judge top affiliates on incrementality and new customers, not just attributed revenue.",
+          "sourceIds": [
+            "yt-D6JLucjf1mQ"
+          ]
+        },
+        {
+          "text": "Look past first-order revenue: subscription take-rate and LTV by channel can show a break-even channel is worth keeping.",
+          "sourceIds": [
+            "li-7529530268072849408",
+            "yt-3NlVaAk_Luw"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-D6JLucjf1mQ",
+    "yt-xzaSgGtiNQI",
+    "yt-VnEq2TTykfs",
+    "essay-what-commission-structure-works-best-for-my-industry-vertica",
+    "essay-how-do-i-find-high-quality-affiliates-beyond-coupon-sites",
+    "yt-nnbnVB1OzK0"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://media.licdn.com/dms/image/v2/D5603AQGw5Sj8P18jWg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1707918522251?e=2147483647&v=beta&t=woYmA9aULOtyQvhcDr0iYCb9P6PwhP9LlB3dWWvauUg",
+    "alt": "Photo of Fred Jean-Bart"
+  },
+  "links": [
+    {
+      "kind": "linkedin",
+      "url": "https://www.linkedin.com/in/fjeanbart",
+      "label": "LinkedIn"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/@fredjeanbart",
+      "label": "YouTube"
+    },
+    {
+      "kind": "website",
+      "url": "https://performancepartners.agency",
+      "label": "Performance Partners"
+    }
+  ],
+  "followers": {
+    "linkedin": 10846,
+    "youtube": 178,
+    "asOf": "2026-11-29"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 59,
+    "xPostCount": 0,
+    "linkedinPostCount": 80,
+    "byType": {
+      "x_post": 0,
+      "linkedin_post": 80,
+      "x_article": 0,
+      "youtube": 40,
+      "podcast": 0,
+      "essay": 19
+    },
+    "transcriptMinutes": 605,
+    "dateRange": {
+      "from": "2022-12",
+      "to": "2026-11"
+    }
+  },
+  "createdAt": "2026-11-29T17:59:13.574Z",
+  "updatedAt": "2026-11-29T18:02:33.845Z",
+  "sources": [
+    {
+      "id": "yt-D6JLucjf1mQ",
+      "type": "youtube",
+      "title": "How Performance Partners built a $24M affiliate program in 12 months: recruit, develop, scale",
+      "url": "https://www.youtube.com/watch?v=D6JLucjf1mQ",
+      "publishedAt": "2026-11-25",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 863,
+      "views": 122,
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Fred explains the Performance Partners Growth Method: recruit affiliates already selling competitor products, develop dormant and new partners, and scale the few top performers, all every week. He dem"
+    },
+    {
+      "id": "yt-JiDjsKSx_3Y",
+      "type": "youtube",
+      "title": "How to close big affiliates: lead with the offer, customize incentives, close on the call",
+      "url": "https://www.youtube.com/watch?v=JiDjsKSx_3Y",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 317,
+      "views": 80,
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "Fred Jean-Bart gives a short framework for landing high-volume affiliates, including for brands just starting out. Treat affiliates as entrepreneurs, pitch money and metrics, probe their needs on a ca"
+    },
+    {
+      "id": "yt-PUPfF82B7HQ",
+      "type": "youtube",
+      "title": "Recruiting affiliates at scale: Fred's workflow with Affistash (keyword search, bulk lists, lookalikes)",
+      "url": "https://www.youtube.com/watch?v=PUPfF82B7HQ",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 898,
+      "views": 447,
+      "topicIds": [],
+      "excerpt": "Fred and Affistash's Dustin demo the recruitment tool Fred's agency uses daily. Fred explains why recruitment drives program growth, how manual Google prospecting worked before, and how to prioritize "
+    },
+    {
+      "id": "yt-M7Bj3flOxk4",
+      "type": "youtube",
+      "title": "How to keep affiliates engaged: partner communication, fresh creative, and commission ladders",
+      "url": "https://www.youtube.com/watch?v=M7Bj3flOxk4",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 314,
+      "views": 56,
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "Fred explains that getting affiliates to send traffic is only the first win; retention is the challenge. He gives three steps: treat affiliates as partners with regular communication, send fresh creat"
+    },
+    {
+      "id": "yt-LqtOOsFDOLI",
+      "type": "youtube",
+      "title": "Why a scalable affiliate program is a growth engine: diversification, valuation, and leverage",
+      "url": "https://www.youtube.com/watch?v=LqtOOsFDOLI",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 317,
+      "views": 42,
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart argues affiliate marketing is more than revenue. It diversifies acquisition and reduces platform risk, raises company valuation through predictable, diversified revenue, and gives strat"
+    },
+    {
+      "id": "yt-FdHS5zZzLGU",
+      "type": "youtube",
+      "title": "How to scale an affiliate program in 2025: what changed and what works for 7-9 figure brands",
+      "url": "https://www.youtube.com/watch?v=FdHS5zZzLGU",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 184,
+      "views": 65,
+      "topicIds": [],
+      "excerpt": "Fred explains how affiliate has shifted from coupon sites and cookie-cutter influencer offers to performance creators and media buyers. He lists what works across the 7-9 figure brands his agency mana"
+    },
+    {
+      "id": "yt-ftSETM7r2t8",
+      "type": "youtube",
+      "title": "Keeping affiliates: fix landing page conversion and AOV so you can pay competitive commissions",
+      "url": "https://www.youtube.com/watch?v=ftSETM7r2t8",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 392,
+      "views": 42,
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "Fred argues the top reason affiliates churn is that brands send traffic to a low-converting homepage or product page. The fix is a high-converting funnel with a hero-product bundle offer and an upsell"
+    },
+    {
+      "id": "yt-JGCiPz64Gus",
+      "type": "youtube",
+      "title": "How Fred Jean-Bart finds elite affiliates at trade shows instead of cold outreach",
+      "url": "https://www.youtube.com/watch?v=JGCiPz64Gus",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 230,
+      "views": 51,
+      "topicIds": [],
+      "excerpt": "Fred says cold emails and DMs work, but his best and biggest affiliate partnerships come from face-to-face conversations at conferences like Affiliate Summit, Affiliate World and PI Live. In-person me"
+    },
+    {
+      "id": "yt-KD5NllS57n8",
+      "type": "youtube",
+      "title": "Scaling an affiliate program: content, friction-free systems, and multiplying partnerships",
+      "url": "https://www.youtube.com/watch?v=KD5NllS57n8",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 261,
+      "views": 43,
+      "topicIds": [],
+      "excerpt": "Fred outlines three levers for scaling an ecommerce affiliate channel without spending your own ad dollars: content that converts and attracts affiliates, systems that remove friction, and partnership"
+    },
+    {
+      "id": "yt-B8TULABKerw",
+      "type": "youtube",
+      "title": "How Performance Partners uses Impact to recruit, organize and pay affiliates for ecommerce brands",
+      "url": "https://www.youtube.com/watch?v=B8TULABKerw",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 1993,
+      "views": 161,
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred and Maddie from Impact walk through the platform: marketplace recruitment, prospect tracking, partner grouping, reporting, customer journey and contracts. Fred stresses treating recruitment as a "
+    },
+    {
+      "id": "yt-bTigdioUhbQ",
+      "type": "youtube",
+      "title": "Affiliate media buyers: why DTC brands should partner with the last true performance affiliates",
+      "url": "https://www.youtube.com/watch?v=bTigdioUhbQ",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 305,
+      "views": 54,
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred explains affiliate media buyers: marketers who spend their own money on paid traffic and earn a flat CPA on sales. He covers the EPC click arbitrage model, why they beat agency media buyers, and "
+    },
+    {
+      "id": "yt-nvsQ7KbB5B8",
+      "type": "youtube",
+      "title": "Before launching an affiliate program: fix conversion, offer, and brand presence first",
+      "url": "https://www.youtube.com/watch?v=nvsQ7KbB5B8",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 393,
+      "views": 98,
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "Fred Jean-Bart explains why many DTC brands aren't ready for affiliate marketing and what to have in place first. He covers foundational channels, conversion rate and offer improvements that raise aff"
+    },
+    {
+      "id": "yt-LCeZOYndijU",
+      "type": "youtube",
+      "title": "Why 90% of affiliate programs fail and how to make yours bulletproof",
+      "url": "https://www.youtube.com/watch?v=LCeZOYndijU",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 372,
+      "views": 52,
+      "topicIds": [],
+      "excerpt": "Fred argues affiliate programs fail because of the brand, not the affiliates: weak product-market fit, clunky signup, poor payment trust, flat commissions and no brand story. He outlines what winners "
+    },
+    {
+      "id": "yt-z3nWi_zlbE0",
+      "type": "youtube",
+      "title": "Treat affiliates like a sales team, not an audience: fixing the #1 affiliate program mistake",
+      "url": "https://www.youtube.com/watch?v=z3nWi_zlbE0",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 278,
+      "views": 45,
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart argues the biggest affiliate program mistake is treating affiliates as an audience instead of a remote sales team. He explains how this costs money (no engagement, no training, no resou"
+    },
+    {
+      "id": "yt-mE3eJwNIEFE",
+      "type": "youtube",
+      "title": "How to recruit top affiliates with zero connections: where to find them, what to offer, how to pitch",
+      "url": "https://www.youtube.com/watch?v=mE3eJwNIEFE",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 303,
+      "views": 118,
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred explains why affiliate recruitment feels hard and lays out a three-part approach: find affiliates where they already are, make a partnership-style offer, and send a short outreach message with pe"
+    },
+    {
+      "id": "yt-5KpVfWQ1uyk",
+      "type": "youtube",
+      "title": "What 9-figure brands know about affiliate: recruit high-intent, structure VIP deals, optimize like sales",
+      "url": "https://www.youtube.com/watch?v=5KpVfWQ1uyk",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 216,
+      "views": 116,
+      "topicIds": [],
+      "excerpt": "Fred explains why most affiliate programs underperform and the three things nine-figure brands do differently: recruit high-intent affiliates, structure irresistible deals, and actively optimize and s"
+    },
+    {
+      "id": "yt-3NlVaAk_Luw",
+      "type": "youtube",
+      "title": "Affiliate vs paid ads: why DTC brands should run both and how to launch affiliate",
+      "url": "https://www.youtube.com/watch?v=3NlVaAk_Luw",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 279,
+      "views": 145,
+      "topicIds": [],
+      "excerpt": "Fred argues ecommerce brands should treat affiliate as fuel on top of a solid paid, SEO, email and SMS foundation, not a replacement for paid ads. He gives three steps for launching an affiliate progr"
+    },
+    {
+      "id": "yt-849JnA2U114",
+      "type": "youtube",
+      "title": "Choosing an affiliate platform for media buyers: self-serve vs full-service networks",
+      "url": "https://www.youtube.com/watch?v=849JnA2U114",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 416,
+      "views": 179,
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred explains why affiliate media buyers, who spend their own capital on paid ads, are picky about platforms. He lists what they require (fast tracking, fast payouts, direct brand access, split testin"
+    },
+    {
+      "id": "yt-25SLEVgiN3U",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: 15 years of affiliate marketing lessons in 5 minutes",
+      "url": "https://www.youtube.com/watch?v=25SLEVgiN3U",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 405,
+      "views": 38,
+      "topicIds": [],
+      "excerpt": "Fred explains why most affiliate programs underperform and the three ingredients of a high-performing one: the right affiliates, a competitive offer, and ongoing optimization. He stresses treating rec"
+    },
+    {
+      "id": "yt-SSh20f6BMgc",
+      "type": "youtube",
+      "title": "How to Recruit Affiliates Like Sales Reps: Find, Motivate, Support",
+      "url": "https://www.youtube.com/watch?v=SSh20f6BMgc",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 323,
+      "views": 150,
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred Jean-Bart frames an affiliate program as an army of performance-based sales reps and lays out a three-step recruiting process. He covers where to find the best first affiliates, how to craft offe"
+    },
+    {
+      "id": "yt-kwYUsbqdpR0",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: Applying Hormozi's leverage and scale ideas to affiliate programs",
+      "url": "https://www.youtube.com/watch?v=kwYUsbqdpR0",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 415,
+      "views": 440,
+      "topicIds": [],
+      "excerpt": "Fred maps Alex Hormozi's themes of leverage, systems and continuous improvement onto affiliate marketing for ecommerce brands. He covers affiliates as a scalable sales team, win-win commissions, recru"
+    },
+    {
+      "id": "yt-tezml2CWR-w",
+      "type": "youtube",
+      "title": "When to launch an affiliate program: Fred Jean-Bart's readiness checklist and how to start small",
+      "url": "https://www.youtube.com/watch?v=tezml2CWR-w",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 380,
+      "views": 101,
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "Fred says there is no minimum store size for affiliate marketing. He gives three readiness checks: consistent revenue and cash reserves, product-market fit, and competitive commissions. Then he covers"
+    },
+    {
+      "id": "yt-o3yDn4kI7tI",
+      "type": "youtube",
+      "title": "How Performance Partners scaled a brand's affiliate program from $0 to $24M in one year",
+      "url": "https://www.youtube.com/watch?v=o3yDn4kI7tI",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 280,
+      "views": 143,
+      "topicIds": [],
+      "excerpt": "Fred walks through a client case where an affiliate program went from $0 to $24M in a year. The winning moves were recruiting top competitor affiliates personally, direct-response offers and landing p"
+    },
+    {
+      "id": "yt-VnEq2TTykfs",
+      "type": "youtube",
+      "title": "Affiliate media buyers: the fastest path to a seven-to-eight figure affiliate program",
+      "url": "https://www.youtube.com/watch?v=VnEq2TTykfs",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 990,
+      "views": 151,
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred explains why affiliate media buyers (agencies and paid-traffic experts running performance-based campaigns with their own money) drive most scale for DTC programs. He covers EPC economics, attrac"
+    },
+    {
+      "id": "yt-Fw6ZYPNIrl0",
+      "type": "youtube",
+      "title": "What 7 and 8 figure affiliate programs share: a relentless focus on top affiliates",
+      "url": "https://www.youtube.com/watch?v=Fw6ZYPNIrl0",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 398,
+      "views": 136,
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Fred Jean-Bart explains that 7 to 8 figure affiliate programs all focus relentlessly on top affiliates. They prioritize VIP relationships, invest in conversion-focused creatives and offers, build scal"
+    },
+    {
+      "id": "yt-sEZFSWumWjQ",
+      "type": "youtube",
+      "title": "How Performance Partners scaled Gains In Bulk's affiliate program past a paid media cap (client testimonial)",
+      "url": "https://www.youtube.com/watch?v=sEZFSWumWjQ",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 238,
+      "views": 111,
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "A short client testimonial where Gains In Bulk's CMO describes hitting a paid media spend cap, outsourcing affiliates to Performance Partners, and adding $30K GMV in three months. Fred only introduces"
+    },
+    {
+      "id": "yt-5uDRDyV_hMQ",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: 3 tools to build a successful affiliate program (tracking, prospecting, outreach)",
+      "url": "https://www.youtube.com/watch?v=5uDRDyV_hMQ",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 434,
+      "views": 128,
+      "topicIds": [],
+      "excerpt": "Fred lays out the three core tools for launching an ecommerce affiliate program: a tracking/network platform, a prospecting tool to find affiliates, and email outreach software for follow-up at scale."
+    },
+    {
+      "id": "yt-xzaSgGtiNQI",
+      "type": "youtube",
+      "title": "How Performance Partners runs affiliate programs for DTC brands: sales-driven recruiting and deal making",
+      "url": "https://www.youtube.com/watch?v=xzaSgGtiNQI",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 856,
+      "views": 603,
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "Fred Jean-Bart walks through the Performance Partners affiliate playbook. It covers a sales-pipeline approach to recruiting, deal making as the core skill, two managers per account, off-platform recru"
+    },
+    {
+      "id": "yt-nnbnVB1OzK0",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: Scale an affiliate program with outbound recruitment and a sales pipeline",
+      "url": "https://www.youtube.com/watch?v=nnbnVB1OzK0",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 839,
+      "views": 369,
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred argues most affiliate programs stall because they wait for inbound applications. He lays out an outbound, sales-style recruitment process: research, short outreach, calls for big partners, deal-m"
+    },
+    {
+      "id": "yt-Gi9zqhZLkV4",
+      "type": "youtube",
+      "title": "Fred Jean-Bart on sales-led affiliate recruitment: data-driven pitches, Wirecutter outreach, avoiding coupon sites",
+      "url": "https://www.youtube.com/watch?v=Gi9zqhZLkV4",
+      "publishedAt": "2026-07-29",
+      "outlet": "Dustin Howes",
+      "durationSec": 3073,
+      "views": 54,
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Fred joins a panel on affiliate innovation in 2026. He explains when to get affiliates on calls, how a human, data-backed pitch landed Wirecutter, why conversion rate beats deal structure, why his age"
+    },
+    {
+      "id": "yt-tKRe3sG0wvs",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: recruiting affiliates with a sales-led, call-first approach and media buyers",
+      "url": "https://www.youtube.com/watch?v=tKRe3sG0wvs",
+      "publishedAt": "2023-11-29",
+      "outlet": "Dustin Howes",
+      "durationSec": 1662,
+      "views": 115,
+      "topicIds": [],
+      "excerpt": "Fred explains how his agency Performance Partners recruits affiliates for B2B and DTC brands by treating affiliate management as sales and getting affiliates on Zoom calls. He covers diversifying affi"
+    },
+    {
+      "id": "yt-Bt-6Y7eqj0k",
+      "type": "youtube",
+      "title": "Affiliate strategy: why media buyer affiliates and outbound recruiting drive scalable DTC growth",
+      "url": "https://www.youtube.com/watch?v=Bt-6Y7eqj0k",
+      "publishedAt": "2024-11-29",
+      "outlet": "Business Strategies TV",
+      "durationSec": 1905,
+      "views": 101,
+      "topicIds": [],
+      "excerpt": "Fred explains the four affiliate types and why performance media buyers allow aggressive scaling for 7-8 figure DTC brands. He covers readiness prerequisites, why programs fail without outbound recrui"
+    },
+    {
+      "id": "yt-OFtrJwvFESc",
+      "type": "youtube",
+      "title": "3 biggest affiliate program mistakes ecommerce brands make and how Fred Jean-Bart fixes them",
+      "url": "https://www.youtube.com/watch?v=OFtrJwvFESc",
+      "publishedAt": "2025-11-29",
+      "outlet": "Fred Jean-Bart | Performance Partners",
+      "durationSec": 700,
+      "views": 125,
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart outlines three common ecommerce affiliate mistakes: recruiting the wrong affiliates, uncompetitive incentives, and set-it-and-forget-it communication. Fixes: define an ideal affiliate p"
+    },
+    {
+      "id": "yt-7ffbcGeaXaw",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: Why affiliate programs run on 5-10 partners and LTV-based payouts",
+      "url": "https://www.youtube.com/watch?v=7ffbcGeaXaw",
+      "publishedAt": "2024-11-29",
+      "outlet": "Profit With A Plan Podcast",
+      "durationSec": 2098,
+      "views": 58,
+      "topicIds": [],
+      "excerpt": "Fred explains affiliate marketing to a general business audience: the four affiliate types, why a handful of quality partners drive most revenue, and how top programs pay off LTV rather than first-ord"
+    },
+    {
+      "id": "yt-JM-gfkr6CKM",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: why affiliate programs fail and how to manage affiliates (When It Worked)",
+      "url": "https://www.youtube.com/watch?v=JM-gfkr6CKM",
+      "publishedAt": "2023-11-29",
+      "outlet": "Julian Leahy",
+      "durationSec": 1640,
+      "views": 45,
+      "topicIds": [],
+      "excerpt": "Fred explains what affiliate networks do and the biggest mistakes brands make: no strategy and a \"build it and they will come\" mindset. He covers affiliate management basics (responsiveness, partnersh"
+    },
+    {
+      "id": "yt-2vE5Pll3Wtw",
+      "type": "youtube",
+      "title": "Paid media affiliate programs: how Fred Jean-Bart builds offers that attract top media buyers",
+      "url": "https://www.youtube.com/watch?v=2vE5Pll3Wtw",
+      "publishedAt": "2023-11-29",
+      "outlet": "Azizi Podcast",
+      "durationSec": 1998,
+      "views": 45,
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred explains organic vs paid-media affiliates and why most brand programs fail to attract the latter. He covers what makes a program attractive (payout above CAC, raw content, shared test budgets, pr"
+    },
+    {
+      "id": "yt-sUZFrRbzpx0",
+      "type": "youtube",
+      "title": "Fred Jean-Bart on the future of affiliate marketing: performance, funnels, and media buyers",
+      "url": "https://www.youtube.com/watch?v=sUZFrRbzpx0",
+      "publishedAt": "2023-11-29",
+      "outlet": "The KAJ Masterclass LIVE",
+      "durationSec": 1792,
+      "views": 38,
+      "topicIds": [],
+      "excerpt": "Fred explains how brands can compete for affiliates through conversion rate and strategy rather than payout alone. He covers why a handful of affiliates drive most revenue, the shift toward upfront fe"
+    },
+    {
+      "id": "yt-CGr4wVcR7MQ",
+      "type": "youtube",
+      "title": "Fred Jean-Bart: Trust, deal-making and human recruiting in affiliate marketing",
+      "url": "https://www.youtube.com/watch?v=CGr4wVcR7MQ",
+      "publishedAt": "2026-03-01",
+      "outlet": "Affiverse",
+      "durationSec": 1766,
+      "views": 23,
+      "topicIds": [],
+      "excerpt": "Fred, founder of Performance Partners, explains why recruiting top affiliates still depends on human pitching, calls and deal-making, even as AI handles prospecting. He also covers trust-building, med"
+    },
+    {
+      "id": "yt-_Ftlz1ZGQH0",
+      "type": "youtube",
+      "title": "Scaling DTC with super affiliates: paid media buyers, test budgets, LTV-backed CPAs, relationships",
+      "url": "https://www.youtube.com/watch?v=_Ftlz1ZGQH0",
+      "publishedAt": "2023-11-29",
+      "outlet": "Yaron Been",
+      "durationSec": 2812,
+      "views": 32,
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred explains the two affiliate buckets (organic vs paid media buyers) and why DTC brands should add affiliate only on a solid foundation. He covers how LTV funds high fixed CPAs, how to recruit and v"
+    },
+    {
+      "id": "yt-JCwTFa0l9kg",
+      "type": "youtube",
+      "title": "Affiliate marketing for DTC brands: media buyers, landing pages, program management",
+      "url": "https://www.youtube.com/watch?v=JCwTFa0l9kg",
+      "publishedAt": "2024-11-29",
+      "outlet": "Depictions Media",
+      "durationSec": 2968,
+      "views": 2,
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "Fred explains his 15 years in affiliate marketing and the overlooked media buyer affiliate type. He covers why most merchant programs fail, his setup process for DTC brands (tracking, networks, landin"
+    },
+    {
+      "id": "essay-affiliate-marketing-for-dtc-brands-before-you-launch-an-affi",
+      "type": "essay",
+      "title": "Before launching an affiliate program: fix funnel, offer, and brand legitimacy first",
+      "url": "https://www.performancepartners.agency/blog/affiliate-marketing-for-dtc-brands-before-you-launch-an-affiliate-program-fix-this-first",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "Fred argues affiliate marketing amplifies what already works rather than fixing a weak business. Fix conversion rate, build a same-session offer, recover leaking traffic, look credible online, and giv"
+    },
+    {
+      "id": "essay-what-commission-structure-works-best-for-my-industry-vertica",
+      "type": "essay",
+      "title": "Commission structure by vertical: benchmark competitors, then use the 90/10 rule for custom deals",
+      "url": "https://www.performancepartners.agency/blog/what-commission-structure-works-best-for-my-industry-vertical-affiliate-program-strategy",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "Fred Jean-Bart lays out a framework for setting affiliate commissions. Research competitors and position just above them, then run a standard offer for most affiliates and custom deals for the top 10%"
+    },
+    {
+      "id": "essay-what-should-i-budget-for-affiliate-commissions-in-my-industr",
+      "type": "essay",
+      "title": "Budgeting affiliate commissions: work backward from unit economics, then layer tiers and flat fees",
+      "url": "https://www.performancepartners.agency/blog/what-should-i-budget-for-affiliate-commissions-in-my-industry",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "Fred explains how to set an affiliate commission budget by starting from gross profit per order rather than copying competitors. He covers industry benchmarks, tiered commissions, placement fees and b"
+    },
+    {
+      "id": "essay-should-i-offer-flat-fees-or-stick-to-performance-based-commi",
+      "type": "essay",
+      "title": "Flat fees vs performance commissions: matching pay structure to how each affiliate drives value",
+      "url": "https://www.performancepartners.agency/blog/should-i-offer-flat-fees-or-stick-to-performance-based-commissions",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "Fred argues performance commissions are the backbone of affiliate programs but miss top-funnel creators. He lays out when flat fees or hybrid deals make sense, how to run the economics, and how to imp"
+    },
+    {
+      "id": "essay-the-fastest-way-to-build-a-1-million-affiliate-program",
+      "type": "essay",
+      "title": "Why affiliate media buyers are the fastest path to a $1M affiliate program",
+      "url": "https://www.performancepartners.agency/blog/the-fastest-way-to-build-a-1-million-affiliate-program",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred argues most programs cap out because they lean on influencers, review sites and coupon sites with fixed audiences. Affiliate media buyers, who spend their own money on paid ads and earn on CPA, s"
+    },
+    {
+      "id": "essay-3-biggest-affiliate-program-mistakes-and-how-to-fix-them",
+      "type": "essay",
+      "title": "Three affiliate program mistakes: wrong affiliates, weak incentives, poor relationship management",
+      "url": "https://www.performancepartners.agency/blog/3-biggest-affiliate-program-mistakes-and-how-to-fix-them",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart outlines the three biggest mistakes ecommerce brands make with affiliate programs and how to fix each. He covers recruiting a defined set of high-value affiliates, building competitive "
+    },
+    {
+      "id": "essay-how-to-scale-your-affiliate-program-beyond-100k-monthly",
+      "type": "essay",
+      "title": "How to scale an affiliate program past $100K/month: enablement, segmentation, channels, offer, team",
+      "url": "https://www.performancepartners.agency/blog/how-to-scale-your-affiliate-program-beyond-100k-monthly",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred argues that past $100K/month, growth comes from enabling and segmenting existing affiliates, diversifying channels, strengthening the offer and EPC, and building a specialized team, not from more"
+    },
+    {
+      "id": "essay-the-1-tip-for-scaling-an-affiliate-program-to-7-8-figures",
+      "type": "essay",
+      "title": "Fred Jean-Bart: Scale an affiliate program to 7-8 figures with outbound recruitment",
+      "url": "https://www.performancepartners.agency/blog/the-1-tip-for-scaling-an-affiliate-program-to-7-8-figures",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred argues the single biggest lever for scaling an affiliate program is proactive outbound recruitment instead of waiting for inbound applications. He lays out a four-step process: identify high-valu"
+    },
+    {
+      "id": "essay-how-to-create-an-affiliate-program-that-attracts-quality-par",
+      "type": "essay",
+      "title": "How to build an affiliate program that attracts quality partners: commissions, vetting, support, tracking",
+      "url": "https://www.performancepartners.agency/blog/how-to-create-an-affiliate-program-that-attracts-quality-partners",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart lays out how a DTC brand can make its affiliate program attractive to selective, high-quality partners. He covers commission levels and tiers, ideal affiliate profiles, application vett"
+    },
+    {
+      "id": "essay-how-do-i-break-through-affiliate-program-revenue-plateaus",
+      "type": "essay",
+      "title": "Breaking affiliate revenue plateaus: seven strategies and what to avoid",
+      "url": "https://www.performancepartners.agency/blog/how-do-i-break-through-affiliate-program-revenue-plateaus",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred Jean-Bart frames affiliate plateaus as normal and breakable, written mostly from the affiliate/publisher's side. He covers why revenue stalls and seven fixes: diversify traffic, optimize existing"
+    },
+    {
+      "id": "essay-10-proven-affiliate-recruitment-strategies-that-work-in-2025",
+      "type": "essay",
+      "title": "Fred Jean-Bart's 10 affiliate recruitment strategies for DTC brands in 2025",
+      "url": "https://www.performancepartners.agency/blog/10-proven-affiliate-recruitment-strategies-that-work-in-2025",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred lays out a recruitment playbook used to grow 7- and 8-figure DTC affiliate programs. It covers what top affiliates want, where to find them, building a dream list, transparent metrics, strong off"
+    },
+    {
+      "id": "essay-how-do-i-compete-with-bigger-brands-for-top-affiliates",
+      "type": "essay",
+      "title": "How to compete with bigger brands for top affiliates: commissions, support, and personal outreach",
+      "url": "https://www.performancepartners.agency/blog/how-do-i-compete-with-bigger-brands-for-top-affiliates",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred argues smaller brands win top affiliates by out-strategizing big brands, not outspending them. He covers commission tiers, white-glove support, conversion optimization, exclusivity, transparency,"
+    },
+    {
+      "id": "essay-how-do-i-find-high-quality-affiliates-beyond-coupon-sites",
+      "type": "essay",
+      "title": "How to find high-quality affiliates beyond coupon sites by recruiting like a sales team",
+      "url": "https://www.performancepartners.agency/blog/how-do-i-find-high-quality-affiliates-beyond-coupon-sites",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred argues that premium affiliates (creators, review sites, niche publishers) never apply on their own, so recruitment must run like an outbound sales channel. He covers mining competitors' affiliate"
+    },
+    {
+      "id": "essay-7-reasons-your-affiliate-program-is-stuck-at-10k-and-how-to-",
+      "type": "essay",
+      "title": "Why affiliate programs stall at $10K/month and the 7 system fixes to scale past it",
+      "url": "https://www.performancepartners.agency/blog/7-reasons-your-affiliate-program-is-stuck-at-10k-and-how-to-scale-beyond-it",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Fred argues affiliate programs plateau around $10K/month because of weak systems, not lack of demand. He lists seven gaps: recruitment, stale offers, activation, relationships and deals, optimization "
+    },
+    {
+      "id": "essay-heres-my-1-tip-for-scaling-an-affiliate-program-the-secret-r",
+      "type": "essay",
+      "title": "Fred Jean-Bart: Scale an affiliate program with outbound recruitment run like a sales pipeline",
+      "url": "https://www.performancepartners.agency/blog/heres-my-1-tip-for-scaling-an-affiliate-program-the-secret-revealed",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "Fred argues the main difference between affiliate programs that scale and those that stall is outbound recruitment. He covers the roadblocks (awareness, passive waiting, thin pipeline) and a 4-step pl"
+    },
+    {
+      "id": "essay-traditional-affiliates-vs-media-buyers-the-best-starting-poi",
+      "type": "essay",
+      "title": "Traditional affiliates vs media buyers: why to start with traditional affiliates and when to add media buyers",
+      "url": "https://www.performancepartners.agency/blog/traditional-affiliates-vs-media-buyers-the-best-starting-point-for-your-affiliate-program",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "Fred argues most brands launching an affiliate program should start with traditional affiliates (content, creators, coupon partners) because they are easier to recruit, flexible on commission, and pre"
+    },
+    {
+      "id": "essay-how-to-build-relationships-with-affiliate-managers-at-big-ag",
+      "type": "essay",
+      "title": "How to build relationships with affiliate managers at big networks and agencies",
+      "url": "https://www.performancepartners.agency/blog/how-to-build-relationships-with-affiliate-managers-at-big-agencies",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred argues affiliate management is a people business. Affiliates who earn top commissions and get exclusive offers research managers, lead with value, communicate consistently, show up in person and "
+    },
+    {
+      "id": "essay-3-must-have-tools-to-build-a-high-performing-affiliate-progr",
+      "type": "essay",
+      "title": "Fred Jean-Bart's 3-tool stack for building a high-performing affiliate program",
+      "url": "https://www.performancepartners.agency/blog/3-must-have-tools-to-build-a-high-performing-affiliate-program",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [],
+      "excerpt": "Fred lays out the three tools every ecommerce affiliate program needs: tracking software, prospecting software, and email outreach software. He stresses choosing a platform that fits the affiliate typ"
+    },
+    {
+      "id": "essay-why-your-affiliates-arent-scaling-traffic-7-hidden-roadblock",
+      "type": "essay",
+      "title": "Why affiliates aren't scaling traffic: 7 program roadblocks Fred Jean-Bart says brands create",
+      "url": "https://www.performancepartners.agency/blog/why-your-affiliates-arent-scaling-traffic-7-hidden-roadblocks-solutions",
+      "publishedAt": null,
+      "outlet": "www.performancepartners.agency",
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Fred argues that when affiliates stall, the program usually creates the barriers, not lazy partners. He covers fixes for commission tiers, conversion data, paid-traffic creative, approval speed, landi"
+    },
+    {
+      "id": "li-7006603349554868224",
+      "type": "linkedin_post",
+      "title": "Hi, I'm Fred, and I left a high-paying job to start a business that eventually failed. Thi",
+      "url": "https://www.linkedin.com/posts/fjeanbart_hi-im-fred-and-i-left-a-high-paying-job-activity-7006603349554868224-z7nt",
+      "publishedAt": "2022-12-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Hi, I'm Fred, and I left a high-paying job to start a business that eventually failed.\nThis year I tried again, and here's how it's going:\n\nI helped optimize an affiliate program for a client that all"
+    },
+    {
+      "id": "li-7013488691310460928",
+      "type": "linkedin_post",
+      "title": "I build affiliate programs that deliver 100s of paying customers daily to DTC brands in th",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-build-affiliate-programs-that-deliver-100s-activity-7013488691310460928-sdvE",
+      "publishedAt": "2022-12-27",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I build affiliate programs that deliver 100s of paying customers daily to DTC brands in the health and fitness vertical.\n\nWhat is an affiliate program?\n\nFirst, let me define for you what affiliate mar"
+    },
+    {
+      "id": "li-7028728262038032384",
+      "type": "linkedin_post",
+      "title": "The key to being successful in affiliate marketing is by building relationships.. Look, in",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-key-to-being-successful-in-affiliate-activity-7028728262038032384-w7PC",
+      "publishedAt": "2023-02-07",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The key to being successful in affiliate marketing is by building relationships..\n\nLook, in our industry; everything is online...\n\n- I network through instant messages.\n- I network through LinkedIn.\n-"
+    },
+    {
+      "id": "li-7130181342465585152",
+      "type": "linkedin_post",
+      "title": "Discover the top 5 affiliate networks most marketers don't even know exist (hint, it's not",
+      "url": "https://www.linkedin.com/posts/fjeanbart_discover-the-top-5-affiliate-networks-most-activity-7130181342465585152-Ri8O",
+      "publishedAt": "2023-11-14",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Discover the top 5 affiliate networks most marketers don't even know exist (hint, it's not CJ, Impact, Awin, SAS or Clicbank)\n\nThe key to building a profitable 7-8 figure affiliate program is by partn"
+    },
+    {
+      "id": "li-7175831898450001920",
+      "type": "linkedin_post",
+      "title": "If you want to scale the affiliate program for your DTC brand, then 4-6 high-quality affil",
+      "url": "https://www.linkedin.com/posts/fjeanbart_if-you-want-to-scale-the-affiliate-program-activity-7175831898450001920-3LWS",
+      "publishedAt": "2024-03-19",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If you want to scale the affiliate program for your DTC brand, then 4-6 high-quality affiliates are all you need.\n\nYou don't need hundreds of affiliates to make your program successful. Really, you do"
+    },
+    {
+      "id": "li-7178367600387665920",
+      "type": "linkedin_post",
+      "title": "Is your affiliate program stuck in neutral and not moving forward? The roadblock might be ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_webinar-affiliatemarketing-dtc-activity-7178367600387665920-AIHh",
+      "publishedAt": "2024-03-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Is your affiliate program stuck in neutral and not moving forward? The roadblock might be working with the wrong affiliates. It's like fueling a sports car with the wrong gas—it just won't go as fast "
+    },
+    {
+      "id": "li-7307372242374402048",
+      "type": "linkedin_post",
+      "title": "When Should You Start an Affiliate Program? E-commerce founders often ask: How big should ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_is-your-ecom-store-ready-for-affiliate-marketing-activity-7307372242374402048-8YQV",
+      "publishedAt": "2025-03-17",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "When Should You Start an Affiliate Program?\n\nE-commerce founders often ask: How big should my store be before launching affiliate marketing?\n\nThe truth is, there’s no set number, but here’s what you n"
+    },
+    {
+      "id": "li-7315443494741778432",
+      "type": "linkedin_post",
+      "title": "The #1 mistake that's killing your affiliate program? Thinking of affiliates as followers ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-1-mistake-killing-your-affiliate-program-activity-7315443494741778432-TjXG",
+      "publishedAt": "2025-04-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The #1 mistake that's killing your affiliate program?\n\nThinking of affiliates as followers instead of sales drivers.\n\nYour affiliates aren’t just link pushers. They’re a remote sales force that needs "
+    },
+    {
+      "id": "li-7315337244221849600",
+      "type": "linkedin_post",
+      "title": "2009: I started as a jr. affiliate manager. 2025: Scaling my affiliate marketing company t",
+      "url": "https://www.linkedin.com/posts/fjeanbart_2009-i-started-as-a-jr-affiliate-manager-activity-7315337244221849600-zK9j",
+      "publishedAt": "2025-04-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "2009: I started as a jr. affiliate manager.\n2025: Scaling my affiliate marketing company to 7-figures.\nIt's been a 16-year journey in affiliate marketing.\n\nHere are 9 rules for affiliate marketing tha"
+    },
+    {
+      "id": "li-7316068015756742656",
+      "type": "linkedin_post",
+      "title": "We recently helped a premium bedding company make an additional $100K in 5 months. And we ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_we-recently-helped-a-premium-bedding-company-activity-7316068015756742656-QKAs",
+      "publishedAt": "2025-04-10",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "We recently helped a premium bedding company make an additional $100K in 5 months.\n\nAnd we avoided 3 affiliate marketing mistakes that 99% of DTC brands make.\n \nAfter 15+ years in affiliate marketing,"
+    },
+    {
+      "id": "li-7318238940832903168",
+      "type": "linkedin_post",
+      "title": "2022: Officially started Performance Partners. 2023: Hired the first employee. 2024: Gener",
+      "url": "https://www.linkedin.com/posts/fjeanbart_2022-officially-started-performance-partners-activity-7318238940832903168-cC43",
+      "publishedAt": "2025-04-16",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "2022: Officially started Performance Partners.\n2023: Hired the first employee.\n2024: Generated $24 million for clients.\n2025: We are on track to 3x our revenue.\n\nIf I had to start from scratch today…\n"
+    },
+    {
+      "id": "li-7401965913039970304",
+      "type": "linkedin_post",
+      "title": "I’m 41, running a 7-figure affiliate marketing agency remotely and have generated $250M fo",
+      "url": "https://www.linkedin.com/posts/fjeanbart_im-41-running-a-7-figure-affiliate-marketing-activity-7401965913039970304-U3FI",
+      "publishedAt": "2025-12-03",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I’m 41, running a 7-figure affiliate marketing agency remotely and have generated $250M for my clients in the last 17 years.\n\n2009: I started as a jr. affiliate manager.\n2025: Building & scaling Perfo"
+    },
+    {
+      "id": "li-7320779039294586880",
+      "type": "linkedin_post",
+      "title": "The #1 mistake 99% of D2C brands make with affiliate marketing: They treat their affiliate",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-1-mistake-99-of-d2c-brands-make-with-activity-7320779039294586880-dcCG",
+      "publishedAt": "2025-04-23",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The #1 mistake 99% of D2C brands make with affiliate marketing:\nThey treat their affiliate program like a marketing channel.\n\nBecause it’s not. It’s actually a sales channel.\n\nUnlike paid ads, affilia"
+    },
+    {
+      "id": "li-7321141838831099904",
+      "type": "linkedin_post",
+      "title": "I talk to 7–10 eCom founders every week. Most of them think affiliates will fix their busi",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-talk-to-710-ecom-founders-every-week-activity-7321141838831099904-DVXF",
+      "publishedAt": "2025-04-24",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I talk to 7–10 eCom founders every week.\n\nMost of them think affiliates will fix their business.\n\nI tell them the same thing every time:\n\n“Affiliates won’t fix a broken product or funnel.\nThey’re fuel"
+    },
+    {
+      "id": "li-7322953939304202241",
+      "type": "linkedin_post",
+      "title": "In 2022, I took the biggest bet of my life. At the most challenging time… I was consulting",
+      "url": "https://www.linkedin.com/posts/fjeanbart_in-2022-i-took-the-biggest-bet-of-my-life-activity-7322953939304202241-CXld",
+      "publishedAt": "2025-04-29",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "In 2022, I took the biggest bet of my life.\nAt the most challenging time…\n\nI was consulting on the side. Picking up clients.\nMaking more money than ever.\n\nIn every job I had, I made the founders a lot"
+    },
+    {
+      "id": "li-7325180185224318978",
+      "type": "linkedin_post",
+      "title": "The future of affiliate marketing? Paid media buyers. In 2024, we helped an 8-figure eCom ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-future-of-affiliate-marketing-paid-media-activity-7325180185224318978-gVPU",
+      "publishedAt": "2025-05-05",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The future of affiliate marketing?\nPaid media buyers.\n\nIn 2024, we helped an 8-figure eCom brand generate $24M in affiliate revenue.\n\nKnow who drove that result?\nNot influencers.\nNot content publisher"
+    },
+    {
+      "id": "li-7326940320892420096",
+      "type": "linkedin_post",
+      "title": "99% of affiliate programs plateau after 90 days. This is what you MUST do to avoid it: Her",
+      "url": "https://www.linkedin.com/posts/fjeanbart_99-of-affiliate-programs-plateau-after-90-activity-7326940320892420096-Zx8C",
+      "publishedAt": "2025-05-10",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "99% of affiliate programs plateau after 90 days.\nThis is what you MUST do to avoid it:\n\nHere’s the cycle we see all the time:\n\n1. Brands launch an affiliate program with excitement.\n2. They invest res"
+    },
+    {
+      "id": "li-7327672124565848064",
+      "type": "linkedin_post",
+      "title": "I just hit 7,000 followers on LinkedIn. So let me re-introduce myself to all the new faces",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-just-hit-7000-followers-on-linkedin-so-activity-7327672124565848064-lT-S",
+      "publishedAt": "2025-05-12",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I just hit 7,000 followers on LinkedIn.\nSo let me re-introduce myself to all the new faces:\n\nI’m Fred, CEO of Performance Partners.\n\n2009: Joined Mundo Media as a Jr. affiliate manager.\n2013: Managed "
+    },
+    {
+      "id": "li-7328765884968116224",
+      "type": "linkedin_post",
+      "title": "A common affiliate marketing myth: ‘Coupon sites DON’T work.’ People say they’re useless. ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-common-affiliate-marketing-myth-coupon-activity-7328765884968116224-TPx-",
+      "publishedAt": "2025-05-15",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A common affiliate marketing myth:\n‘Coupon sites DON’T work.’\n\nPeople say they’re useless. Scammy.\n\nI don’t agree.\n\nCoupon sites aren’t good or bad.\nThey’re just a tool.\n\nNot every brand can afford to"
+    },
+    {
+      "id": "li-7335999187861295105",
+      "type": "linkedin_post",
+      "title": "7 affiliate marketing best practices for DTC brands (That we used to generate $24M in 2024",
+      "url": "https://www.linkedin.com/posts/fjeanbart_7-affiliate-marketing-best-practices-for-activity-7335999187861295105-AOXh",
+      "publishedAt": "2025-06-04",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "7 affiliate marketing best practices for DTC brands\n(That we used to generate $24M in 2024)\n\n1. Proactively recruit affiliates.\n\nTop affiliates won’t come to you. They’re busy and in demand. Build a l"
+    },
+    {
+      "id": "li-7344710594081583104",
+      "type": "linkedin_post",
+      "title": "An underrated aspect of entrepreneurship that I realized after scaling Performance Partner",
+      "url": "https://www.linkedin.com/posts/fjeanbart_an-underrated-aspect-of-entrepreneurship-activity-7344710594081583104-1tvt",
+      "publishedAt": "2025-06-28",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "An underrated aspect of entrepreneurship that I realized after scaling Performance Partners to 10+ people as a remote team:\n\nWatching your team grow and mature…\n\nI started the company as a 1-person bu"
+    },
+    {
+      "id": "li-7353400349862350851",
+      "type": "linkedin_post",
+      "title": "I have scaled 45 DTC brands in the last 3 years. Here’s what differentiates an 8-fig affil",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-have-scaled-45-dtc-brands-in-the-last-3-activity-7353400349862350851-lv3x",
+      "publishedAt": "2025-07-22",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I have scaled 45 DTC brands in the last 3 years. Here’s what differentiates an 8-fig affiliate program from a 6-fig affiliate program.\n\nUsually, the 6-fig. affiliate programs:\n\n- Rely on inbound affil"
+    },
+    {
+      "id": "li-7354485833401315328",
+      "type": "linkedin_post",
+      "title": "Here’s what I do differently to recruit the top 1% affiliates for my clients (and retain t",
+      "url": "https://www.linkedin.com/posts/fjeanbart_heres-what-i-do-differently-to-recruit-the-activity-7354485833401315328-DKXX",
+      "publishedAt": "2025-07-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Here’s what I do differently to recruit the top 1% affiliates for my clients (and retain them for YEARS!):\n\nLook, cold outreach does work. \nWe also run email marketing campaigns and DM automations to "
+    },
+    {
+      "id": "li-7355928974671204353",
+      "type": "linkedin_post",
+      "title": "Last month, our team made a decision that cost a client around $30,000 in lost revenue. I ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_last-month-our-team-made-a-decision-that-activity-7355928974671204353-d_6x",
+      "publishedAt": "2025-07-29",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Last month, our team made a decision that cost a client around $30,000 in lost revenue.\nI wish I could’ve avoided that.\n\nSo we had our weekly call with our client in the home services niche.\n\nWe discu"
+    },
+    {
+      "id": "li-7357381730703454209",
+      "type": "linkedin_post",
+      "title": "We’ve scaled 24 affiliate programs in the last 6 months. 3 strategies that are WORKING rig",
+      "url": "https://www.linkedin.com/posts/fjeanbart_weve-scaled-24-affiliate-programs-in-the-activity-7357381730703454209-i4FG",
+      "publishedAt": "2025-08-02",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "commissions-and-deals"
+      ],
+      "excerpt": "We’ve scaled 24 affiliate programs in the last 6 months. \n3 strategies that are WORKING right NOW:\n\n1. Tiered commissions that drive scale:\n\nFlat commission rates are the biggest deal-breakers for the"
+    },
+    {
+      "id": "li-7358836557799198720",
+      "type": "linkedin_post",
+      "title": "I have set up 300+ affiliate programs in 16 years. 3 scenarios when a DTC brand shouldn’t ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-have-set-up-300-affiliate-programs-in-activity-7358836557799198720-ubTH",
+      "publishedAt": "2025-08-06",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "readiness-and-conversion"
+      ],
+      "excerpt": "I have set up 300+ affiliate programs in 16 years. 3 scenarios when a DTC brand shouldn’t build an affiliate program (& what to do instead):\n\n1. Your margins are too tight to support commissions.\n\nIf "
+    },
+    {
+      "id": "li-7361737685822066689",
+      "type": "linkedin_post",
+      "title": "We have generated $50M for our clients in the last 12 months. A simple 4-step framework to",
+      "url": "https://www.linkedin.com/posts/fjeanbart_we-have-generated-50m-for-our-clients-in-activity-7361737685822066689-giBg",
+      "publishedAt": "2025-08-14",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "We have generated $50M for our clients in the last 12 months. \nA simple 4-step framework to stay ahead in affiliate marketing:\n\nStep 1: Audit your current partner list\n\nAsk yourself:\n\n- Who's actually"
+    },
+    {
+      "id": "li-7363548338878611457",
+      "type": "linkedin_post",
+      "title": "All it took was just fixing the ‘partner economics’ to generate $8M in 11 months. Last yea",
+      "url": "https://www.linkedin.com/posts/fjeanbart_all-it-took-was-just-fixing-the-partner-activity-7363548338878611457-ft_Z",
+      "publishedAt": "2025-08-19",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "All it took was just fixing the ‘partner economics’ to generate $8M in 11 months. Last year, we worked with a premium cannabis brand to scale their in-house affiliate program, as they were struggling "
+    },
+    {
+      "id": "li-7364268746619670530",
+      "type": "linkedin_post",
+      "title": "After talking to 22 founders in the last 50 days, I found one thing that *almost* every DT",
+      "url": "https://www.linkedin.com/posts/fjeanbart_after-talking-to-22-founders-in-the-last-activity-7364268746619670530-7-kA",
+      "publishedAt": "2025-08-21",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "After talking to 22 founders in the last 50 days, I found one thing that *almost* every DTC founder forgets: Affiliates CAN’T save your program. It takes something more than that.\n\nBrands want to “sca"
+    },
+    {
+      "id": "li-7368257306540638209",
+      "type": "linkedin_post",
+      "title": "Here’s how I scale affiliate programs past $10K/ Mo (without recruiting a single NEW affil",
+      "url": "https://www.linkedin.com/posts/fjeanbart_heres-how-i-scale-affiliate-programs-past-activity-7368257306540638209-WtSS",
+      "publishedAt": "2025-09-01",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "Here’s how I scale affiliate programs past $10K/ Mo (without recruiting a single NEW affiliate). Steal the 5-step framework:\n\n1. The 80/20 affiliate audit\n\nPull revenue reports and rank all affiliates"
+    },
+    {
+      "id": "li-7369372932118122496",
+      "type": "linkedin_post",
+      "title": "If I had only 72 hours to set up an affiliate program to scale it from $10K to $100K, here",
+      "url": "https://www.linkedin.com/posts/fjeanbart_if-i-had-only-72-hours-to-set-up-an-affiliate-activity-7369372932118122496-7kSd",
+      "publishedAt": "2025-09-04",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If I had only 72 hours to set up an affiliate program to scale it from $10K to $100K, here’s what I’d focus on:\n\n1. Audit affiliate performance and optimize\n\nMost programs have affiliate goldmines jus"
+    },
+    {
+      "id": "li-7371151654538104832",
+      "type": "linkedin_post",
+      "title": "How to make sure nobody joins your program and it remains stuck at 15K/ month: 1. Offer th",
+      "url": "https://www.linkedin.com/posts/fjeanbart_how-to-make-sure-nobody-joins-your-program-activity-7371151654538104832-ZpD1",
+      "publishedAt": "2025-09-09",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "How to make sure nobody joins your program and it remains stuck at 15K/ month:\n\n1. Offer the same boring 10% commission that every other brand offers.\n\n2. Wait for affiliates to magically knock on you"
+    },
+    {
+      "id": "li-7372616497359220736",
+      "type": "linkedin_post",
+      "title": "Over the last few years, I’ve seen dozens of affiliate programs try to scale to 7 figures.",
+      "url": "https://www.linkedin.com/posts/fjeanbart_over-the-last-few-years-ive-seen-dozens-activity-7372616497359220736-60lQ",
+      "publishedAt": "2025-09-13",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Over the last few years, I’ve seen dozens of affiliate programs try to scale to 7 figures. Most stall out before they even get close. Together with our team at Performance Partners, I’ve picked 5 leve"
+    },
+    {
+      "id": "li-7380254828414947328",
+      "type": "linkedin_post",
+      "title": "AI is changing the affiliate marketing industry silently. Here's something I've been think",
+      "url": "https://www.linkedin.com/posts/fjeanbart_ai-is-changing-the-affiliate-marketing-industry-activity-7380254828414947328-Xy5-",
+      "publishedAt": "2025-10-04",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "AI is changing the affiliate marketing industry silently. \nHere's something I've been thinking about lately:\n\nB2B affiliate marketing is messy. Way messier than B2C. You've got these incredibly long s"
+    },
+    {
+      "id": "li-7383475100500668416",
+      "type": "linkedin_post",
+      "title": "I’m 41, a 2nd-generation immigrant, running a 7-figure affiliate marketing agency remotely",
+      "url": "https://www.linkedin.com/posts/fjeanbart_im-41-a-2nd-generation-immigrant-running-activity-7383475100500668416-ncJe",
+      "publishedAt": "2025-10-13",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I’m 41, a 2nd-generation immigrant, running a 7-figure affiliate marketing agency remotely and have generated $250M for my clients in the last 17 years.\n\nHere are the 5 rules of life I live by:\n\n1. No"
+    },
+    {
+      "id": "li-7388211232832458752",
+      "type": "linkedin_post",
+      "title": "TikTok’s latest ad policy update proves only one thing, and that is - creative is now comp",
+      "url": "https://www.linkedin.com/posts/fjeanbart_tiktoks-latest-ad-policy-update-proves-only-activity-7388211232832458752-1nh2",
+      "publishedAt": "2025-10-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "TikTok’s latest ad policy update proves only one thing, and that is - creative is now compliance. For DTC brands running affiliate programs, this matters a lot.\n\nLow-quality visuals, clickbait phrases"
+    },
+    {
+      "id": "li-7391814019935866880",
+      "type": "linkedin_post",
+      "title": "We recruited 29 media buyers to scale 2 beauty brands to $100K/month. Here are 3 ways we m",
+      "url": "https://www.linkedin.com/posts/fjeanbart_we-recruited-29-media-buyers-to-scale-2-beauty-activity-7391814019935866880-Y38r",
+      "publishedAt": "2025-11-05",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "We recruited 29 media buyers to scale 2 beauty brands to $100K/month.\nHere are 3 ways we make our affiliate programs a 'no-brainer' for them:\n\nHere's a tough pill to swallow: \nHigh-performing affiliat"
+    },
+    {
+      "id": "li-7394358878454349824",
+      "type": "linkedin_post",
+      "title": "This post is for every e-com brand. Affiliate marketing can NOT be an after thought or a p",
+      "url": "https://www.linkedin.com/posts/fjeanbart_this-post-is-for-every-e-com-brand-affiliate-activity-7394358878454349824-w5XQ",
+      "publishedAt": "2025-11-12",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "This post is for every e-com brand. Affiliate marketing can NOT be an after thought or a passive acquisition channel. PERIOD. I have worked with and consulted 250+ brands in the last 17 years. And the"
+    },
+    {
+      "id": "li-7396159055188279296",
+      "type": "linkedin_post",
+      "title": "When I was leading the affiliate growth strategy for a portfolio of $50M+ D2C brands, our ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_when-i-was-leading-the-affiliate-growth-strategy-activity-7396159055188279296-JjTr",
+      "publishedAt": "2025-11-17",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "When I was leading the affiliate growth strategy for a portfolio of $50M+ D2C brands, our client launches were a mess. Broken pixels. Messy tracking. Last-minute “Can you fix this today?” DMs on Slack"
+    },
+    {
+      "id": "li-7403786406818430976",
+      "type": "linkedin_post",
+      "title": "I’ve taken 47 programs past $100K/month using this exact blueprint. Most of them were stru",
+      "url": "https://www.linkedin.com/posts/fjeanbart_ive-taken-47-programs-past-100kmonth-using-activity-7403786406818430976-mQ8_",
+      "publishedAt": "2025-12-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I’ve taken 47 programs past $100K/month using this exact blueprint. Most of them were struggling to make $20K consistently. Because they all were making a common mistake. A mistake that most brands ma"
+    },
+    {
+      "id": "li-7404193478106087424",
+      "type": "linkedin_post",
+      "title": "I just had a consulting call with a supplement brand that started its affiliate program 7 ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-just-had-a-consulting-call-with-a-supplement-activity-7404193478106087424-Wk1c",
+      "publishedAt": "2025-12-09",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I just had a consulting call with a supplement brand that started its affiliate program 7 months back. Hitting $7K-$11K/ month. This conversation made me realize what separates a program making $100K+"
+    },
+    {
+      "id": "li-7406692155521552384",
+      "type": "linkedin_post",
+      "title": "At 22, I was a junior affiliate manager sitting in rooms where no one expected me to lead ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_at-22-i-was-a-junior-affiliate-manager-sitting-activity-7406692155521552384-X2Gz",
+      "publishedAt": "2025-12-16",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "At 22, I was a junior affiliate manager sitting in rooms where no one expected me to lead anything.\n\nToo young. Too inexperienced.\nThat was probably their narrative.\n\nBefore every partner call, before"
+    },
+    {
+      "id": "li-7407783960266596352",
+      "type": "linkedin_post",
+      "title": "Creator affiliate marketing is entering its ‘mature’ phase. And most brands are not ready ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_creator-affiliate-marketing-is-entering-its-activity-7407783960266596352-hpYt",
+      "publishedAt": "2025-12-19",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Creator affiliate marketing is entering its ‘mature’ phase. And most brands are not ready for it.\n\nThere was a time when “Let’s onboard 500 creators and hope something works” was the default play.\n\nBr"
+    },
+    {
+      "id": "li-7408892991131742208",
+      "type": "linkedin_post",
+      "title": "3 losses that shaped me this year. (Not the wins.) 1. There were a few brands this year wh",
+      "url": "https://www.linkedin.com/posts/fjeanbart_3-losses-that-shaped-me-this-year-not-the-activity-7408892991131742208-yl5m",
+      "publishedAt": "2025-12-22",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "3 losses that shaped me this year. (Not the wins.)\n\n1. There were a few brands this year where everything aligned on paper. Strong product. Solid economics. A founder who got it. We built the strategy"
+    },
+    {
+      "id": "li-7411387696637706240",
+      "type": "linkedin_post",
+      "title": "Every time I tell a DTC brand that affiliates don’t choose offers based on brand name, I s",
+      "url": "https://www.linkedin.com/posts/fjeanbart_every-time-i-tell-a-dtc-brand-that-affiliates-activity-7411387696637706240-WiRP",
+      "publishedAt": "2025-12-29",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Every time I tell a DTC brand that affiliates don’t choose offers based on brand name, I see a weird reaction of disbelief.\n\n“But we’re a well-known brand.”\nYeah, I understand. But they don’t care.\n\n“"
+    },
+    {
+      "id": "li-7413230047958003713",
+      "type": "linkedin_post",
+      "title": "The #1 strategy to actually scale: Proactive affiliate recruitment. I have recruited 900+ ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-1-strategy-to-actually-scale-proactive-activity-7413230047958003713-cMH4",
+      "publishedAt": "2026-01-03",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "outbound-affiliate-recruitment"
+      ],
+      "excerpt": "The #1 strategy to actually scale: Proactive affiliate recruitment. I have recruited 900+ affiliates in 45 days. Here’s how it works:\n\n1. Identify high-value affiliates by researching competitors, sca"
+    },
+    {
+      "id": "li-7414280143046631424",
+      "type": "linkedin_post",
+      "title": "Affiliate marketing as a domain is dynamic. What works now probably won’t work in 6 months",
+      "url": "https://www.linkedin.com/posts/fjeanbart_affiliate-marketing-as-a-domain-is-dynamic-activity-7414280143046631424-V8Cz",
+      "publishedAt": "2026-01-06",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Affiliate marketing as a domain is dynamic. What works now probably won’t work in 6 months. But I strongly feel 3 strategies will NOT work in 2026 and will be obsolete for good.\n\n1. Set-it-and-forget-"
+    },
+    {
+      "id": "li-7420542670172733440",
+      "type": "linkedin_post",
+      "title": "Most affiliate programs fail for 3 reasons. Here’s how you can fix them to scale faster: A",
+      "url": "https://www.linkedin.com/posts/fjeanbart_most-affiliate-programs-fail-for-3-reasons-activity-7420542670172733440-9_p0",
+      "publishedAt": "2026-01-23",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Most affiliate programs fail for 3 reasons.\nHere’s how you can fix them to scale faster:\n\nAfter reviewing dozens of e-commerce affiliate programs, I’ve noticed a pattern:\n\n1. You’re partnering with th"
+    },
+    {
+      "id": "li-7439005702364491776",
+      "type": "linkedin_post",
+      "title": "Over the last 12 months, I have worked with more than 200 creators on TikTok. And for the ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_over-the-last-12-months-i-have-worked-with-activity-7439005702364491776-_yBC",
+      "publishedAt": "2026-03-15",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Over the last 12 months, I have worked with more than 200 creators on TikTok. And for the past three years, I’ve consistently said the same thing: you cannot build or scale a modern affiliate program "
+    },
+    {
+      "id": "li-7444748658669010945",
+      "type": "linkedin_post",
+      "title": "In the last 60 days, we’ve onboarded 150+ media buyers and performance-based affiliates. M",
+      "url": "https://www.linkedin.com/posts/fjeanbart_in-the-last-60-days-weve-onboarded-150-activity-7444748658669010945-OUnF",
+      "publishedAt": "2026-03-31",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "affiliate-media-buyers"
+      ],
+      "excerpt": "In the last 60 days, we’ve onboarded 150+ media buyers and performance-based affiliates. My #1 secret while signing deals with them: Offer a test budget.\n\nWe allocate a test budget to the media buyer."
+    },
+    {
+      "id": "li-7450595619037011968",
+      "type": "linkedin_post",
+      "title": "Instagram officially rolled out native affiliate product tagging inside Reels. I feel that",
+      "url": "https://www.linkedin.com/posts/fjeanbart_instagram-just-changed-the-affiliate-marketing-activity-7450595619037011968-w13f",
+      "publishedAt": "2026-04-16",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Instagram officially rolled out native affiliate product tagging inside Reels. I feel that for D2C brands running creator partnerships, this is one of the most significant platform shifts in recent me"
+    },
+    {
+      "id": "li-7452334165796220928",
+      "type": "linkedin_post",
+      "title": "178 weeks ago, I started Performance Partners. I failed to build a $10M company. Lost at l",
+      "url": "https://www.linkedin.com/posts/fjeanbart_178-weeks-ago-i-started-performance-partners-activity-7452334165796220928-FhCV",
+      "publishedAt": "2026-04-21",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "178 weeks ago, I started Performance Partners.\n\nI failed to build a $10M company.\nLost at least 5 long-term clients.\nWe got rejected more than I could count.\n\nBut on the contrary, since then,\n\nWe have"
+    },
+    {
+      "id": "li-7454230883613671424",
+      "type": "linkedin_post",
+      "title": "Last month, I suggested a 5-phased affiliate plan for a brand spending $28M annually on sp",
+      "url": "https://www.linkedin.com/posts/fjeanbart_last-month-i-suggested-a-5-phased-affiliate-activity-7454230883613671424-qXTK",
+      "publishedAt": "2026-04-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Last month, I suggested a 5-phased affiliate plan for a brand spending $28M annually on sponsored media. I thought it was worth sharing it with you, too, in case you’re planning to scale your revenue."
+    },
+    {
+      "id": "li-7455260884979052544",
+      "type": "linkedin_post",
+      "title": "The late great Macho Man Randy Savage once said: \"The cream rises to the top.\" That quote ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_the-late-great-macho-man-randy-savage-once-activity-7455260884979052544-UeQg",
+      "publishedAt": "2026-04-29",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The late great Macho Man Randy Savage once said:\n\n\"The cream rises to the top.\"\n\nThat quote belongs in the affiliate industry right now.\n\nRakuten and impact.com just announced a strategic alliance.\n\nR"
+    },
+    {
+      "id": "li-7464684205889851392",
+      "type": "linkedin_post",
+      "title": "A DTC brand asked me two weeks ago: \"Why should we sponsor a podcast when Instagram posts ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-dtc-brand-asked-me-two-weeks-ago-why-activity-7464684205889851392-6uqg",
+      "publishedAt": "2026-05-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A DTC brand asked me two weeks ago: \"Why should we sponsor a podcast when Instagram posts are cheaper?\"\n\nI told them: Because Instagram posts die in 48 hours. Podcast episodes compound for months.\n\nWe"
+    },
+    {
+      "id": "li-7482414785796427777",
+      "type": "linkedin_post",
+      "title": "Most agencies treat media buyers like every other affiliate. Welcome email. Tracking link.",
+      "url": "https://www.linkedin.com/posts/fjeanbart_most-agencies-treat-media-buyers-like-every-activity-7482414785796427777-AlzN",
+      "publishedAt": "2026-07-13",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Most agencies treat media buyers like every other affiliate.\n\nWelcome email. Tracking link. Add them to the newsletter.\n\nWait for results.\nThat is not how this works.\n\nMedia buyers are running busines"
+    },
+    {
+      "id": "li-7482765876157497344",
+      "type": "linkedin_post",
+      "title": "After three and a half years of running this agency, I finally started building something ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_after-three-and-a-half-years-of-running-this-activity-7482765876157497344-nFMS",
+      "publishedAt": "2026-07-14",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "After three and a half years of running this agency, I finally started building something of our own.\n\nNot a client deliverable. Not a service.\n\nSomething that belongs to us.\n\nWe are building an inter"
+    },
+    {
+      "id": "li-7495087095955238912",
+      "type": "linkedin_post",
+      "title": "A health and wellness brand came to us two years ago doing $5,000 a month in affiliate rev",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-health-and-wellness-brand-came-to-us-two-activity-7495087095955238912-l2uZ",
+      "publishedAt": "2026-08-17",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A health and wellness brand came to us two years ago doing $5,000 a month in affiliate revenue.\n\nThe program had stalled. Their previous agency had let tracking issues sit unresolved for months. No st"
+    },
+    {
+      "id": "li-7495811849918271488",
+      "type": "linkedin_post",
+      "title": "Last month, a men's wellness brand needed to hit $43,060 in affiliate revenue. We closed a",
+      "url": "https://www.linkedin.com/posts/fjeanbart_last-month-a-mens-wellness-brand-needed-activity-7495811849918271488-NdoA",
+      "publishedAt": "2026-08-19",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Last month, a men's wellness brand needed to hit $43,060 in affiliate revenue.\n\nWe closed at $66,930.\n\n55% over goal.\n\nHere's exactly what did it.\n\nWe didn't add another listicle. We didn't chase anot"
+    },
+    {
+      "id": "li-7497986188281061376",
+      "type": "linkedin_post",
+      "title": "A supplement brand came into a discovery call confident they had the listicle space covere",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-supplement-brand-came-into-a-discovery-activity-7497986188281061376-N4NO",
+      "publishedAt": "2026-08-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A supplement brand came into a discovery call confident they had the listicle space covered.\n\nThree or four of the biggest names in their niche. Already locked in.\n\nTheir question was simple: how many"
+    },
+    {
+      "id": "li-7499073535907266561",
+      "type": "linkedin_post",
+      "title": "Most agencies manage affiliate programs by email. We close them by phone. There's a differ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_most-agencies-manage-affiliate-programs-by-activity-7499073535907266561-8m98",
+      "publishedAt": "2026-08-28",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Most agencies manage affiliate programs by email.\n\nWe close them by phone.\n\nThere's a difference.\n\nWhen a high-value affiliate is on the fence, a Slack message doesn't get the deal done. An email thre"
+    },
+    {
+      "id": "li-7500160556348133376",
+      "type": "linkedin_post",
+      "title": "A media buyer wanted to test our client's offer. But he wasn't going to be the only one wi",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-media-buyer-wanted-to-test-our-clients-activity-7500160556348133376-6orN",
+      "publishedAt": "2026-08-31",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A media buyer wanted to test our client's offer.\n\nBut he wasn't going to be the only one with money on the line.\n\nThat's not hesitation. That's how serious media buyers think.\n\nIf the offer doesn't co"
+    },
+    {
+      "id": "li-7504208233696526338",
+      "type": "linkedin_post",
+      "title": "19M views. $419K in revenue. $85K in ad spend behind it, and 78% of the revenue came from ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_19m-views-419k-in-revenue-85k-in-ad-activity-7504208233696526338-VYbL",
+      "publishedAt": "2026-09-11",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "19M views. $419K in revenue.\n\n$85K in ad spend behind it, and 78% of the revenue came from paid.\n\nThe brand did not build a polished campaign from scratch. They found a piece of organic content that w"
+    },
+    {
+      "id": "li-7505298140636278784",
+      "type": "linkedin_post",
+      "title": "Everyone is pitching the same creators. The ones who win treat the deal as a relationship,",
+      "url": "https://www.linkedin.com/posts/fjeanbart_everyone-is-pitching-the-same-creators-activity-7505298140636278784-LdzM",
+      "publishedAt": "2026-09-14",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Everyone is pitching the same creators.\n\nThe ones who win treat the deal as a relationship, not a mass outreach play. They research the content. They understand the audience. They get on a call and as"
+    },
+    {
+      "id": "li-7505627236516048896",
+      "type": "linkedin_post",
+      "title": "Every week I get on a discovery call with a brand that says the same thing. \"We just start",
+      "url": "https://www.linkedin.com/posts/fjeanbart_every-week-i-get-on-a-discovery-call-with-activity-7505627236516048896-kiAl",
+      "publishedAt": "2026-09-15",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Every week I get on a discovery call with a brand that says the same thing.\n\n\"We just started investing in paid ads. We want to add affiliates. Where do we start?\"\n\nMy answer is always the same.\n\nYou'"
+    },
+    {
+      "id": "li-7505958907522125824",
+      "type": "linkedin_post",
+      "title": "I've worked with brands running 100 creators who had no idea which ones were actually driv",
+      "url": "https://www.linkedin.com/posts/fjeanbart_ad-socialsnowballpartner-activity-7505958907522125824-wJ7r",
+      "publishedAt": "2026-09-16",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I've worked with brands running 100 creators who had no idea which ones were actually driving sales.\n\nThat's not a recruiting problem. That's an attribution problem.\n\nWhen creator links, codes, and pe"
+    },
+    {
+      "id": "li-7506751433984258048",
+      "type": "linkedin_post",
+      "title": "Universities now teach the creator economy. ASU, Syracuse, and others are training student",
+      "url": "https://www.linkedin.com/posts/fjeanbart_universities-now-teach-the-creator-economy-activity-7506751433984258048-4BzX",
+      "publishedAt": "2026-09-18",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Universities now teach the creator economy.\n\nASU, Syracuse, and others are training students to build audiences before they graduate. For any brand running an affiliate program, that is a recruiting p"
+    },
+    {
+      "id": "li-7508140543479042049",
+      "type": "linkedin_post",
+      "title": "Most affiliate programs lose new partners before they ever generate a dollar. Not because ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_most-affiliate-programs-lose-new-partners-activity-7508140543479042049-km9G",
+      "publishedAt": "2026-09-22",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Most affiliate programs lose new partners before they ever generate a dollar.\n\nNot because the offer is bad. Because nobody made it easy enough to launch.\n\nHere's what we do in the first 30 days every"
+    },
+    {
+      "id": "li-7508861874927525888",
+      "type": "linkedin_post",
+      "title": "A brand launches an affiliate program. Gets a few partners live. Sees some early revenue. ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-brand-launches-an-affiliate-program-gets-activity-7508861874927525888-d6w1",
+      "publishedAt": "2026-09-24",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A brand launches an affiliate program. Gets a few partners live. Sees some early revenue.\n\nThen nobody touches it for six months.\n\nNo new recruitment. No check-ins with existing partners. No deal upda"
+    },
+    {
+      "id": "li-7511394877151232003",
+      "type": "linkedin_post",
+      "title": "There are more bad days than good days running a business. I don't think people say that e",
+      "url": "https://www.linkedin.com/posts/fjeanbart_there-are-more-bad-days-than-good-days-running-activity-7511394877151232003-pabW",
+      "publishedAt": "2026-10-01",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "There are more bad days than good days running a business.\n\nI don't think people say that enough.\n\nBut I have friends who've been doing this longer than me. And when I watch how they live now: the fre"
+    },
+    {
+      "id": "li-7523387453823696897",
+      "type": "linkedin_post",
+      "title": "A major gift-guide placement was priced at $7,500 per brand. We got it down to $5,000 per ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-major-gift-guide-placement-was-priced-at-activity-7523387453823696897-yFLU",
+      "publishedAt": "2026-11-03",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A major gift-guide placement was priced at $7,500 per brand.\n\nWe got it down to $5,000 per brand.\n\nAcross three clients.\n\nOne client asking alone doesn’t get that discount. There’s no lever to pull.\n\n"
+    },
+    {
+      "id": "li-7528450302375579648",
+      "type": "linkedin_post",
+      "title": "He didn’t ask about the price. He asked if we offer a trial. I got on a discovery call wit",
+      "url": "https://www.linkedin.com/posts/fjeanbart_he-didnt-ask-about-the-price-he-asked-if-activity-7528450302375579648-Idoj",
+      "publishedAt": "2026-11-17",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "He didn’t ask about the price. He asked if we offer a trial.\n\nI got on a discovery call with a founder who wanted help scaling on Trybe. I came ready for questions about cost, contract length, and exp"
+    },
+    {
+      "id": "li-7528804612032684033",
+      "type": "linkedin_post",
+      "title": "In the early days, I was on every client call. I was in every meeting and did a lot of the",
+      "url": "https://www.linkedin.com/posts/fjeanbart_in-the-early-days-i-was-on-every-client-activity-7528804612032684033-qqvw",
+      "publishedAt": "2026-11-18",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "In the early days, I was on every client call.\n\nI was in every meeting and did a lot of the work myself. Clients knew me because I was always there.\n\nThen the company grew, and that stopped working.\n\n"
+    },
+    {
+      "id": "li-7529167950612836352",
+      "type": "linkedin_post",
+      "title": "A partner’s sales jumped 6x in a month. We almost called it a win. They went from under 50",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-partners-sales-jumped-6x-in-a-month-we-activity-7529167950612836352-qDkG",
+      "publishedAt": "2026-11-19",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "scaling-and-measuring-top-affiliates"
+      ],
+      "excerpt": "A partner’s sales jumped 6x in a month. We almost called it a win.\n\nThey went from under 50 sales a month to over 300. Almost overnight.\n\nOn a dashboard, that looks like the best news an affiliate pro"
+    },
+    {
+      "id": "li-7529530268072849408",
+      "type": "linkedin_post",
+      "title": "A supplement brand almost killed a channel because it looked break-even. One number saved ",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-supplement-brand-almost-killed-a-channel-activity-7529530268072849408-Lnvd",
+      "publishedAt": "2026-11-20",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "A supplement brand almost killed a channel because it looked break-even.\n\nOne number saved it.\n\nA subscription brand we work with judged one acquisition channel on gross revenue. On that view, it was "
+    },
+    {
+      "id": "li-7530620102740946944",
+      "type": "linkedin_post",
+      "title": "Influencer marketing isn’t dying. The way brands pay for it is. You pay a flat fee per pos",
+      "url": "https://www.linkedin.com/posts/fjeanbart_influencer-marketing-isnt-dying-the-way-activity-7530620102740946944-BREG",
+      "publishedAt": "2026-11-23",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Influencer marketing isn’t dying. The way brands pay for it is.\n\nYou pay a flat fee per post. The post goes live. You pay the same whether it sells a lot or nothing.\n\nUGC creators on performance deals"
+    },
+    {
+      "id": "li-7530978904451239936",
+      "type": "linkedin_post",
+      "title": "I love November and December. Some people dread Q4. I wait for it. For a lot of our client",
+      "url": "https://www.linkedin.com/posts/fjeanbart_i-love-november-and-december-some-people-activity-7530978904451239936-l_si",
+      "publishedAt": "2026-11-24",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I love November and December.\n\nSome people dread Q4. I wait for it.\n\nFor a lot of our clients, this is the stretch that decides their year. It’s where they make up a big share of their revenue and sal"
+    },
+    {
+      "id": "li-7531344973158400000",
+      "type": "linkedin_post",
+      "title": "A client’s finance person told us we’re worth every dollar. Nobody asked them to say it. F",
+      "url": "https://www.linkedin.com/posts/fjeanbart_a-clients-finance-person-told-us-were-worth-activity-7531344973158400000-5Gi6",
+      "publishedAt": "2026-11-25",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "running-an-affiliate-agency"
+      ],
+      "excerpt": "A client’s finance person told us we’re worth every dollar.\n\nNobody asked them to say it.\n\nFinance people don’t hand out compliments. Their job is to question every line on every invoice.\n\nThey knew o"
+    },
+    {
+      "id": "li-7531711080683687936",
+      "type": "linkedin_post",
+      "title": "We flagged a compliance issue the same week it showed up. It was on a major placement, and",
+      "url": "https://www.linkedin.com/posts/fjeanbart_we-flagged-a-compliance-issue-the-same-week-activity-7531711080683687936-mYvq",
+      "publishedAt": "2026-11-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "We flagged a compliance issue the same week it showed up.\n\nIt was on a major placement, and we saw it almost immediately.\n\nWe didn’t wait to see if it would grow into a bigger problem.\n\nWe filed the e"
+    },
+    {
+      "id": "li-7532069612532682753",
+      "type": "linkedin_post",
+      "title": "Real doctors are reviewing this product. Not influencers who would promote anything. A sle",
+      "url": "https://www.linkedin.com/posts/fjeanbart_real-doctors-are-reviewing-this-product-activity-7532069612532682753-OIxB",
+      "publishedAt": "2026-11-27",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Real doctors are reviewing this product.\n\nNot influencers who would promote anything.\n\nA sleep brand we work with started getting reach-outs from doctors and sleep specialists. Some found the brand on"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/fred-jean-bart/mcp",
+    "serverName": "fred-jean-bart-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search Fred Jean-Bart's playbooks on affiliate programs, partner recruitment and agency growth.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in Fred Jean-Bart's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2001-annual-letter",
+  "title": "Scion 2001 letter: buying stocks as businesses at deep discounts, holding cash, shorting only on original theses",
+  "summary": "Burry's 2001 letter explains buying stocks as pieces of businesses at prices no acquirer would pay. It also covers holding cash when nothing is cheap, shorting rarely and only on original theses, and using Graham's 1932 bubble history. A stock he bought at 3/4 of trailing free cash flow drew a bid near seven times its price.",
+  "principles": [
+    {
+      "text": "Buy stocks as pieces of businesses at prices so low an acquirer proposing them would be laughed out of the boardroom.",
+      "quote": "at all times I strive to buy stock at prices per share that no acquirer could ever play for the whole company"
+    },
+    {
+      "text": "Value individual securities, not macro forecasts; hold cash when opportunities are scarce.",
+      "quote": "I will respond to the value of individual securities, regardless of current or expected market levels."
+    },
+    {
+      "text": "Human nature is constant, so ignoring market history means misunderstanding the present; bubbles are followed by fantastic undervaluation.",
+      "quote": "I do not believe history provides a precise blueprint for the future, I also do not believe that those who blithely ignore history will have much success understanding the present."
+    },
+    {
+      "text": "Fear of missing a rally obliterates rigorous valuation; stay patient and let cheapness drive returns.",
+      "quote": "whatever excess return the Fund earns will be the result of my natural inclination to buy cheaper rather than any inclination to sell dearer."
+    },
+    {
+      "text": "Short only opportunistically, on temporary, manipulated or misunderstood phenomena, with an independently confirmed original thesis; crowded, mechanical shorting is a worse game.",
+      "quote": "It will happen on occasion in stocks that are not generally heavily shorted, and only in cases where I have developed or can independently confirm an original investment thesis"
+    },
+    {
+      "text": "Judge results over five years or more, optimize long-term compounding rather than any single period, and don't take profits or cut losses just on fund swings.",
+      "quote": "I continue to recommend evaluation periods in excess of five years, and in no circumstance less than three years"
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "shorting",
+    "bubbles",
+    "psychology"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

@@ -1,0 +1,750 @@
+{
+  "slug": "pewdiepie",
+  "fetchedAt": "2026-11-15T13:18:39.136Z",
+  "sources": [
+    {
+      "id": "yt-H8g4B5ZN7LM",
+      "type": "youtube",
+      "title": "Thank you and Goodbye.",
+      "url": "https://www.youtube.com/watch?v=H8g4B5ZN7LM",
+      "publishedAt": "2026-10-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2206,
+      "views": 13111493,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-OQUV6kEKwlk",
+      "type": "youtube",
+      "title": "Thanks for 15 years",
+      "url": "https://www.youtube.com/watch?v=OQUV6kEKwlk",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2292,
+      "views": 6829226,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-ea0X-DWVOZo",
+      "type": "youtube",
+      "title": "Ending the vlogs.",
+      "url": "https://www.youtube.com/watch?v=ea0X-DWVOZo",
+      "publishedAt": "2026-06-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2034,
+      "views": 2071679,
+      "topics": [
+        "youtube",
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-bdtWVQ-P_7U",
+      "type": "youtube",
+      "title": "What do I regret with my YouTube career? / QnA",
+      "url": "https://www.youtube.com/watch?v=bdtWVQ-P_7U",
+      "publishedAt": "2020-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1087,
+      "views": 3311840,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-rpQswht3dsc",
+      "type": "youtube",
+      "title": "Bad YouTube Advice",
+      "url": "https://www.youtube.com/watch?v=rpQswht3dsc",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1625,
+      "views": 4183894,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-FcLaxJbWHZs",
+      "type": "youtube",
+      "title": "How a Reddit Post Changed my Life",
+      "url": "https://www.youtube.com/watch?v=FcLaxJbWHZs",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1139,
+      "views": 5173669,
+      "topics": [
+        "mindset",
+        "lifestyle",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-D0-IrQY4ix8",
+      "type": "youtube",
+      "title": "Why Japan?",
+      "url": "https://www.youtube.com/watch?v=D0-IrQY4ix8",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1520,
+      "views": 5292801,
+      "topics": [
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-peloHl5sb4I",
+      "type": "youtube",
+      "title": "1 Year Japan Review (0 - 10) 👏👏",
+      "url": "https://www.youtube.com/watch?v=peloHl5sb4I",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 882,
+      "views": 3268375,
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-qPnTTA8BC8A",
+      "type": "youtube",
+      "title": "Please watch for watch time thanks - Plato, The Republic",
+      "url": "https://www.youtube.com/watch?v=qPnTTA8BC8A",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2955,
+      "views": 4562675,
+      "topics": [
+        "philosophy",
+        "books"
+      ]
+    },
+    {
+      "id": "yt-BG_ESa_8-zQ",
+      "type": "youtube",
+      "title": "Discourses of Epictetus idk",
+      "url": "https://www.youtube.com/watch?v=BG_ESa_8-zQ",
+      "publishedAt": "2021-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 973,
+      "views": 2838293,
+      "topics": [
+        "stoicism",
+        "philosophy",
+        "books",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-6Aj-D8Z8AME",
+      "type": "youtube",
+      "title": "What's the meaning of life? 🙌 BOOK REVIEW 🙌 - March",
+      "url": "https://www.youtube.com/watch?v=6Aj-D8Z8AME",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1326,
+      "views": 3550716,
+      "topics": [
+        "books",
+        "philosophy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-sbPjVsfnS_c",
+      "type": "youtube",
+      "title": "This book will change your life! 🙌 BOOK REVIEW 🙌 - April",
+      "url": "https://www.youtube.com/watch?v=sbPjVsfnS_c",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1217,
+      "views": 5040940,
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "yt-b037fgPG9Ow",
+      "type": "youtube",
+      "title": "My favourite author",
+      "url": "https://www.youtube.com/watch?v=b037fgPG9Ow",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1386,
+      "views": 3063982,
+      "topics": [
+        "books",
+        "philosophy",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-15Mcob5_tyU",
+      "type": "youtube",
+      "title": "They figured out atoms existed thousands of years ago but we are still depressed lmao🙌 BOOK REVIEW 🙌",
+      "url": "https://www.youtube.com/watch?v=15Mcob5_tyU",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 719,
+      "views": 2338411,
+      "topics": [
+        "books",
+        "philosophy",
+        "stoicism"
+      ]
+    },
+    {
+      "id": "yt-7tB4jwvvuhQ",
+      "type": "youtube",
+      "title": "My 12 Things I Can't Live Without.",
+      "url": "https://www.youtube.com/watch?v=7tB4jwvvuhQ",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1195,
+      "views": 2886508,
+      "topics": [
+        "minimalism",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-GPLImB-I71w",
+      "type": "youtube",
+      "title": "I Drew Every Day for 365 Days..... *it was painful*",
+      "url": "https://www.youtube.com/watch?v=GPLImB-I71w",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1012,
+      "views": 7231751,
+      "topics": [
+        "learning",
+        "creativity",
+        "productivity"
+      ]
+    },
+    {
+      "id": "yt-iRRpvuMG7AM",
+      "type": "youtube",
+      "title": "I tried to make a Manga",
+      "url": "https://www.youtube.com/watch?v=iRRpvuMG7AM",
+      "publishedAt": "2026-07-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1889,
+      "views": 2076814,
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-pVI_smLgTY0",
+      "type": "youtube",
+      "title": "I installed Linux (so should you)",
+      "url": "https://www.youtube.com/watch?v=pVI_smLgTY0",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1373,
+      "views": 8549072,
+      "topics": [
+        "technology",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-u_Lxkt50xOg",
+      "type": "youtube",
+      "title": "I'm DONE with Google",
+      "url": "https://www.youtube.com/watch?v=u_Lxkt50xOg",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1420,
+      "views": 7753032,
+      "topics": [
+        "technology",
+        "learning",
+        "minimalism"
+      ]
+    },
+    {
+      "id": "yt-qw4fDU18RcU",
+      "type": "youtube",
+      "title": "STOP. Using AI Right now",
+      "url": "https://www.youtube.com/watch?v=qw4fDU18RcU",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1575,
+      "views": 4807908,
+      "topics": [
+        "ai",
+        "technology",
+        "learning",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-aV4j5pXLP-I",
+      "type": "youtube",
+      "title": "I Trained My Own AI... It beat ChatGPT",
+      "url": "https://www.youtube.com/watch?v=aV4j5pXLP-I",
+      "publishedAt": "2026-03-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1535,
+      "views": 2732711,
+      "topics": [
+        "ai",
+        "technology",
+        "learning",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-RtVs87Nd1MQ",
+      "type": "youtube",
+      "title": "HE'S FINALLY HERE (ft. @PewDiePie) | Trash Taste #124",
+      "url": "https://www.youtube.com/watch?v=RtVs87Nd1MQ",
+      "publishedAt": "2022-11-15",
+      "outlet": "Trash Taste",
+      "durationSec": 7653,
+      "views": 5567966,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-b6vqucrfzg0",
+      "type": "youtube",
+      "title": "DAD IS BACK! (ft.@PewDiePie ) | Trash Taste #188",
+      "url": "https://www.youtube.com/watch?v=b6vqucrfzg0",
+      "publishedAt": "2024-11-15",
+      "outlet": "Trash Taste",
+      "durationSec": 7359,
+      "views": 2189025,
+      "topics": [
+        "youtube",
+        "lifestyle",
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-pNar3Dh9zDk",
+      "type": "youtube",
+      "title": "I read 721 books in 2018",
+      "url": "https://www.youtube.com/watch?v=pNar3Dh9zDk",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 727,
+      "views": 8689825,
+      "topics": [
+        "books",
+        "philosophy",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-794Bpp8M1pE",
+      "type": "youtube",
+      "title": "I might as well upload this since we are losing.. - Book Review",
+      "url": "https://www.youtube.com/watch?v=794Bpp8M1pE",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1160,
+      "views": 7697764,
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "yt-OoRlp3--ckU",
+      "type": "youtube",
+      "title": "The secret to STOP 🅱️Series!!!  🙌 BOOK REVIEW 🙌",
+      "url": "https://www.youtube.com/watch?v=OoRlp3--ckU",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 995,
+      "views": 6038750,
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "yt-oZ_qiYc133U",
+      "type": "youtube",
+      "title": "🙌 BOOK REVIEW 🙌 January",
+      "url": "https://www.youtube.com/watch?v=oZ_qiYc133U",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1468,
+      "views": 5323198,
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "yt-s7u-xAWWyK4",
+      "type": "youtube",
+      "title": "Are all YouTubers Psychopaths? - 🙌 BOOK REVIEW 🙌 - February",
+      "url": "https://www.youtube.com/watch?v=s7u-xAWWyK4",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1557,
+      "views": 4441018,
+      "topics": [
+        "books",
+        "philosophy",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-paHz3_4zliE",
+      "type": "youtube",
+      "title": "Some books Ive read..",
+      "url": "https://www.youtube.com/watch?v=paHz3_4zliE",
+      "publishedAt": "2021-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 666,
+      "views": 1716483,
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "yt-FinMGtpTud0",
+      "type": "youtube",
+      "title": "How to be Happy **Tutorial**",
+      "url": "https://www.youtube.com/watch?v=FinMGtpTud0",
+      "publishedAt": "2020-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 516,
+      "views": 4717726,
+      "topics": [
+        "philosophy",
+        "stoicism",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-MJDtQTTAogk",
+      "type": "youtube",
+      "title": "I Drew Every Day for 100 DAYS!",
+      "url": "https://www.youtube.com/watch?v=MJDtQTTAogk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 953,
+      "views": 7802756,
+      "topics": [
+        "learning",
+        "creativity",
+        "productivity"
+      ]
+    },
+    {
+      "id": "yt-CMLEudGbxQk",
+      "type": "youtube",
+      "title": "Teaching myself to draw for no reason",
+      "url": "https://www.youtube.com/watch?v=CMLEudGbxQk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 662,
+      "views": 4952202,
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-2UN7IJvDqHk",
+      "type": "youtube",
+      "title": "I Spent 24 Hours Drawing at an Anime Studio",
+      "url": "https://www.youtube.com/watch?v=2UN7IJvDqHk",
+      "publishedAt": "2026-02-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1955,
+      "views": 4849088,
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "yt-rAzT5lcezPs",
+      "type": "youtube",
+      "title": "MY trillion $Dollar Project is finally OUT!",
+      "url": "https://www.youtube.com/watch?v=rAzT5lcezPs",
+      "publishedAt": "2026-06-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1027,
+      "views": 3967454,
+      "topics": [
+        "ai",
+        "technology",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-2JzOe1Hs26Q",
+      "type": "youtube",
+      "title": "Accidentally Built a Nuclear Supercomputer.",
+      "url": "https://www.youtube.com/watch?v=2JzOe1Hs26Q",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1548,
+      "views": 3407794,
+      "topics": [
+        "ai",
+        "technology",
+        "building",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-ODDJXGY_1kQ",
+      "type": "youtube",
+      "title": "I seriously should NOT be dropping this.",
+      "url": "https://www.youtube.com/watch?v=ODDJXGY_1kQ",
+      "publishedAt": "2026-10-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1044,
+      "views": 3400640,
+      "topics": [
+        "technology",
+        "building",
+        "learning"
+      ]
+    },
+    {
+      "id": "yt-pgeTa1PV_40",
+      "type": "youtube",
+      "title": "Presenting my Billion Dollar Plan...",
+      "url": "https://www.youtube.com/watch?v=pgeTa1PV_40",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1345,
+      "views": 3531421,
+      "topics": [
+        "technology",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-n_Lv_mw6m6c",
+      "type": "youtube",
+      "title": "help, Im going through a midlife crisis...",
+      "url": "https://www.youtube.com/watch?v=n_Lv_mw6m6c",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 837,
+      "views": 2526318,
+      "topics": [
+        "mindset",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-L0zminwWyxI",
+      "type": "youtube",
+      "title": "I Learned 7 things in 7 days (to impress my son)",
+      "url": "https://www.youtube.com/watch?v=L0zminwWyxI",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1522,
+      "views": 2334954,
+      "topics": [
+        "learning",
+        "productivity"
+      ]
+    },
+    {
+      "id": "yt-hrHK7FNgnrM",
+      "type": "youtube",
+      "title": "Training like Mishima for 7 Days",
+      "url": "https://www.youtube.com/watch?v=hrHK7FNgnrM",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 503,
+      "views": 2756995,
+      "topics": [
+        "mindset",
+        "productivity",
+        "books"
+      ]
+    },
+    {
+      "id": "yt-17Rw1Lu_iWA",
+      "type": "youtube",
+      "title": "Studied the Slinky for 52 Days Straight..",
+      "url": "https://www.youtube.com/watch?v=17Rw1Lu_iWA",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 543,
+      "views": 1802452,
+      "topics": [
+        "learning",
+        "productivity"
+      ]
+    },
+    {
+      "id": "yt-zDIyoTGRCZk",
+      "type": "youtube",
+      "title": "watch to DOMINATE 2024 #sigmaedit",
+      "url": "https://www.youtube.com/watch?v=zDIyoTGRCZk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1073,
+      "views": 2325773,
+      "topics": [
+        "mindset",
+        "productivity"
+      ]
+    },
+    {
+      "id": "yt-UDVOuh-LDx8",
+      "type": "youtube",
+      "title": "We finally decided.",
+      "url": "https://www.youtube.com/watch?v=UDVOuh-LDx8",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1749,
+      "views": 3894666,
+      "topics": [
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-yfQAnBol6Jw",
+      "type": "youtube",
+      "title": "Giving you guys a chance....",
+      "url": "https://www.youtube.com/watch?v=yfQAnBol6Jw",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1305,
+      "views": 2996939,
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-yxbO9K7lKbQ",
+      "type": "youtube",
+      "title": "A dream of mine came true today",
+      "url": "https://www.youtube.com/watch?v=yxbO9K7lKbQ",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1476,
+      "views": 3774449,
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-JpnDfDPinPk",
+      "type": "youtube",
+      "title": "This was not what I expected..",
+      "url": "https://www.youtube.com/watch?v=JpnDfDPinPk",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1241,
+      "views": 2203769,
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-u6bS7gAw58s",
+      "type": "youtube",
+      "title": "DON'T START YOUTUBE BEFORE WATCHING THIS!",
+      "url": "https://www.youtube.com/watch?v=u6bS7gAw58s",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 645,
+      "views": 6023390,
+      "topics": [
+        "youtube",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "yt-D_c4uruJV2U",
+      "type": "youtube",
+      "title": "Talking about some stuff Ive never talked about..",
+      "url": "https://www.youtube.com/watch?v=D_c4uruJV2U",
+      "publishedAt": "2017-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 5058,
+      "views": 12289989,
+      "topics": [
+        "youtube",
+        "mindset",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-78IfMhVFBLk",
+      "type": "youtube",
+      "title": "QnA with future Wifey",
+      "url": "https://www.youtube.com/watch?v=78IfMhVFBLk",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 610,
+      "views": 20692136,
+      "topics": [
+        "lifestyle",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-h-GQlkyU7p4",
+      "type": "youtube",
+      "title": "PewDiePie | Cold Ones",
+      "url": "https://www.youtube.com/watch?v=h-GQlkyU7p4",
+      "publishedAt": "2019-11-15",
+      "outlet": "Cold Ones",
+      "durationSec": 6070,
+      "views": 8773328,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yt-b5eb_zHNpDw",
+      "type": "youtube",
+      "title": "PewDiePie X G FUEL Interview 👊",
+      "url": "https://www.youtube.com/watch?v=b5eb_zHNpDw",
+      "publishedAt": "2025-11-15",
+      "outlet": "G FUEL",
+      "durationSec": 588,
+      "views": 42869,
+      "topics": [
+        "youtube",
+        "lifestyle"
+      ]
+    }
+  ],
+  "failures": []
+}

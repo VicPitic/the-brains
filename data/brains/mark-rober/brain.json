@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "slug": "mark-rober",
+  "name": "Mark Rober",
+  "shortName": "Mark Rober",
+  "tagline": "Former NASA and Apple engineer, YouTuber, and founder of CrunchLabs",
+  "role": "YouTuber & founder",
+  "company": "CrunchLabs",
+  "categories": [
+    "thinkers",
+    "marketers",
+    "ceos"
+  ],
+  "quote": {
+    "text": "This is what I call the Super Mario effect. Focusing on the princess and not the pits to stick with the task and to learn more.",
+    "sourceId": "yt-9vJRopau0g0"
+  },
+  "topics": [
+    {
+      "id": "viral-videos",
+      "label": "Virality and video ideas",
+      "summary": "Evoke a visceral response, chase novelty, judge ideas by title and thumbnail, pay off the hook early.",
+      "sampleQuestion": "How do I make a science video that people actually share?",
+      "sourceIds": [
+        "yt-wPSr8iLJKjY",
+        "yt-sPnDeHKHAys",
+        "yt-M173e445SxY",
+        "yt-Pe7tgNflaeg",
+        "yt-qChnSdoIMvQ",
+        "yt-yL5oDGjsF1E",
+        "yt-FFJ5CHrke8Y",
+        "yt-Fq0jpQrTEFs"
+      ]
+    },
+    {
+      "id": "hiding-the-vegetables",
+      "label": "Making learning fun",
+      "summary": "Win attention with spectacle, then sneak the science in; learning sticks when it is felt, not memorized.",
+      "sampleQuestion": "How do I teach kids physics without it feeling like homework?",
+      "sourceIds": [
+        "yt-RDFGkBE2O50",
+        "yt-rUhllpnYWR8",
+        "yt-RRHU-fvsNo0",
+        "yt-PjomDxklZPE",
+        "yt-XFfe_vgnpY4",
+        "yt-bpWG1fWeG1c",
+        "yt-hXGIecRcXv4",
+        "yt-ujJggVXhm_M"
+      ]
+    },
+    {
+      "id": "super-mario-effect",
+      "label": "Reframing failure",
+      "summary": "Treat setbacks like a video game: focus on the goal, learn from each pit, retry without shame.",
+      "sampleQuestion": "How do I stop taking failed attempts personally?",
+      "sourceIds": [
+        "yt-9vJRopau0g0",
+        "yt-0FGlsuTnt_U",
+        "yt-gjgcwzJKu7s",
+        "yt-RRHU-fvsNo0",
+        "yt-B8i8hx10vSQ",
+        "yt-FFJ5CHrke8Y",
+        "yt-1t5oYKEn-1E",
+        "x-1495231987635924993"
+      ]
+    },
+    {
+      "id": "engineering-prototyping",
+      "label": "Engineering and prototyping",
+      "summary": "Never build the final version first; prototype fast, break things on purpose, and avoid local maxima.",
+      "sampleQuestion": "How should I approach my first prototype of a new build?",
+      "sourceIds": [
+        "yt-sPnDeHKHAys",
+        "yt-oWaMy2ye1hs",
+        "yt-L1kbrlZRDvU",
+        "yt-mtK9kPbQJyI",
+        "yt-MeaFXIqNp3I",
+        "yt-Fq0jpQrTEFs",
+        "yt-rUhllpnYWR8"
+      ]
+    },
+    {
+      "id": "storytelling",
+      "label": "Storytelling and editing",
+      "summary": "Story beats build quality: film first, find the story in the edit, write the script last.",
+      "sampleQuestion": "Should I script my video before or after filming the build?",
+      "sourceIds": [
+        "yt-qChnSdoIMvQ",
+        "yt-MeaFXIqNp3I",
+        "yt-WZnSu_-6F_A",
+        "yt-Pe7tgNflaeg",
+        "yt-1t5oYKEn-1E",
+        "yt-2unjRKnMWAY",
+        "yt-wPSr8iLJKjY"
+      ]
+    },
+    {
+      "id": "crunchlabs-and-pace",
+      "label": "Building CrunchLabs at a sustainable pace",
+      "summary": "Sell your own product over sponsors, stay bootstrapped, keep a jogging pace, and protect the creative flame.",
+      "sampleQuestion": "Should I take brand deals or build my own product from my channel?",
+      "sourceIds": [
+        "yt-piDuorC2Zm4",
+        "yt-hCmveoGig50",
+        "yt--kptLyrkTdM",
+        "yt-M173e445SxY",
+        "yt-_8qY78ecAgI",
+        "yt-dh6lqAV_Xbw",
+        "yt-gjgcwzJKu7s",
+        "yt-PjomDxklZPE"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "To go viral, evoke a visceral response: people only share what makes them laugh, feel amazed, angry or curious.",
+      "sourceIds": [
+        "yt-wPSr8iLJKjY",
+        "yt-Pe7tgNflaeg",
+        "yt-sPnDeHKHAys",
+        "yt-_8qY78ecAgI"
+      ]
+    },
+    {
+      "text": "Hide the vegetables: earn attention with something remarkable, then attach the science lesson to it.",
+      "sourceIds": [
+        "yt-RDFGkBE2O50",
+        "yt-RRHU-fvsNo0",
+        "yt-M173e445SxY",
+        "yt-FFJ5CHrke8Y"
+      ]
+    },
+    {
+      "text": "Frame failure like a video game: focus on the princess, not the pits, learn what went wrong and try again.",
+      "sourceIds": [
+        "yt-9vJRopau0g0",
+        "yt-0FGlsuTnt_U",
+        "yt-gjgcwzJKu7s"
+      ]
+    },
+    {
+      "text": "Never build the final version first; make quick, ugly prototypes and break them on purpose to learn the limits.",
+      "sourceIds": [
+        "yt-sPnDeHKHAys",
+        "yt-oWaMy2ye1hs",
+        "yt-L1kbrlZRDvU"
+      ]
+    },
+    {
+      "text": "Keep your treadmill at jogging speed; burnout is still sprinting after the reward has worn off.",
+      "sourceIds": [
+        "yt-_8qY78ecAgI",
+        "yt-RcwSpEc891c",
+        "yt-dh6lqAV_Xbw",
+        "yt-1t5oYKEn-1E"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "How do I make a video that goes viral?",
+      "answer": [
+        {
+          "text": "Make viewers feel something visceral: amazed, amused, angry or curious. Nobody shares a video that makes them feel nothing.",
+          "sourceIds": [
+            "yt-wPSr8iLJKjY",
+            "yt-M173e445SxY"
+          ]
+        },
+        {
+          "text": "Novelty helps. 'World's largest' or never-seen-before ideas are remarkable, meaning worth remarking on.",
+          "sourceIds": [
+            "yt-Fq0jpQrTEFs",
+            "yt-qChnSdoIMvQ"
+          ]
+        },
+        {
+          "text": "Pay off the thumbnail in the first 30 seconds, then rewind and build the story with struggle and characters.",
+          "sourceIds": [
+            "yt-Pe7tgNflaeg"
+          ]
+        },
+        {
+          "text": "Judge an idea by its title and thumbnail first; he has cancelled ideas he couldn't communicate that way.",
+          "sourceIds": [
+            "yt-yL5oDGjsF1E"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How should I deal with failing on a project?",
+      "answer": [
+        {
+          "text": "Treat it like Super Mario: nobody falls in the first pit and decides they're a failure. Note what killed you and retry.",
+          "sourceIds": [
+            "yt-9vJRopau0g0",
+            "yt-RRHU-fvsNo0"
+          ]
+        },
+        {
+          "text": "In his 50,000-person puzzle test, players who lost no points for failing made about 2.5x more attempts and succeeded more often.",
+          "sourceIds": [
+            "yt-9vJRopau0g0",
+            "yt-0FGlsuTnt_U"
+          ]
+        },
+        {
+          "text": "Lower the real-world cost of failing. He kept his Apple job until YouTube reached about 10 million subscribers.",
+          "sourceIds": [
+            "yt-B8i8hx10vSQ",
+            "yt-1t5oYKEn-1E"
+          ]
+        },
+        {
+          "text": "Keep the failures in the video; owning them makes the eventual win land harder.",
+          "sourceIds": [
+            "yt-oYJPIciUG3Y",
+            "yt-oWaMy2ye1hs"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I teach science so it actually sticks?",
+      "answer": [
+        {
+          "text": "Get attention first with something remarkable, like a 15-ton Jello pool, then attach the lesson to it.",
+          "sourceIds": [
+            "yt-RDFGkBE2O50",
+            "yt-Fq0jpQrTEFs"
+          ]
+        },
+        {
+          "text": "Enter through the heart: learning sticks when it is tied to a visceral experience.",
+          "sourceIds": [
+            "yt-rUhllpnYWR8",
+            "yt-RDFGkBE2O50"
+          ]
+        },
+        {
+          "text": "Pose a problem and let learners build their way to the answer instead of lecturing as a sage on a stage.",
+          "sourceIds": [
+            "yt-PjomDxklZPE",
+            "yt-hXGIecRcXv4"
+          ]
+        },
+        {
+          "text": "Use simple household items so people think 'why didn't I think of that?'",
+          "sourceIds": [
+            "yt-RcwSpEc891c",
+            "yt-RRHU-fvsNo0"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-9vJRopau0g0",
+    "yt-sPnDeHKHAys",
+    "yt-RDFGkBE2O50",
+    "yt-M173e445SxY",
+    "yt-gjgcwzJKu7s",
+    "yt-wPSr8iLJKjY"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/1323419184571711490/9UwZusZa_400x400.jpg",
+    "alt": "Photo of Mark Rober"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/MarkRober",
+      "label": "@MarkRober"
+    }
+  ],
+  "followers": {
+    "x": 498343,
+    "asOf": "2026-11-15"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 42,
+    "xPostCount": 9,
+    "linkedinPostCount": 0,
+    "byType": {
+      "x_post": 9,
+      "linkedin_post": 0,
+      "x_article": 0,
+      "youtube": 42,
+      "podcast": 0,
+      "essay": 0
+    },
+    "transcriptMinutes": 1969,
+    "dateRange": {
+      "from": "2015-11",
+      "to": "2026-11"
+    }
+  },
+  "createdAt": "2026-11-15T13:25:03.868Z",
+  "updatedAt": "2026-11-15T13:25:03.868Z",
+  "sources": [
+    {
+      "id": "yt-B8i8hx10vSQ",
+      "type": "youtube",
+      "title": "Mark Rober on Armchair Expert: Super Mario Effect, story, viral videos and CrunchLabs",
+      "url": "https://www.youtube.com/watch?v=B8i8hx10vSQ",
+      "publishedAt": "2024-11-15",
+      "outlet": "Armchair Expert with Dax Shepard",
+      "durationSec": 8187,
+      "views": 1443,
+      "topicIds": [
+        "super-mario-effect"
+      ],
+      "excerpt": "Mark explains his path from NASA JPL and Apple to YouTube. He covers the Super Mario Effect experiment, why emotion and story drive virality, and why he keeps creative control and favors quality over "
+    },
+    {
+      "id": "yt-M173e445SxY",
+      "type": "youtube",
+      "title": "Mark Rober on NASA, Apple and going viral: hiding the vegetables, north stars, creator plus operator",
+      "url": "https://www.youtube.com/watch?v=M173e445SxY",
+      "publishedAt": "2025-11-15",
+      "outlet": "Think School",
+      "durationSec": 7583,
+      "views": 131364,
+      "topicIds": [
+        "viral-videos",
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark Rober explains how he makes science content go viral by pairing a wild spectacle with hidden teaching. He covers lessons from NASA and Apple, picking ideas he's excited about, a sustainable one-v"
+    },
+    {
+      "id": "yt-sPnDeHKHAys",
+      "type": "youtube",
+      "title": "Mark Rober on prototyping, gamifying failure, viral emotion, and CrunchLabs",
+      "url": "https://www.youtube.com/watch?v=sPnDeHKHAys",
+      "publishedAt": "2026-01-15",
+      "outlet": "Chris Williamson",
+      "durationSec": 6792,
+      "views": 94462,
+      "topicIds": [
+        "viral-videos",
+        "engineering-prototyping"
+      ],
+      "excerpt": "Mark Rober explains how NASA's prototype-and-break approach shapes his builds, why he treats failure like a video game, and how visceral emotion drives viral videos and persuasion. He also covers the "
+    },
+    {
+      "id": "yt-gjgcwzJKu7s",
+      "type": "youtube",
+      "title": "Mark Rober on Jay Shetty: engineering failure, storytelling, and saying no to the algorithm",
+      "url": "https://www.youtube.com/watch?v=gjgcwzJKu7s",
+      "publishedAt": "2025-12-15",
+      "outlet": "Jay Shetty Podcast",
+      "durationSec": 5396,
+      "views": 269928,
+      "topicIds": [
+        "super-mario-effect",
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark Rober explains how the engineering design process and the Super Mario framing turn failure into curiosity. He covers NASA and Apple lessons, why storytelling beats specs, how he started YouTube, "
+    },
+    {
+      "id": "yt-bpWG1fWeG1c",
+      "type": "youtube",
+      "title": "Mark Rober on Class CrunchLabs: virality, honesty, and scaling a creator team without losing heart",
+      "url": "https://www.youtube.com/watch?v=bpWG1fWeG1c",
+      "publishedAt": "2026-05-15",
+      "outlet": "Colin and Samir and CrunchLabs",
+      "durationSec": 4618,
+      "views": 259113,
+      "topicIds": [
+        "hiding-the-vegetables"
+      ],
+      "excerpt": "Mark and chief content officer Scott discuss a free $60M STEM curriculum, why attention must come before teaching, and how to make viral videos by creating a visceral response. They also cover scaling"
+    },
+    {
+      "id": "yt-jC3hA6NBc-0",
+      "type": "youtube",
+      "title": "Mark Rober on hiring, money, and CrunchLabs toy design (Safety Third 81)",
+      "url": "https://www.youtube.com/watch?v=jC3hA6NBc-0",
+      "publishedAt": "2023-11-15",
+      "outlet": "Safety Third",
+      "durationSec": 4443,
+      "views": 343348,
+      "topicIds": [],
+      "excerpt": "Mark joins the Safety Third crew after a big production shoot. He covers when to hire and why staff pay for themselves, why chasing more money never feels like enough, and how CrunchLabs designs over-"
+    },
+    {
+      "id": "yt-1t5oYKEn-1E",
+      "type": "youtube",
+      "title": "Mark Rober on the Super Mario Effect, side hustles, and building CrunchLabs without pressure",
+      "url": "https://www.youtube.com/watch?v=1t5oYKEn-1E",
+      "publishedAt": "2023-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 3951,
+      "views": 976184,
+      "topicIds": [
+        "super-mario-effect",
+        "storytelling"
+      ],
+      "excerpt": "Mark explains why he kept YouTube a low-pressure side hustle until 10M subscribers, how the Super Mario Effect reframes failure, and how he finds the story in the edit. He also covers self-funding Cru"
+    },
+    {
+      "id": "yt-RcwSpEc891c",
+      "type": "youtube",
+      "title": "How Mark Rober went from NASA engineer to YouTuber and CrunchLabs founder",
+      "url": "https://www.youtube.com/watch?v=RcwSpEc891c",
+      "publishedAt": "2024-11-15",
+      "outlet": "Wondery",
+      "durationSec": 3839,
+      "views": 3671,
+      "topicIds": [],
+      "excerpt": "Mark traces his path from JPL and Apple to YouTube and CrunchLabs. He explains relatability as his North Star, hiding the vegetables in fun stories, improving a little each video, keeping creative con"
+    },
+    {
+      "id": "yt-yL5oDGjsF1E",
+      "type": "youtube",
+      "title": "Mark Rober on the Treadmill Rule, Apple Pushback, and Stacking the Dice",
+      "url": "https://www.youtube.com/watch?v=yL5oDGjsF1E",
+      "publishedAt": "2021-11-15",
+      "outlet": "100 Thieves",
+      "durationSec": 3769,
+      "views": 162234,
+      "topicIds": [
+        "viral-videos"
+      ],
+      "excerpt": "In a 100 Thieves interview during Team Seas' launch, Mark explains his monthly upload cadence, why he guards his \"treadmill speed\" to avoid burnout, and how he handled Apple and NASA. He also covers t"
+    },
+    {
+      "id": "yt-qChnSdoIMvQ",
+      "type": "youtube",
+      "title": "Mark Rober on Glitterbomb, storytelling-first video making, Apple, and CrunchLabs",
+      "url": "https://www.youtube.com/watch?v=qChnSdoIMvQ",
+      "publishedAt": "2022-11-15",
+      "outlet": "WVFRM Podcast",
+      "durationSec": 3471,
+      "views": 82751,
+      "topicIds": [
+        "viral-videos",
+        "storytelling"
+      ],
+      "excerpt": "Mark explains how he plans videos a year out, films first and finds the story afterward, and only does sequels when he has a banger upgrade. He covers virality as visceral response, the Super Mario Ef"
+    },
+    {
+      "id": "yt-MeaFXIqNp3I",
+      "type": "youtube",
+      "title": "Mark Rober on NASA, Apple and YouTube: hiding the vegetables, writing last, going viral",
+      "url": "https://www.youtube.com/watch?v=MeaFXIqNp3I",
+      "publishedAt": "2024-11-15",
+      "outlet": "Guy Kawasaki’s Remarkable People",
+      "durationSec": 3456,
+      "views": 292,
+      "topicIds": [
+        "engineering-prototyping",
+        "storytelling"
+      ],
+      "excerpt": "Mark Rober tells Guy Kawasaki how engineering at NASA and Apple shaped his YouTube work. He covers writing scripts after filming, evoking visceral emotion to go viral, hiding science inside spectacle,"
+    },
+    {
+      "id": "yt-ujJggVXhm_M",
+      "type": "youtube",
+      "title": "Mark Rober at the Museum of Science: hiding the vegetables, curiosity, and failure as a feature",
+      "url": "https://www.youtube.com/watch?v=ujJggVXhm_M",
+      "publishedAt": "2026-10-25",
+      "outlet": "Museum of Science",
+      "durationSec": 3359,
+      "views": 6283,
+      "topicIds": [
+        "hiding-the-vegetables"
+      ],
+      "excerpt": "At the Bradford Washburn Award event, Mark explains why awe should come before learning, how video ideas come from everyday problems, and why failure is a feature of engineering. He covers Class Crunc"
+    },
+    {
+      "id": "yt-PjomDxklZPE",
+      "type": "youtube",
+      "title": "Mark Rober on Class CrunchLabs: hiding the vegetables, trust x scale, and A players",
+      "url": "https://www.youtube.com/watch?v=PjomDxklZPE",
+      "publishedAt": "2026-11-07",
+      "outlet": "Fast Company",
+      "durationSec": 3356,
+      "views": 436,
+      "topicIds": [
+        "hiding-the-vegetables",
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark explains why he is spending $60M and years on a free K-8 STEM curriculum built on fun-first, visceral learning. He also covers CrunchLabs' product-market fit, his impact formula (trust x time x s"
+    },
+    {
+      "id": "yt-hCmveoGig50",
+      "type": "youtube",
+      "title": "Mark Rober on building CrunchLabs, owned brand value, and a free $55M science curriculum",
+      "url": "https://www.youtube.com/watch?v=hCmveoGig50",
+      "publishedAt": "2026-01-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 3116,
+      "views": 415336,
+      "topicIds": [
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark Rober explains how CrunchLabs grew from his YouTube audience, why he promotes his own product over sponsors, and how he thinks about big-swing videos, thumbnails, and shorts. He also covers slow "
+    },
+    {
+      "id": "yt-Pe7tgNflaeg",
+      "type": "youtube",
+      "title": "Mark Rober on viral video craft: Jenga storytelling, focus, and the Super Mario Effect",
+      "url": "https://www.youtube.com/watch?v=Pe7tgNflaeg",
+      "publishedAt": "2022-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 2602,
+      "views": 24372,
+      "topicIds": [
+        "viral-videos",
+        "storytelling"
+      ],
+      "excerpt": "Mark Rober explains how he makes videos go viral: evoke a visceral feeling, pay off the thumbnail early, then use \"Jenga\" storytelling with conflict and characters. He also covers monthly-upload focus"
+    },
+    {
+      "id": "yt-rUhllpnYWR8",
+      "type": "youtube",
+      "title": "How to Make Learning Impossibly Fun: start with the heart, then teach the how",
+      "url": "https://www.youtube.com/watch?v=rUhllpnYWR8",
+      "publishedAt": "2026-09-15",
+      "outlet": "TED",
+      "durationSec": 2416,
+      "views": 109596,
+      "topicIds": [
+        "hiding-the-vegetables",
+        "engineering-prototyping"
+      ],
+      "excerpt": "Mark Rober explains why he built free CrunchLabs classroom curriculum and how he hides the vegetables in science. Start with a visceral wow, let kids discover the answer, iterate from rough prototypes"
+    },
+    {
+      "id": "yt-Fq0jpQrTEFs",
+      "type": "youtube",
+      "title": "Hiding \"science vegetables\" in viral videos: Mark Rober on ownership, novelty, storytelling",
+      "url": "https://www.youtube.com/watch?v=Fq0jpQrTEFs",
+      "publishedAt": "2025-11-15",
+      "outlet": "TED",
+      "durationSec": 2122,
+      "views": 22422,
+      "topicIds": [
+        "viral-videos",
+        "engineering-prototyping"
+      ],
+      "excerpt": "Mark Rober talks with Adam Grant about hiding education inside clickable entertainment, stacking the dice for virality through novelty, and giving people ownership as he learned at NASA. He also cover"
+    },
+    {
+      "id": "yt-oWaMy2ye1hs",
+      "type": "youtube",
+      "title": "Mark Rober at Open Sauce: prototype relentlessly, avoid local maxima, and tell stories",
+      "url": "https://www.youtube.com/watch?v=oWaMy2ye1hs",
+      "publishedAt": "2024-11-15",
+      "outlet": "Sauce +",
+      "durationSec": 2072,
+      "views": 53091,
+      "topicIds": [
+        "engineering-prototyping"
+      ],
+      "excerpt": "In a joking Q&A at Open Sauce 2023, Mark Rober explains why first attempts should be treated as throwaway prototypes, how engineers optimize the wrong hill, and why story beats build quality. He also "
+    },
+    {
+      "id": "yt-oYJPIciUG3Y",
+      "type": "youtube",
+      "title": "Mark Rober on Creator-Led Media: hiding the vegetables and building CrunchLabs to outlast him",
+      "url": "https://www.youtube.com/watch?v=oYJPIciUG3Y",
+      "publishedAt": "2026-10-15",
+      "outlet": "Bloomberg Podcasts",
+      "durationSec": 1244,
+      "views": 1563,
+      "topicIds": [],
+      "excerpt": "Mark Rober treats virality as an engineering problem: evoke a visceral response and keep the failures in. He says authenticity is YouTube's edge. CrunchLabs runs content at break-even to sell toys and"
+    },
+    {
+      "id": "yt-0FGlsuTnt_U",
+      "type": "youtube",
+      "title": "Mark Rober's MIT address: naive optimism, framing failure like Mario, and fostering relationships",
+      "url": "https://www.youtube.com/watch?v=0FGlsuTnt_U",
+      "publishedAt": "2023-11-15",
+      "outlet": "Massachusetts Institute of Technology (MIT)",
+      "durationSec": 1164,
+      "views": 3625715,
+      "topicIds": [
+        "super-mario-effect"
+      ],
+      "excerpt": "Mark Rober's 2023 MIT commencement speech gives three pieces of advice and a playful fourth. Embrace naive optimism, frame failures like a video game (backed by his 50,000-person puzzle experiment), a"
+    },
+    {
+      "id": "yt-L1kbrlZRDvU",
+      "type": "youtube",
+      "title": "How to come up with good ideas: be curious, work hard, get lucky (TEDxYouth)",
+      "url": "https://www.youtube.com/watch?v=L1kbrlZRDvU",
+      "publishedAt": "2015-11-15",
+      "outlet": "TEDx Talks",
+      "durationSec": 1058,
+      "views": 1635189,
+      "topicIds": [
+        "engineering-prototyping"
+      ],
+      "excerpt": "Mark Rober argues creativity is a muscle, not a gift. He gives a three-step process: stay curious like a kid, build and test early and often, and accept luck by giving yourself more chances. He illust"
+    },
+    {
+      "id": "yt-9vJRopau0g0",
+      "type": "youtube",
+      "title": "The Super Mario Effect: How Mark Rober reframed failure to learn more",
+      "url": "https://www.youtube.com/watch?v=9vJRopau0g0",
+      "publishedAt": "2018-11-15",
+      "outlet": "TEDx Talks",
+      "durationSec": 909,
+      "views": 14200694,
+      "topicIds": [
+        "super-mario-effect"
+      ],
+      "excerpt": "Mark Rober describes a 50,000-person coding puzzle test. Players who lost no points for failing succeeded more (68% vs 52%) and made about 2.5x more attempts. He argues that treating challenges like v"
+    },
+    {
+      "id": "yt-FFJ5CHrke8Y",
+      "type": "youtube",
+      "title": "Mark Rober on saying yes to big ideas, failure as a feature, and hiding the vegetables in learning",
+      "url": "https://www.youtube.com/watch?v=FFJ5CHrke8Y",
+      "publishedAt": "2026-11-11",
+      "outlet": "Google Cloud",
+      "durationSec": 602,
+      "views": 1026,
+      "topicIds": [
+        "viral-videos",
+        "super-mario-effect"
+      ],
+      "excerpt": "Short Gemini at Work chat where Mark explains how he picks projects (only the juiciest pitches), treats failure like a video game, and applies \"hide the vegetables\" to CrunchLabs and a free $60M class"
+    },
+    {
+      "id": "yt-_8qY78ecAgI",
+      "type": "youtube",
+      "title": "Why Mark Rober chose quality and a sustainable pace over chasing the algorithm",
+      "url": "https://www.youtube.com/watch?v=_8qY78ecAgI",
+      "publishedAt": "2026-06-15",
+      "outlet": "TED Podcasts",
+      "durationSec": 1713,
+      "views": 1652,
+      "topicIds": [
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark explains how he has posted about once a month for 15 years without chasing the algorithm. He covers the good and bad reasons to start a channel, how to make a video go viral, treadmill pacing, ca"
+    },
+    {
+      "id": "yt-RDFGkBE2O50",
+      "type": "youtube",
+      "title": "Mark Rober's TED talk: Hiding the vegetables to make science stick, plus a free $60M curriculum",
+      "url": "https://www.youtube.com/watch?v=RDFGkBE2O50",
+      "publishedAt": "2026-06-15",
+      "outlet": "TED and Mark Rober",
+      "durationSec": 861,
+      "views": 3633865,
+      "topicIds": [
+        "hiding-the-vegetables"
+      ],
+      "excerpt": "Mark opens with a liquid nitrogen explosion to show that attention comes first and learning second. He explains his \"hiding the vegetables\" teaching style and why emotion drives memory. He then announ"
+    },
+    {
+      "id": "yt-RRHU-fvsNo0",
+      "type": "youtube",
+      "title": "Mark Rober on the Super Mario Effect, hiding the vegetables, and teaching science through spectacle",
+      "url": "https://www.youtube.com/watch?v=RRHU-fvsNo0",
+      "publishedAt": "2025-12-15",
+      "outlet": "Mel Robbins",
+      "durationSec": 2802,
+      "views": 226244,
+      "topicIds": [
+        "hiding-the-vegetables",
+        "super-mario-effect"
+      ],
+      "excerpt": "Mark Rober explains how he reframes failure as a video game (the Super Mario Effect), why emotion and story beat facts, and how he \"hides the vegetables\" so science sneaks in behind spectacle. He also"
+    },
+    {
+      "id": "yt--kptLyrkTdM",
+      "type": "youtube",
+      "title": "Mark Rober on jugaad, hiding the vegetables, and building CrunchLabs as a bootstrapped YouTube engine",
+      "url": "https://www.youtube.com/watch?v=-kptLyrkTdM",
+      "publishedAt": "2025-11-15",
+      "outlet": "CNBC-TV18",
+      "durationSec": 1440,
+      "views": 1247,
+      "topicIds": [
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark explains how a viral Halloween costume became a monthly YouTube habit and then CrunchLabs. He covers hiding learning inside curiosity, simple jugaad-style engineering, treating failure like a vid"
+    },
+    {
+      "id": "yt-gU24yrixXD8",
+      "type": "youtube",
+      "title": "Inside Mark Rober's studio: building CrunchLabs, authenticity, and delight in the details",
+      "url": "https://www.youtube.com/watch?v=gU24yrixXD8",
+      "publishedAt": "2023-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 1162,
+      "views": 662920,
+      "topicIds": [],
+      "excerpt": "Mark tours Colin and Samir through his studio and CrunchLabs HQ. He explains why authenticity beats copying trends, why real building is his moat, how CrunchLabs makes learning active, and why normali"
+    },
+    {
+      "id": "yt-piDuorC2Zm4",
+      "type": "youtube",
+      "title": "Mark Rober on building CrunchLabs: YouTube as a loss leader and ad for his own product",
+      "url": "https://www.youtube.com/watch?v=piDuorC2Zm4",
+      "publishedAt": "2024-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 1017,
+      "views": 598538,
+      "topicIds": [
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Colin and Samir spend a day on Mark's biggest shoot, a drone-stopping turret video, and find the real story: the video doubles as a CrunchLabs ad. Mark explains the IP-plus-product sweet spot, the cre"
+    },
+    {
+      "id": "yt-2MYbmzqVjsU",
+      "type": "youtube",
+      "title": "Mark Rober on fame, viral videos, and the Jello pool: ideas, collabs, thick skin",
+      "url": "https://www.youtube.com/watch?v=2MYbmzqVjsU",
+      "publishedAt": "2025-11-15",
+      "outlet": "Clickbaited and Dexerto",
+      "durationSec": 1106,
+      "views": 87738,
+      "topicIds": [],
+      "excerpt": "In a casual interview, Mark explains why glitter bomb went viral (a visceral reaction), how he plans videos a year out, the stress behind the Jello pool, and how he treats fame and hate as a tax. He a"
+    },
+    {
+      "id": "yt-XFfe_vgnpY4",
+      "type": "youtube",
+      "title": "Mark Rober at NSTA 2024: hiding the vegetables and announcing ClassCrunchLabs for teachers",
+      "url": "https://www.youtube.com/watch?v=XFfe_vgnpY4",
+      "publishedAt": "2024-11-15",
+      "outlet": "B22 Films",
+      "durationSec": 1254,
+      "views": 810,
+      "topicIds": [
+        "hiding-the-vegetables"
+      ],
+      "excerpt": "Mark Rober tells science teachers how he deals \"aha moments\" by hiding the vegetables inside entertaining videos. He credits three teachers (a statistics teacher, his mom, his son), shares teacher res"
+    },
+    {
+      "id": "yt-wpM1TGpSoJc",
+      "type": "youtube",
+      "title": "Mark Rober on failure, planning videos, and why engineering is a superpower",
+      "url": "https://www.youtube.com/watch?v=wpM1TGpSoJc",
+      "publishedAt": "2026-11-10",
+      "outlet": "Fast Company",
+      "durationSec": 610,
+      "views": 773,
+      "topicIds": [],
+      "excerpt": "In a lightning round of kids' questions, Mark explains how he keeps going through setbacks by focusing on the outcome. He covers planning videos a year ahead, embracing failure as a core tenet, and wh"
+    },
+    {
+      "id": "yt-WZnSu_-6F_A",
+      "type": "youtube",
+      "title": "Mark Rober on focus: why he writes and edits his own videos and says no to the rest",
+      "url": "https://www.youtube.com/watch?v=WZnSu_-6F_A",
+      "publishedAt": "2021-11-15",
+      "outlet": "Video Production Daily",
+      "durationSec": 583,
+      "views": 2163,
+      "topicIds": [
+        "storytelling"
+      ],
+      "excerpt": "Mark says his special sauce is framing the story, so he never outsources writing or editing. He turns down speaking, tours, books and podcasts, plays quarterback on builds, and invests in his own chan"
+    },
+    {
+      "id": "yt-dh6lqAV_Xbw",
+      "type": "youtube",
+      "title": "Mark Rober on YouTube economics: staying small, avoiding the burnout treadmill",
+      "url": "https://www.youtube.com/watch?v=dh6lqAV_Xbw",
+      "publishedAt": "2021-11-15",
+      "outlet": "Video Production Daily",
+      "durationSec": 505,
+      "views": 4936,
+      "topicIds": [
+        "crunchlabs-and-pace"
+      ],
+      "excerpt": "Mark explains how his channel earns money (ads and sponsors, now roughly 60/40) and why he treats it like a hobby. He keeps his team small, still edits himself, and refuses to scale up to avoid burnou"
+    },
+    {
+      "id": "yt-X3iIFC0IPPI",
+      "type": "youtube",
+      "title": "Mark Rober in India: staying relevant, jugaad, NASA, and explaining science with food",
+      "url": "https://www.youtube.com/watch?v=X3iIFC0IPPI",
+      "publishedAt": "2025-11-15",
+      "outlet": "Curly Tales ",
+      "durationSec": 2356,
+      "views": 488772,
+      "topicIds": [],
+      "excerpt": "A light food-tasting interview where Mark explains how he fell for science, his NASA work on Curiosity, and why creators must keep evolving their style. He also covers building robots to fix personal "
+    },
+    {
+      "id": "yt-hXGIecRcXv4",
+      "type": "youtube",
+      "title": "Mark Rober on Dude Perfect: CrunchLabs hiring, hiding the vegetables, and Class CrunchLabs",
+      "url": "https://www.youtube.com/watch?v=hXGIecRcXv4",
+      "publishedAt": "2026-08-15",
+      "outlet": "Almost Athletes with Dude Perfect and Dude Perfect",
+      "durationSec": 4914,
+      "views": 89507,
+      "topicIds": [
+        "hiding-the-vegetables"
+      ],
+      "excerpt": "Mark Rober tells the Digital Dudz-to-NASA-to-Apple story. He explains how CrunchLabs hires with a paper, bottle and paper clip toy challenge, and why learning has to be felt. He describes the free Cla"
+    },
+    {
+      "id": "yt-immZHfuXIws",
+      "type": "youtube",
+      "title": "Mark Rober on staying small, editing his own videos, and moving from YouTube to TV",
+      "url": "https://www.youtube.com/watch?v=immZHfuXIws",
+      "publishedAt": "2020-11-15",
+      "outlet": "Adam Savage’s Tested",
+      "durationSec": 2728,
+      "views": 86647,
+      "topicIds": [],
+      "excerpt": "Mark talks about his Revenge of the Nerd show with Jimmy Kimmel. He explains why he keeps his YouTube team tiny and still edits his own videos. He also covers planning a year of videos ahead, harmless"
+    },
+    {
+      "id": "yt-08lVAw2cITw",
+      "type": "youtube",
+      "title": "Mark Rober on the glitter bomb going viral: engineering, YouTube leverage, and staying grounded",
+      "url": "https://www.youtube.com/watch?v=08lVAw2cITw",
+      "publishedAt": "2019-11-15",
+      "outlet": "No Dumb Questions",
+      "durationSec": 5933,
+      "views": 4284,
+      "topicIds": [],
+      "excerpt": "Mark joins Destin Sandlin days after the glitter bomb video exploded. He explains the design (phones, accelerometer, GPS, fart spray to make thieves ditch the box), why he skipped TV, why he won't sel"
+    },
+    {
+      "id": "yt-wPSr8iLJKjY",
+      "type": "youtube",
+      "title": "Mark Rober at Adobe MAX 2025: create a visceral response through story to inspire action",
+      "url": "https://www.youtube.com/watch?v=wPSr8iLJKjY",
+      "publishedAt": "2025-11-15",
+      "outlet": "Adobe",
+      "durationSec": 5200,
+      "views": 100259,
+      "topicIds": [
+        "viral-videos",
+        "storytelling"
+      ],
+      "excerpt": "Mark Rober argues all viral content shares one trait: it makes people feel something. He explains why specs fail and stories work, and illustrates it with the glitterbomb, Team Water and the Zipline/A"
+    },
+    {
+      "id": "yt-2unjRKnMWAY",
+      "type": "youtube",
+      "title": "Mark Rober at VidCon Now: small teams, idea twists, and honest creator talk",
+      "url": "https://www.youtube.com/watch?v=2unjRKnMWAY",
+      "publishedAt": "2020-11-15",
+      "outlet": "VidCon",
+      "durationSec": 2708,
+      "views": 4337,
+      "topicIds": [
+        "storytelling"
+      ],
+      "excerpt": "Panel Q&A with Mark Rober, Simone Giertz and William Osman. Mark covers why engineering feels like a superpower, why he keeps his team small even with big budgets, how a twist makes an idea clickable,"
+    },
+    {
+      "id": "yt--gRTZ8eveag",
+      "type": "youtube",
+      "title": "Mark Rober on his non-linear path from NASA engineer to YouTube: content over hacks",
+      "url": "https://www.youtube.com/watch?v=-gRTZ8eveag",
+      "publishedAt": "2021-11-15",
+      "outlet": "Video Production Daily",
+      "durationSec": 588,
+      "views": 7203,
+      "topicIds": [],
+      "excerpt": "Mark explains how a Halloween costume video led to a decade of monthly uploads while he worked at NASA and Apple. His advice to new creators: ignore thumbnail and algorithm hacks, make good stories, a"
+    },
+    {
+      "id": "yt-mtK9kPbQJyI",
+      "type": "youtube",
+      "title": "Mark Rober at MIT: fail-tweak-fail, hiding the vegetables, and thinking like an engineer",
+      "url": "https://www.youtube.com/watch?v=mtK9kPbQJyI",
+      "publishedAt": "2024-11-15",
+      "outlet": "MIT MAD | Morningside Academy for Design",
+      "durationSec": 1148,
+      "views": 2531,
+      "topicIds": [
+        "engineering-prototyping"
+      ],
+      "excerpt": "In a Q&A with MIT design students, Mark explains why engineering is trial and error that helps in any career, why he makes broad videos instead of technical how-tos, and how failures like the elephant"
+    },
+    {
+      "id": "x-1326572613225893889",
+      "type": "x_post",
+      "title": "If you have to believe more than 3 conspiracy theories for your worldview to make sense, y",
+      "url": "https://x.com/MarkRober/status/1326572613225893889",
+      "publishedAt": "2020-11-11",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If you have to believe more than 3 conspiracy theories for your worldview to make sense, your worldview might be the problem."
+    },
+    {
+      "id": "x-1315465797272100866",
+      "type": "x_post",
+      "title": "Here’s a question I would ask when interviewing people to hire for my group at Apple: What",
+      "url": "https://x.com/MarkRober/status/1315465797272100866",
+      "publishedAt": "2020-10-12",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Here’s a question I would ask when interviewing people to hire for my group at Apple: What is the optimal size rock to throw if you want to throw it as far as possible?"
+    },
+    {
+      "id": "x-1321844043735728128",
+      "type": "x_post",
+      "title": "Spiders legs are hydraulically powered. That’s why when they die they curl up like this. T",
+      "url": "https://x.com/MarkRober/status/1321844043735728128",
+      "publishedAt": "2020-10-29",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Spiders legs are hydraulically powered. That’s why when they die they curl up like this. There’s no more pressure in the system. #TheMoreYouKnow https://t.co/rx7YGX2ZNt"
+    },
+    {
+      "id": "x-1168950821570195456",
+      "type": "x_post",
+      "title": "For the last 5 months, every single video of mine has been #1 on YouTube trending and they",
+      "url": "https://x.com/MarkRober/status/1168950821570195456",
+      "publishedAt": "2019-09-03",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "For the last 5 months, every single video of mine has been #1 on YouTube trending and they’re averaging 20M views/video. I have some thoughts on this 👇🏼 https://t.co/sUAJfwJARZ"
+    },
+    {
+      "id": "x-1240424924260347904",
+      "type": "x_post",
+      "title": "My videos normally take 6-12 months of planning but I did this one in 2 weeks when I notic",
+      "url": "https://x.com/MarkRober/status/1240424924260347904",
+      "publishedAt": "2020-03-18",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "My videos normally take 6-12 months of planning but I did this one in 2 weeks when I noticed people weren’t listening to the scientists. Please share this with anyone who thinks social distancing is a"
+    },
+    {
+      "id": "x-1495231987635924993",
+      "type": "x_post",
+      "title": "Today was a rough day but the L’s make the W’s that much sweeter. Temporary failure is suc",
+      "url": "https://x.com/MarkRober/status/1495231987635924993",
+      "publishedAt": "2022-02-20",
+      "outlet": "X",
+      "topicIds": [
+        "super-mario-effect"
+      ],
+      "excerpt": "Today was a rough day but the L’s make the W’s that much sweeter.  Temporary failure is such a critical part of the engineering design process but that doesn’t mean it stings any less. https://t.co/Iu"
+    },
+    {
+      "id": "x-1208079084326014977",
+      "type": "x_post",
+      "title": "10,000,000 subs!? 🤯 Getting others pumped about science and engineering is my passion. It",
+      "url": "https://x.com/MarkRober/status/1208079084326014977",
+      "publishedAt": "2019-12-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "10,000,000 subs!? 🤯 Getting others pumped about science and engineering is my passion. It started 9 years ago with the video below (it’s a bit 🤦🏼‍♂️). I’ve made 1 vid/month ever since. I NEVER IMAG"
+    },
+    {
+      "id": "x-1829920597763375347",
+      "type": "x_post",
+      "title": "Today is my 1 year anniversary of going to the gym at least 3 times a week for the first t",
+      "url": "https://x.com/MarkRober/status/1829920597763375347",
+      "publishedAt": "2024-08-31",
+      "outlet": "X",
+      "views": 774679,
+      "topicIds": [],
+      "excerpt": "Today is my 1 year anniversary of going to the gym at least 3 times a week for the first time in my life. This July and August have been really, really tough for me from a personal/emotional standpoin"
+    },
+    {
+      "id": "x-1207775469770166272",
+      "type": "x_post",
+      "title": "20,000,000 TREES!! HOLY CRAP!!That’s the power of our community!! With over .5M donors (&l",
+      "url": "https://x.com/MarkRober/status/1207775469770166272",
+      "publishedAt": "2019-12-19",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "20,000,000 TREES!! HOLY CRAP!!That’s the power of our community!! With over .5M donors (<$5 average donation) this only happened because everyone played a roll. Please go thank/congratulate the person"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/mark-rober/mcp",
+    "serverName": "mark-rober-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search Mark Rober's principles on engineering, creativity, storytelling and making science fun.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in Mark Rober's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

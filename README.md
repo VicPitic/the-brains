@@ -12,7 +12,7 @@ Add one to Claude, Cursor, ChatGPT or Codex. Every answer cites its source.
 [**brains.ceo**](https://brains.ceo) · [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml) · [How it works](#how-it-works) · [Run your own](#run-it-yourself)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff0083.svg)](LICENSE)
-[![Brains](https://img.shields.io/badge/brains-68-202020.svg)](https://brains.ceo)
+[![Brains](https://img.shields.io/badge/brains-73-202020.svg)](https://brains.ceo)
 [![MCP](https://img.shields.io/badge/MCP-streamable%20HTTP%20%2B%20OAuth-4a4a4a.svg)](https://modelcontextprotocol.io)
 
 <img src="docs/assets/home.png" alt="The Brains directory" width="900">
@@ -129,6 +129,11 @@ A roundtable puts a few people on one topic behind one connector, like `https://
 | [Oliver Brocato](https://brains.ceo/oliver-brocato) | Built Tabs Chocolate to ~$11M on TikTok UGC (exited); now runs Bustem | 21 | 196 | 13 |
 | [Jacky Chou](https://brains.ceo/jacky-chou) | Founder of Indexsy and LocalRank; buys and operates online businesses in public | 38 | 70 | 15 |
 | [Jensen Huang](https://brains.ceo/jensen-huang) | Co-founder of Nvidia, which he led for over three decades. Interviews, fireside chats and commencement speeches | 34 | n/a | 32 |
+| [MrBeast](https://brains.ceo/mrbeast) | Founder of Beast Industries and creator of the largest YouTube channel. **Creator brain**: ideas, titles and thumbnails, retention, reinvesting, building a team | 42 | 15 | 48 |
+| [Mark Rober](https://brains.ceo/mark-rober) | Former NASA and Apple engineer, YouTuber and founder of CrunchLabs. **Creator brain**: engineering, creativity, storytelling and the Super Mario Effect | 42 | 9 | 33 |
+| [PewDiePie](https://brains.ceo/pewdiepie) | YouTuber for 15 years, now learning to draw and code from Japan. His own videos on books, philosophy, learning and living simply | 51 | n/a | 24 |
+| [Michael Burry](https://brains.ceo/michael-burry) | Scion founder who shorted subprime before 2008. **Investing brain**: Scion letters, MSN Strategy Lab articles, Silicon Investor posts, speeches and interviews on deep value, filings and bubbles | 38 | 5 | 1 |
+| [Fred Jean-Bart](https://brains.ceo/fred-jean-bart) | Co-founder and CEO of Performance Partners, an affiliate agency for DTC brands. **Affiliate brain**: recruiting top affiliates, deal structures, running a program and growing an agency | 59 | 80 | 10 |
 
 Missing someone? [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml). The most-requested ones get built first.
 

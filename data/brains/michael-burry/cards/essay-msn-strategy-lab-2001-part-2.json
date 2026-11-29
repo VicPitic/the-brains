@@ -1,0 +1,39 @@
+{
+  "id": "essay-msn-strategy-lab-2001-part-2",
+  "title": "How Burry dissected Cisco, Intel and Krispy Kreme in 2001: option dilution, big-bath write-offs, shorts",
+  "summary": "Burry's April 2001 Strategy Lab journal shows him treating stock options as a real expense, reading Cisco's and Intel's releases for hidden charges, and shorting overvalued names like GE, Kohl's and Krispy Kreme. He also covers asset-play buys, short-squeeze risk, and owning mistakes.",
+  "principles": [
+    {
+      "text": "Options compensation is a real expense; reported earnings that ignore it can be overstated many times over.",
+      "quote": "many tech companies are drastically overreporting cash earnings per share - by a factor of 10 or more - by relying on options compensation that does not appear on the profit/loss statement."
+    },
+    {
+      "text": "Measure dilution from buybacks: compare dollars spent with share count change, then haircut earnings accordingly.",
+      "quote": "a rule of thumb might be to dock Intel's reported earnings numbers by a about one-third when trying to figure out value."
+    },
+    {
+      "text": "Repricing options after a price fall is theft from shareholders and makes the options worth far more than models suggest.",
+      "quote": "Options repricing is one of the most blatant forms of theft from shareholders that corporate officers have at their disposal."
+    },
+    {
+      "text": "Big-bath one-time charges hide past mistakes; keep goodwill on the balance sheet so wasted capital stays visible.",
+      "quote": "Goodwill amortization hides mistakes. When the goodwill amortization doesn't hide mistakes fast enough, you see extra charge-offs"
+    },
+    {
+      "text": "Shorts need risk control: sentiment-driven stocks can squeeze higher, so use buy stops, and scrutinize every mistake.",
+      "quote": "No investor has a 1.000 batting average, but every mistake deserves scrutiny and this one will get it."
+    },
+    {
+      "text": "Compare valuation to earnings and cash flow; a tiny net income against a huge market cap, with falling free cash flow, is a short signal.",
+      "quote": "Krispy Kreme's $17 million in net income pales next to its nearly $1 billion valuation."
+    }
+  ],
+  "topics": [
+    "shorting",
+    "accounting",
+    "valuation",
+    "bubbles"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

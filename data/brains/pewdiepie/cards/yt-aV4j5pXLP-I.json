@@ -1,0 +1,39 @@
+{
+  "id": "yt-aV4j5pXLP-I",
+  "title": "How PewDiePie fine-tuned his own coding AI model and learned from repeated failure",
+  "summary": "PewDiePie fine-tunes an open-source Qwen coding model on his home GPU rig and beats older ChatGPT versions on the Aider Polyglot benchmark. He is candid about the setbacks: bad data, a broken harness, benchmark contamination and hardware trouble. His main message is to learn by doing hard things and to expect failure.",
+  "principles": [
+    {
+      "text": "The real motive was learning, not winning: take on difficult projects and learn step by step.",
+      "quote": "mainly the fact that I wanted to do this was because I wanted to learn."
+    },
+    {
+      "text": "Expect to fail and embrace it, because failure is how you learn.",
+      "quote": "So expect to fail, embrace failing. That's the message I want to send out to you kids."
+    },
+    {
+      "text": "Having fixed expectations of how things should go leads to disappointment and quitting.",
+      "quote": "I think if you have expectations of how things should go for yourself, you're just going to get disappointed and you're going to want to give up."
+    },
+    {
+      "text": "Garbage data in, garbage out: data quality matters more than fixing the testing around it.",
+      "quote": "Garbage data in, garbage data out."
+    },
+    {
+      "text": "Be honest about results: he threw out a great score because the benchmark was contaminated.",
+      "quote": "I did not check for contamination before the benchmark."
+    },
+    {
+      "text": "Challenge yourself with something above what you think you can do.",
+      "quote": "Challenge yourself into something difficult that may be above what you think you're capable of."
+    }
+  ],
+  "topics": [
+    "ai",
+    "learning",
+    "technology",
+    "mindset"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

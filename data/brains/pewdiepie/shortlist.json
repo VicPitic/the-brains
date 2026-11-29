@@ -1,0 +1,708 @@
+{
+  "slug": "pewdiepie",
+  "videos": [
+    {
+      "id": "H8g4B5ZN7LM",
+      "url": "https://www.youtube.com/watch?v=H8g4B5ZN7LM",
+      "title": "Thank you and Goodbye.",
+      "channel": "PewDiePie",
+      "date": "2026-10-15",
+      "seconds": 2206,
+      "why": "Why he ended the family vlogs: fame, privacy and his son's choices",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "OQUV6kEKwlk",
+      "url": "https://www.youtube.com/watch?v=OQUV6kEKwlk",
+      "title": "Thanks for 15 years",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 2292,
+      "why": "15-year retrospective on his channel in his own words",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "ea0X-DWVOZo",
+      "url": "https://www.youtube.com/watch?v=ea0X-DWVOZo",
+      "title": "Ending the vlogs.",
+      "channel": "PewDiePie",
+      "date": "2026-06-15",
+      "seconds": 2034,
+      "why": "Explains why he is ending the vlog era and what he wants from life instead",
+      "topics": [
+        "youtube",
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "bdtWVQ-P_7U",
+      "url": "https://www.youtube.com/watch?v=bdtWVQ-P_7U",
+      "title": "What do I regret with my YouTube career? / QnA",
+      "channel": "PewDiePie",
+      "date": "2020-11-15",
+      "seconds": 1087,
+      "why": "QnA on regrets and lessons from his YouTube career",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "rpQswht3dsc",
+      "url": "https://www.youtube.com/watch?v=rpQswht3dsc",
+      "title": "Bad YouTube Advice",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 1625,
+      "why": "His take on YouTube advice and what actually matters as a creator",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "creativity"
+      ]
+    },
+    {
+      "id": "FcLaxJbWHZs",
+      "url": "https://www.youtube.com/watch?v=FcLaxJbWHZs",
+      "title": "How a Reddit Post Changed my Life",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 1139,
+      "why": "A year of bouldering: picking up a lasting hobby as an adult",
+      "topics": [
+        "mindset",
+        "lifestyle",
+        "learning"
+      ]
+    },
+    {
+      "id": "D0-IrQY4ix8",
+      "url": "https://www.youtube.com/watch?v=D0-IrQY4ix8",
+      "title": "Why Japan?",
+      "channel": "PewDiePie",
+      "date": "2022-11-15",
+      "seconds": 1520,
+      "why": "Why he moved to Japan",
+      "topics": [
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "peloHl5sb4I",
+      "url": "https://www.youtube.com/watch?v=peloHl5sb4I",
+      "title": "1 Year Japan Review (0 - 10) 👏👏",
+      "channel": "PewDiePie",
+      "date": "2023-11-15",
+      "seconds": 882,
+      "why": "One-year review of living in Japan",
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "qPnTTA8BC8A",
+      "url": "https://www.youtube.com/watch?v=qPnTTA8BC8A",
+      "title": "Please watch for watch time thanks - Plato, The Republic",
+      "channel": "PewDiePie",
+      "date": "2019-11-15",
+      "seconds": 2955,
+      "why": "49-minute discussion of Plato's Republic",
+      "topics": [
+        "philosophy",
+        "books"
+      ]
+    },
+    {
+      "id": "BG_ESa_8-zQ",
+      "url": "https://www.youtube.com/watch?v=BG_ESa_8-zQ",
+      "title": "Discourses of Epictetus idk",
+      "channel": "PewDiePie",
+      "date": "2021-11-15",
+      "seconds": 973,
+      "why": "Discourses of Epictetus: his fullest Stoicism video",
+      "topics": [
+        "stoicism",
+        "philosophy",
+        "books",
+        "mindset"
+      ]
+    },
+    {
+      "id": "6Aj-D8Z8AME",
+      "url": "https://www.youtube.com/watch?v=6Aj-D8Z8AME",
+      "title": "What's the meaning of life? 🙌 BOOK REVIEW 🙌 - March",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 1326,
+      "why": "Book review on the meaning of life",
+      "topics": [
+        "books",
+        "philosophy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "sbPjVsfnS_c",
+      "url": "https://www.youtube.com/watch?v=sbPjVsfnS_c",
+      "title": "This book will change your life! 🙌 BOOK REVIEW 🙌 - April",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 1217,
+      "why": "Book review month with the books that changed his thinking",
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "b037fgPG9Ow",
+      "url": "https://www.youtube.com/watch?v=b037fgPG9Ow",
+      "title": "My favourite author",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 1386,
+      "why": "His favourite author and why (literature, discipline, Japan)",
+      "topics": [
+        "books",
+        "philosophy",
+        "creativity"
+      ]
+    },
+    {
+      "id": "15Mcob5_tyU",
+      "url": "https://www.youtube.com/watch?v=15Mcob5_tyU",
+      "title": "They figured out atoms existed thousands of years ago but we are still depressed lmao🙌 BOOK REVIEW 🙌",
+      "channel": "PewDiePie",
+      "date": "2022-11-15",
+      "seconds": 719,
+      "why": "Book review on ancient atomism and happiness",
+      "topics": [
+        "books",
+        "philosophy",
+        "stoicism"
+      ]
+    },
+    {
+      "id": "7tB4jwvvuhQ",
+      "url": "https://www.youtube.com/watch?v=7tB4jwvvuhQ",
+      "title": "My 12 Things I Can't Live Without.",
+      "channel": "PewDiePie",
+      "date": "2023-11-15",
+      "seconds": 1195,
+      "why": "The 12 things he can't live without: his minimalism in practice",
+      "topics": [
+        "minimalism",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "GPLImB-I71w",
+      "url": "https://www.youtube.com/watch?v=GPLImB-I71w",
+      "title": "I Drew Every Day for 365 Days..... *it was painful*",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 1012,
+      "why": "Drawing every day for 365 days: how he learned as an adult",
+      "topics": [
+        "learning",
+        "creativity",
+        "productivity"
+      ]
+    },
+    {
+      "id": "iRRpvuMG7AM",
+      "url": "https://www.youtube.com/watch?v=iRRpvuMG7AM",
+      "title": "I tried to make a Manga",
+      "channel": "PewDiePie",
+      "date": "2026-07-15",
+      "seconds": 1889,
+      "why": "Trying to make a manga: applying the drawing practice to a real project",
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "pVI_smLgTY0",
+      "url": "https://www.youtube.com/watch?v=pVI_smLgTY0",
+      "title": "I installed Linux (so should you)",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1373,
+      "why": "Why he switched to Linux and what he learned",
+      "topics": [
+        "technology",
+        "learning"
+      ]
+    },
+    {
+      "id": "u_Lxkt50xOg",
+      "url": "https://www.youtube.com/watch?v=u_Lxkt50xOg",
+      "title": "I'm DONE with Google",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1420,
+      "why": "De-Googling and self-hosting his own services",
+      "topics": [
+        "technology",
+        "learning",
+        "minimalism"
+      ]
+    },
+    {
+      "id": "qw4fDU18RcU",
+      "url": "https://www.youtube.com/watch?v=qw4fDU18RcU",
+      "title": "STOP. Using AI Right now",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1575,
+      "why": "His self-hosted local AI setup and views on AI use",
+      "topics": [
+        "ai",
+        "technology",
+        "learning",
+        "building"
+      ]
+    },
+    {
+      "id": "aV4j5pXLP-I",
+      "url": "https://www.youtube.com/watch?v=aV4j5pXLP-I",
+      "title": "I Trained My Own AI... It beat ChatGPT",
+      "channel": "PewDiePie",
+      "date": "2026-03-15",
+      "seconds": 1535,
+      "why": "Training his own AI model: learning programming and ML as an adult",
+      "topics": [
+        "ai",
+        "technology",
+        "learning",
+        "building"
+      ]
+    },
+    {
+      "id": "RtVs87Nd1MQ",
+      "url": "https://www.youtube.com/watch?v=RtVs87Nd1MQ",
+      "title": "HE'S FINALLY HERE (ft. @PewDiePie) | Trash Taste #124",
+      "channel": "Trash Taste",
+      "date": "2022-11-15",
+      "seconds": 7653,
+      "why": "Two-hour Trash Taste interview after moving to Japan: career, Japanese, retirement",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle",
+        "learning"
+      ]
+    },
+    {
+      "id": "b6vqucrfzg0",
+      "url": "https://www.youtube.com/watch?v=b6vqucrfzg0",
+      "title": "DAD IS BACK! (ft.@PewDiePie ) | Trash Taste #188",
+      "channel": "Trash Taste",
+      "date": "2024-11-15",
+      "seconds": 7359,
+      "why": "Second two-hour Trash Taste interview: fatherhood, drawing, life in Japan, stepping back",
+      "topics": [
+        "youtube",
+        "lifestyle",
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "pNar3Dh9zDk",
+      "url": "https://www.youtube.com/watch?v=pNar3Dh9zDk",
+      "title": "I read 721 books in 2018",
+      "channel": "PewDiePie",
+      "date": "2019-11-15",
+      "seconds": 727,
+      "why": "Year of reading recap and what he took from it",
+      "topics": [
+        "books",
+        "philosophy",
+        "learning"
+      ]
+    },
+    {
+      "id": "794Bpp8M1pE",
+      "url": "https://www.youtube.com/watch?v=794Bpp8M1pE",
+      "title": "I might as well upload this since we are losing.. - Book Review",
+      "channel": "PewDiePie",
+      "date": "2019-11-15",
+      "seconds": 1160,
+      "why": "Book review episode",
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "OoRlp3--ckU",
+      "url": "https://www.youtube.com/watch?v=OoRlp3--ckU",
+      "title": "The secret to STOP 🅱️Series!!!  🙌 BOOK REVIEW 🙌",
+      "channel": "PewDiePie",
+      "date": "2019-11-15",
+      "seconds": 995,
+      "why": "Book review episode",
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "oZ_qiYc133U",
+      "url": "https://www.youtube.com/watch?v=oZ_qiYc133U",
+      "title": "🙌 BOOK REVIEW 🙌 January",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 1468,
+      "why": "First monthly book review",
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "s7u-xAWWyK4",
+      "url": "https://www.youtube.com/watch?v=s7u-xAWWyK4",
+      "title": "Are all YouTubers Psychopaths? - 🙌 BOOK REVIEW 🙌 - February",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 1557,
+      "why": "Book review on psychopathy and YouTubers",
+      "topics": [
+        "books",
+        "philosophy",
+        "youtube"
+      ]
+    },
+    {
+      "id": "paHz3_4zliE",
+      "url": "https://www.youtube.com/watch?v=paHz3_4zliE",
+      "title": "Some books Ive read..",
+      "channel": "PewDiePie",
+      "date": "2021-11-15",
+      "seconds": 666,
+      "why": "Round-up of recent reading",
+      "topics": [
+        "books",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "FinMGtpTud0",
+      "url": "https://www.youtube.com/watch?v=FinMGtpTud0",
+      "title": "How to be Happy **Tutorial**",
+      "channel": "PewDiePie",
+      "date": "2020-11-15",
+      "seconds": 516,
+      "why": "His short take on happiness",
+      "topics": [
+        "philosophy",
+        "stoicism",
+        "mindset"
+      ]
+    },
+    {
+      "id": "MJDtQTTAogk",
+      "url": "https://www.youtube.com/watch?v=MJDtQTTAogk",
+      "title": "I Drew Every Day for 100 DAYS!",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 953,
+      "why": "100 days of daily drawing",
+      "topics": [
+        "learning",
+        "creativity",
+        "productivity"
+      ]
+    },
+    {
+      "id": "CMLEudGbxQk",
+      "url": "https://www.youtube.com/watch?v=CMLEudGbxQk",
+      "title": "Teaching myself to draw for no reason",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 662,
+      "why": "Start of the drawing journey",
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "2UN7IJvDqHk",
+      "url": "https://www.youtube.com/watch?v=2UN7IJvDqHk",
+      "title": "I Spent 24 Hours Drawing at an Anime Studio",
+      "channel": "PewDiePie",
+      "date": "2026-02-15",
+      "seconds": 1955,
+      "why": "24 hours drawing at an anime studio",
+      "topics": [
+        "learning",
+        "creativity"
+      ]
+    },
+    {
+      "id": "rAzT5lcezPs",
+      "url": "https://www.youtube.com/watch?v=rAzT5lcezPs",
+      "title": "MY trillion $Dollar Project is finally OUT!",
+      "channel": "PewDiePie",
+      "date": "2026-06-15",
+      "seconds": 1027,
+      "why": "Releasing his self-hosted AI project",
+      "topics": [
+        "ai",
+        "technology",
+        "building"
+      ]
+    },
+    {
+      "id": "2JzOe1Hs26Q",
+      "url": "https://www.youtube.com/watch?v=2JzOe1Hs26Q",
+      "title": "Accidentally Built a Nuclear Supercomputer.",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1548,
+      "why": "Building his own local AI hardware",
+      "topics": [
+        "ai",
+        "technology",
+        "building",
+        "learning"
+      ]
+    },
+    {
+      "id": "ODDJXGY_1kQ",
+      "url": "https://www.youtube.com/watch?v=ODDJXGY_1kQ",
+      "title": "I seriously should NOT be dropping this.",
+      "channel": "PewDiePie",
+      "date": "2026-10-15",
+      "seconds": 1044,
+      "why": "Fine-tuning a small local AI model for his Odysseus project",
+      "topics": [
+        "technology",
+        "building",
+        "learning"
+      ]
+    },
+    {
+      "id": "pgeTa1PV_40",
+      "url": "https://www.youtube.com/watch?v=pgeTa1PV_40",
+      "title": "Presenting my Billion Dollar Plan...",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1345,
+      "why": "Building his own Raspberry Pi gadgets instead of buying subscription hardware",
+      "topics": [
+        "technology",
+        "building"
+      ]
+    },
+    {
+      "id": "n_Lv_mw6m6c",
+      "url": "https://www.youtube.com/watch?v=n_Lv_mw6m6c",
+      "title": "help, Im going through a midlife crisis...",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 837,
+      "why": "Midlife crisis reflections",
+      "topics": [
+        "mindset",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "L0zminwWyxI",
+      "url": "https://www.youtube.com/watch?v=L0zminwWyxI",
+      "title": "I Learned 7 things in 7 days (to impress my son)",
+      "channel": "PewDiePie",
+      "date": "2023-11-15",
+      "seconds": 1522,
+      "why": "Learning 7 skills in 7 days",
+      "topics": [
+        "learning",
+        "productivity"
+      ]
+    },
+    {
+      "id": "hrHK7FNgnrM",
+      "url": "https://www.youtube.com/watch?v=hrHK7FNgnrM",
+      "title": "Training like Mishima for 7 Days",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 503,
+      "why": "Training like Mishima for a week",
+      "topics": [
+        "mindset",
+        "productivity",
+        "books"
+      ]
+    },
+    {
+      "id": "17Rw1Lu_iWA",
+      "url": "https://www.youtube.com/watch?v=17Rw1Lu_iWA",
+      "title": "Studied the Slinky for 52 Days Straight..",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 543,
+      "why": "Deliberate practice experiment",
+      "topics": [
+        "learning",
+        "productivity"
+      ]
+    },
+    {
+      "id": "zDIyoTGRCZk",
+      "url": "https://www.youtube.com/watch?v=zDIyoTGRCZk",
+      "title": "watch to DOMINATE 2024 #sigmaedit",
+      "channel": "PewDiePie",
+      "date": "2024-11-15",
+      "seconds": 1073,
+      "why": "Motivation without the grindset: habits, desire, Nietzsche",
+      "topics": [
+        "mindset",
+        "productivity"
+      ]
+    },
+    {
+      "id": "UDVOuh-LDx8",
+      "url": "https://www.youtube.com/watch?v=UDVOuh-LDx8",
+      "title": "We finally decided.",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1749,
+      "why": "Why the family decided to stay in Japan",
+      "topics": [
+        "lifestyle",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yfQAnBol6Jw",
+      "url": "https://www.youtube.com/watch?v=yfQAnBol6Jw",
+      "title": "Giving you guys a chance....",
+      "channel": "PewDiePie",
+      "date": "2025-11-15",
+      "seconds": 1305,
+      "why": "2025 book review and why reading changed his life",
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "yxbO9K7lKbQ",
+      "url": "https://www.youtube.com/watch?v=yxbO9K7lKbQ",
+      "title": "A dream of mine came true today",
+      "channel": "PewDiePie",
+      "date": "2022-11-15",
+      "seconds": 1476,
+      "why": "Sharing life online without letting it become the job",
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "JpnDfDPinPk",
+      "url": "https://www.youtube.com/watch?v=JpnDfDPinPk",
+      "title": "This was not what I expected..",
+      "channel": "PewDiePie",
+      "date": "2022-11-15",
+      "seconds": 1241,
+      "why": "Monthly book review and why he reads for ideas",
+      "topics": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "u6bS7gAw58s",
+      "url": "https://www.youtube.com/watch?v=u6bS7gAw58s",
+      "title": "DON'T START YOUTUBE BEFORE WATCHING THIS!",
+      "channel": "PewDiePie",
+      "date": "2018-11-15",
+      "seconds": 645,
+      "why": "Advice before starting YouTube",
+      "topics": [
+        "youtube",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "D_c4uruJV2U",
+      "url": "https://www.youtube.com/watch?v=D_c4uruJV2U",
+      "title": "Talking about some stuff Ive never talked about..",
+      "channel": "PewDiePie",
+      "date": "2017-11-15",
+      "seconds": 5058,
+      "why": "84-minute uncut talk about his early YouTube years and why fun matters",
+      "topics": [
+        "youtube",
+        "mindset",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "78IfMhVFBLk",
+      "url": "https://www.youtube.com/watch?v=78IfMhVFBLk",
+      "title": "QnA with future Wifey",
+      "channel": "PewDiePie",
+      "date": "2019-11-15",
+      "seconds": 610,
+      "why": "QnA with Marzia",
+      "topics": [
+        "lifestyle",
+        "youtube"
+      ]
+    },
+    {
+      "id": "h-GQlkyU7p4",
+      "url": "https://www.youtube.com/watch?v=h-GQlkyU7p4",
+      "title": "PewDiePie | Cold Ones",
+      "channel": "Cold Ones",
+      "date": "2019-11-15",
+      "seconds": 6070,
+      "why": "100-minute Cold Ones podcast appearance",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b5eb_zHNpDw",
+      "url": "https://www.youtube.com/watch?v=b5eb_zHNpDw",
+      "title": "PewDiePie X G FUEL Interview 👊",
+      "channel": "G FUEL",
+      "date": "2025-11-15",
+      "seconds": 588,
+      "why": "2025 interview",
+      "topics": [
+        "youtube",
+        "lifestyle"
+      ]
+    }
+  ],
+  "pages": [],
+  "posts": [],
+  "rejectedNotes": "Dropped let's plays, LWIAY/meme content, collab snack/arcade videos, Cold Ones drinking episodes, reaction/artist-reacts videos, third-party Odysseus tutorials, videos about him, compilations, re-uploads and 2017-era controversy videos. Dropped profile/news pages (ESPN, Inc, Business Insider, Wikipedia, net-worth listicles, unrelated HBR). No X posts: deep X pull skipped per brief, he barely posts substance on X. After the scope expansion to 55-70 videos, 67 were shortlisted and fetched; 2 had no transcript (Skavlan interview, H3 Podcast #2) and 14 were removed after reading their cards (pure family/travel vlogs, a comedy bit, a 2012 event interview, podcast commentary, PC build, bouldering collab) because they carried little of his thinking. The two fetched pages (NYT profile, Katie Couric blurb) were removed: journalist-written, not verbatim interviews, and the NYT piece is controversy-focused.",
+  "gaps": [
+    "No X or LinkedIn posts",
+    "No pages: no essays by him or verbatim interview transcripts found",
+    "Only 51 of the requested 55-70 videos had real substance in the 235 candidates",
+    "Skavlan and H3 Podcast interviews had no transcript",
+    "Japanese-learning has no dedicated video, covered inside Trash Taste and Japan videos",
+    "Video dates from discovery are approximate (year-level)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yt-mtK9kPbQJyI",
+  "title": "Mark Rober at MIT: fail-tweak-fail, hiding the vegetables, and thinking like an engineer",
+  "summary": "In a Q&A with MIT design students, Mark explains why engineering is trial and error that helps in any career, why he makes broad videos instead of technical how-tos, and how failures like the elephant toothpaste flask and the squirrel video flop shaped his work.",
+  "principles": [
+    {
+      "text": "Test early and often: fail, tweak, fail, tweak. The same loop builds glitter bombs and Mars rovers.",
+      "quote": "you guys were just testing often and early fail tweak fail tweak that's how you that's how you make these things that's how you make a glitter bomb and that's how you put a Rover on Mars it's always the same process"
+    },
+    {
+      "text": "Hide the vegetables: hook with a fun thumbnail, then sneak the science in so non-engineers keep watching.",
+      "quote": "my goal with my videos is kind of hide the vegetables right so it's like I get you in with like the cool thumbnail 15 ton Jello-O pool and you're like what and then you you come in and before you know you're learning about chemistry"
+    },
+    {
+      "text": "Choose opportunity cost: make another big, broad video instead of a technical channel that others already cover.",
+      "quote": "I'd rather take that same amount of time and make another video that will reach another large audience right because everything there's opportunity costs for everything"
+    },
+    {
+      "text": "Thinking like an engineer means resilience through trial and error, which improves any pursuit, not just engineering.",
+      "quote": "think like an engineer means you think critically right and you're not a failure failure you know that process and if you think like that uh you know you're resilient in in the process of of learning and experimenting"
+    },
+    {
+      "text": "Science earns its truth by attacking an idea from every angle; being wrong is part of the process.",
+      "quote": "you have a guess and the way to say that it's right is you attack it from every single angle and if at the end of that it still is like standing and that's a pretty good idea right"
+    },
+    {
+      "text": "Failures teach the redesign: the elephant toothpaste flask lifted off, so the next year's version was built stronger.",
+      "quote": "we didn't realize there was so much pressure it lift this two ton massive flask into the air um we didn't consider that so for the next year of course we made the 10 ton steel version and that one worked"
+    }
+  ],
+  "topics": [
+    "failure",
+    "engineering",
+    "youtube",
+    "education"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

@@ -1,0 +1,39 @@
+{
+  "id": "yt-oWaMy2ye1hs",
+  "title": "Mark Rober at Open Sauce: prototype relentlessly, avoid local maxima, and tell stories",
+  "summary": "In a joking Q&A at Open Sauce 2023, Mark Rober explains why first attempts should be treated as throwaway prototypes, how engineers optimize the wrong hill, and why story beats build quality. He also covers using AI as an unsticking tool, pivoting on failed builds, and setting realistic goals.",
+  "principles": [
+    {
+      "text": "Treat early attempts as prototypes that are supposed to suck; try many different ones before committing to a final.",
+      "quote": "if you approach that first thing as this is a prototype it's supposed to suck it's supposed to be quick and dirty all I'm supposed to do here is just learn for the final thing you do a bunch of those"
+    },
+    {
+      "text": "A first version that works can trap you at a local maximum; explore widely to reach the global one.",
+      "quote": "it's almost worse if you make something and it works out of the gate because like if you think about like a 3D topical kind of map of mountains"
+    },
+    {
+      "text": "Engineers often optimize the wrong problem; zoom out and take a totally different approach.",
+      "quote": "as Engineers we optimize we're really good at optimizing things but we're we optimize the wrong problems right you're optimizing this hill uh and really you should be zooming out"
+    },
+    {
+      "text": "Count your first 10 videos as prototypes; people quit because they compare attempt one to others' polished finals.",
+      "quote": "your first 10 videos consider those your prototypes you know and then and then eventually you start getting better"
+    },
+    {
+      "text": "Own the failures and pivot the story; viewers come along with you when you explain what went wrong.",
+      "quote": "sometimes the best videos are kind of the failures is and if you own those and let people explain to them why it didn't work and what happened you know"
+    },
+    {
+      "text": "Story matters more than build skill; make viewers feel something and they'll share it.",
+      "quote": "I'm an okay Builder I'm a pretty good Storyteller right like I love using stories to get you know inspire people to get more into this"
+    }
+  ],
+  "topics": [
+    "failure",
+    "engineering",
+    "storytelling",
+    "youtube"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

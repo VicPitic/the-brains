@@ -1,0 +1,39 @@
+{
+  "id": "essay-silicon-investor-value-investing-part-1",
+  "title": "How young Burry did value investing on Silicon Investor, 1996-97: net-nets, margin of safety, shorts",
+  "summary": "Early forum posts by Burry, then a self-taught physician, show him screening for cash-rich busted stocks, applying Graham's net-net and margin-of-safety rules, and checking cash flow and accounting. He also shorts richly valued Nifty Fifty names like Coke and defends value against growth-model arguments.",
+  "principles": [
+    {
+      "text": "Margin of safety is the discount to minimum intrinsic value; it is a cushion against error that limits downside.",
+      "quote": "Graham states \"the MOS resides in the discount at which the stock is selling below its minimum intrinsic value.\""
+    },
+    {
+      "text": "Buying at the top is not value; past returns of hot assets don't justify them. This is what margin of safety addresses.",
+      "quote": "In sum, if you buy at the top, where's the value? This is what Margin of Safety is meant to address, and why many people distinguish value investing from growth investing."
+    },
+    {
+      "text": "Distrust models built on distant growth; seek a floor in the price and don't assume Wall Street knows better.",
+      "quote": "Do value investors really subscribe to the belief that Wall Street knows better? I sure don't."
+    },
+    {
+      "text": "Compute ratios yourself from the filings. Never trust another's figures.",
+      "quote": "You can get the figures for computing all ratios from the balance sheets and income statements. Never trust another's figure -- always work it out yourself."
+    },
+    {
+      "text": "To spot misleading income statements, watch receivables, inventory, expense structure and cash flow, and know how the company books revenue.",
+      "quote": "several avenues to key in on are accounts receivable trends in the balance sheet, inventory trends, changes in the structure of expenses (incl. R&D, SGA) over time, changes in sources and uses of cash flow/income"
+    },
+    {
+      "text": "Short when people claim a business deserves a valuation beyond reasonable fundamentals because of its franchise or famous holders.",
+      "quote": "When people start claiming a business deserves a special valuation above all reasonable fundamental analysis (because of the \"franchise\", ... because Buffett's in it...), that's a short, IMO."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "accounting",
+    "shorting",
+    "valuation"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

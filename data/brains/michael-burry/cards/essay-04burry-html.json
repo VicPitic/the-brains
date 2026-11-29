@@ -1,0 +1,39 @@
+{
+  "id": "essay-04burry-html",
+  "title": "How Burry called the subprime bust from filings and bet against it with credit default swaps",
+  "summary": "Burry's 2010 NYT op-ed rebuts Greenspan's claim that no one saw the housing bubble. He explains how filings research and lending-standard signals let him time the bust, how he limited counterparty risk in his CDS trades, and what standing alone cost.",
+  "principles": [
+    {
+      "text": "Base a contrarian call on primary research: read the filings behind the securities, then wait for a clear trigger.",
+      "quote": "After studying the regulatory filings related to those securities, I waited for the lenders to offer the most risky mortgages conceivable to the least qualified buyers."
+    },
+    {
+      "text": "Bubbles top when lending standards collapse and the riskiest credit goes to the weakest buyers.",
+      "quote": "it would mean that prices had risen with the expansion of easy mortgage lending as high as they could go."
+    },
+    {
+      "text": "Watch incentives: when originators care about volume over quality and pass risk on, trouble follows.",
+      "quote": "Increasingly, lenders concerned themselves more with the quantity of mortgages they sold than with their quality."
+    },
+    {
+      "text": "Hedge counterparty risk: spread trades across several dealers, avoid the weakest, and demand daily collateral.",
+      "quote": "I used six counterparties to minimize my exposure to any one of them. I also specifically avoided using Lehman Brothers and Bear Stearns as counterparties"
+    },
+    {
+      "text": "Being right alone is costly; the opposition from investors and Wall Street takes everything to endure.",
+      "quote": "Because I had been operating in the face of strong opposition from both my investors and the Wall Street community, it took everything I had to see these trades through to completion."
+    },
+    {
+      "text": "Don't dismiss analysis because it came from outside the establishment; consensus of insiders is not proof.",
+      "quote": "By Mr. Greenspan's logic, anyone who might have foreseen the housing bubble would have been invited into the ivory tower, so if all those who were there did not hear it, then no one could have said it."
+    }
+  ],
+  "topics": [
+    "bubbles",
+    "shorting",
+    "research",
+    "risk"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

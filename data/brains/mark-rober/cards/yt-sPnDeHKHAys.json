@@ -1,0 +1,39 @@
+{
+  "id": "yt-sPnDeHKHAys",
+  "title": "Mark Rober on prototyping, gamifying failure, viral emotion, and CrunchLabs",
+  "summary": "Mark Rober explains how NASA's prototype-and-break approach shapes his builds, why he treats failure like a video game, and how visceral emotion drives viral videos and persuasion. He also covers the glitter bomb and scam-center videos, and hiding learning in fun at CrunchLabs.",
+  "principles": [
+    {
+      "text": "Never build the final version first. Make quick, ugly prototypes and learn from them.",
+      "quote": "the number one mistake people make when they try and make something is try and make they try and make the final version first."
+    },
+    {
+      "text": "Break prototypes on purpose to learn their limits, so you know the final design's limits.",
+      "quote": "some of those prototypes you break, you intentionally fail them to learn the limits."
+    },
+    {
+      "text": "Treat failure like a video game: don't internalize it, focus on the end goal and retry.",
+      "quote": "if you can treat your life challenges and failure like that, kind of gify it, it's a framework that really works."
+    },
+    {
+      "text": "Viral videos need a visceral emotional response, not just information.",
+      "quote": "To make a viral video you just have to evoke a visceral response like that is the key"
+    },
+    {
+      "text": "Wrap the message in a story and entertain people so they share it. A plain PSA would get few views.",
+      "quote": "if I can wrap this in a story and entertain you and make you feel a lot of things, well now you're going to share that video"
+    },
+    {
+      "text": "Get attention with fun first, then attach the learning to it (hide the vegetables).",
+      "quote": "I'm not going to make a boring if it's fun now, we'll figure out how to attach the learning on to that. So start with the attention"
+    }
+  ],
+  "topics": [
+    "failure",
+    "engineering",
+    "storytelling",
+    "education"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

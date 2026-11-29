@@ -1,0 +1,39 @@
+{
+  "id": "yt-pgeTa1PV_40",
+  "title": "How PewDiePie built his own Raspberry Pi gadgets instead of paying for subscription hardware",
+  "summary": "PewDiePie walks through three Raspberry Pi projects: a dog cam, an offline nightstand assistant, and a Tamagotchi-style habit device. Frustration with subscriptions and data collection pushed him to build, and he finds that learning as a beginner is more rewarding than daily videos.",
+  "principles": [
+    {
+      "text": "Build your own tool when a product charges monthly fees or wants your private data.",
+      "quote": "Why does the camera charge me monthly to use it features? My neighbor walked past. Why does a humidity sensor want my private information?"
+    },
+    {
+      "text": "A rough tool you own beats a polished one you rent.",
+      "quote": "It's not the best camera, but it's my camera."
+    },
+    {
+      "text": "Stubbornness and trial and error get you through beginner problems. Read the forums when tutorials fail.",
+      "quote": "A lot of trial and error and I finally finally got it working. This felt like a huge win. Sheer stubbornness made this happen."
+    },
+    {
+      "text": "Prefer local, offline open-source software over cloud APIs from big tech.",
+      "quote": "It runs voice transcription locally, so it's completely offline."
+    },
+    {
+      "text": "Don't fight every battle: take the simpler route, like USB over I2C or buying a replacement part.",
+      "quote": "I realize they have USB ports. It's okay to use the USB ports. I don't have to fight every battle, man."
+    },
+    {
+      "text": "Daily YouTube left little room to learn or build. Learning new skills is exciting to him.",
+      "quote": "I realized I love learning stuff. I've been so caught into daily YouTube videos for so long, I feel like I never learned anything or built anything for myself."
+    }
+  ],
+  "topics": [
+    "technology",
+    "building",
+    "learning",
+    "creativity"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

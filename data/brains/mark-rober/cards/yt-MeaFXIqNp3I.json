@@ -1,0 +1,39 @@
+{
+  "id": "yt-MeaFXIqNp3I",
+  "title": "Mark Rober on NASA, Apple and YouTube: hiding the vegetables, writing last, going viral",
+  "summary": "Mark Rober tells Guy Kawasaki how engineering at NASA and Apple shaped his YouTube work. He covers writing scripts after filming, evoking visceral emotion to go viral, hiding science inside spectacle, and how CrunchLabs began. He also shares his ikigai and a gratitude habit.",
+  "principles": [
+    {
+      "text": "Engineering fundamentals transfer: prototype, test, design and iterate, whether for a Mars rover or a glitter bomb.",
+      "quote": "there's a lot of principles there that are the same as putting a Rover on Mars you prototype you test there's a design phase you iterate"
+    },
+    {
+      "text": "Virality comes from making viewers feel something, because people only share what moves them.",
+      "quote": "you just have to evoke a visceral response in the viewer whether it makes them laugh makes them feel amazed makes them feel wonder it makes them feel angry you just have to make them feel something"
+    },
+    {
+      "text": "Hide the vegetables: use a spectacular hook to sneak in real science, carrot over stick.",
+      "quote": "it's like hiding the vegetables of the real meat with this you know covering of this really interesting thing to suck you in"
+    },
+    {
+      "text": "Write the script last: film everything, find where the story landed, then write only what you have footage for.",
+      "quote": "I only write what's recorded"
+    },
+    {
+      "text": "Storytelling beats engineering skill: naming the squirrels and giving them backstories made the video.",
+      "quote": "I'm an okay engineer but I'm a pretty good Storyteller"
+    },
+    {
+      "text": "You can't fix hardware after launch, so stack the dice in your favor and design everything robustly.",
+      "quote": "you just do everything you can as an engineer and a scientist stack the dice in your favor which I think is a great metaphor for life"
+    }
+  ],
+  "topics": [
+    "youtube",
+    "storytelling",
+    "engineering",
+    "education"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

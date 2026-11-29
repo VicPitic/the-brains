@@ -1,0 +1,999 @@
+{
+  "schemaVersion": 1,
+  "slug": "pewdiepie",
+  "name": "PewDiePie",
+  "shortName": "PewDiePie",
+  "tagline": "YouTuber for 15 years, now learning to draw and code from Japan",
+  "role": "YouTuber",
+  "company": "Independent (PewDiePie YouTube channel)",
+  "categories": [
+    "thinkers",
+    "ai-builders"
+  ],
+  "quote": {
+    "text": "You need to try things in order to learn. You need to fail in order to learn.",
+    "sourceId": "yt-iRRpvuMG7AM"
+  },
+  "topics": [
+    {
+      "id": "youtube-career",
+      "label": "A long YouTube career and stepping back",
+      "summary": "Making videos for enjoyment, not numbers; finding a sustainable pace; why he slowed down and ended the vlogs.",
+      "sampleQuestion": "How do I keep making videos for years without burning out?",
+      "sourceIds": [
+        "yt-u6bS7gAw58s",
+        "yt-rpQswht3dsc",
+        "yt-D_c4uruJV2U",
+        "yt-RtVs87Nd1MQ",
+        "yt-bdtWVQ-P_7U",
+        "yt-OQUV6kEKwlk",
+        "yt-b5eb_zHNpDw",
+        "yt-H8g4B5ZN7LM"
+      ]
+    },
+    {
+      "id": "reading-and-philosophy",
+      "label": "Reading, Stoicism and philosophy",
+      "summary": "How he got into reading, why he reads fiction, and what Epictetus, Epicurus and Buddhism taught him.",
+      "sampleQuestion": "Where should I start if I want to read Stoic philosophy?",
+      "sourceIds": [
+        "yt-BG_ESa_8-zQ",
+        "yt-FinMGtpTud0",
+        "yt-pNar3Dh9zDk",
+        "yt-yfQAnBol6Jw",
+        "yt-15Mcob5_tyU",
+        "yt-zDIyoTGRCZk",
+        "yt-qPnTTA8BC8A",
+        "yt-JpnDfDPinPk"
+      ]
+    },
+    {
+      "id": "learning-skills-as-an-adult",
+      "label": "Learning new skills as an adult",
+      "summary": "Drawing daily from zero, bouldering, a manga, and odd skills: small daily practice and accepting failure.",
+      "sampleQuestion": "How do I learn to draw as an adult with only a few minutes a day?",
+      "sourceIds": [
+        "yt-GPLImB-I71w",
+        "yt-iRRpvuMG7AM",
+        "yt-MJDtQTTAogk",
+        "yt-CMLEudGbxQk",
+        "yt-17Rw1Lu_iWA",
+        "yt-FcLaxJbWHZs",
+        "yt-L0zminwWyxI",
+        "yt-2UN7IJvDqHk"
+      ]
+    },
+    {
+      "id": "linux-self-hosting-ai",
+      "label": "Linux, self-hosting and local AI",
+      "summary": "Switching to Linux, de-Googling, Raspberry Pi builds, a home GPU rig, and his Odysseus and Ajax AI projects.",
+      "sampleQuestion": "Is it worth self-hosting AI at home instead of paying for ChatGPT?",
+      "sourceIds": [
+        "yt-pVI_smLgTY0",
+        "yt-u_Lxkt50xOg",
+        "yt-qw4fDU18RcU",
+        "yt-rAzT5lcezPs",
+        "yt-aV4j5pXLP-I",
+        "yt-ODDJXGY_1kQ",
+        "yt-pgeTa1PV_40",
+        "yt-2JzOe1Hs26Q"
+      ]
+    },
+    {
+      "id": "minimalism",
+      "label": "Minimalism",
+      "summary": "Owning one good thing or nothing, treasuring what you keep, and not being attached to things.",
+      "sampleQuestion": "How do I cut down what I own without making life worse?",
+      "sourceIds": [
+        "yt-n_Lv_mw6m6c",
+        "yt-7tB4jwvvuhQ",
+        "yt-bdtWVQ-P_7U",
+        "yt-15Mcob5_tyU"
+      ]
+    },
+    {
+      "id": "quiet-life-in-japan",
+      "label": "A quiet life in Japan",
+      "summary": "Why he moved, anonymity, learning Japanese, deciding to stay, and protecting his son's privacy.",
+      "sampleQuestion": "What should I think about before moving abroad with my family?",
+      "sourceIds": [
+        "yt-D0-IrQY4ix8",
+        "yt-peloHl5sb4I",
+        "yt-UDVOuh-LDx8",
+        "yt-H8g4B5ZN7LM",
+        "yt-ea0X-DWVOZo",
+        "yt-yxbO9K7lKbQ",
+        "yt-RtVs87Nd1MQ"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "Make videos because you enjoy making them; then you can't lose, whether or not people watch.",
+      "sourceIds": [
+        "yt-u6bS7gAw58s",
+        "yt-D_c4uruJV2U"
+      ]
+    },
+    {
+      "text": "You need to try things and fail in order to learn. Expect to fail, and embrace failing.",
+      "sourceIds": [
+        "yt-iRRpvuMG7AM",
+        "yt-aV4j5pXLP-I"
+      ]
+    },
+    {
+      "text": "Separate what you can control from what you can't, and don't let what you can't control bother you.",
+      "sourceIds": [
+        "yt-BG_ESa_8-zQ",
+        "yt-FinMGtpTud0"
+      ]
+    },
+    {
+      "text": "Minimalism isn't owning as few things as possible; it's finding the things you really like and treasuring them.",
+      "sourceIds": [
+        "yt-7tB4jwvvuhQ",
+        "yt-n_Lv_mw6m6c"
+      ]
+    },
+    {
+      "text": "Practice a little every day over a longer time rather than spending hours once a week.",
+      "sourceIds": [
+        "yt-17Rw1Lu_iWA",
+        "yt-CMLEudGbxQk",
+        "yt-MJDtQTTAogk"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "I'm burning out on uploading. What would you change?",
+      "answer": [
+        {
+          "text": "He slowed down not because he liked YouTube more, but because uploading every day was not a healthy way to live.",
+          "sourceIds": [
+            "yt-bdtWVQ-P_7U"
+          ]
+        },
+        {
+          "text": "Being your own boss means nobody forces you to overwork; the burnout comes from rules you set for yourself.",
+          "sourceIds": [
+            "yt-b5eb_zHNpDw"
+          ]
+        },
+        {
+          "text": "Finding a pace that fits where he is made uploading enjoyable again.",
+          "sourceIds": [
+            "yt-OQUV6kEKwlk"
+          ]
+        },
+        {
+          "text": "Drop the pressure of chasing the algorithm and focus on what you actually like making.",
+          "sourceIds": [
+            "yt-RtVs87Nd1MQ",
+            "yt-rpQswht3dsc"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Where should I start with philosophy?",
+      "answer": [
+        {
+          "text": "Start with the Greeks. Epictetus or Seneca is a better first read than Marcus Aurelius.",
+          "sourceIds": [
+            "yt-bdtWVQ-P_7U"
+          ]
+        },
+        {
+          "text": "Epictetus's Enchiridion is a good start, and treat philosophy as something you keep practicing, not a book you read once.",
+          "sourceIds": [
+            "yt-zDIyoTGRCZk"
+          ]
+        },
+        {
+          "text": "Read fiction too, since ideas land harder when they aren't spoon-fed. Start small, around 10 pages a day.",
+          "sourceIds": [
+            "yt-pNar3Dh9zDk"
+          ]
+        },
+        {
+          "text": "After a long philosophy streak, balance it with fiction.",
+          "sourceIds": [
+            "yt-paHz3_4zliE"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Why self-host AI instead of using a cloud service?",
+      "answer": [
+        {
+          "text": "He wants it private and free to run, not dependent on an API.",
+          "sourceIds": [
+            "yt-qw4fDU18RcU"
+          ]
+        },
+        {
+          "text": "AI works better the more it knows about you, so own that data instead of handing it to big tech.",
+          "sourceIds": [
+            "yt-rAzT5lcezPs"
+          ]
+        },
+        {
+          "text": "You don't need a huge computer: a small model with search and good tools does most jobs.",
+          "sourceIds": [
+            "yt-qw4fDU18RcU",
+            "yt-ODDJXGY_1kQ"
+          ]
+        },
+        {
+          "text": "Use hardware you already have; de-Googling shouldn't cost extra money.",
+          "sourceIds": [
+            "yt-u_Lxkt50xOg"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-u6bS7gAw58s",
+    "yt-BG_ESa_8-zQ",
+    "yt-GPLImB-I71w",
+    "yt-pVI_smLgTY0",
+    "yt-n_Lv_mw6m6c",
+    "yt-D0-IrQY4ix8"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/1206625339419615238/K9tXC96U_400x400.jpg",
+    "alt": "Photo of PewDiePie"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/pewdiepie",
+      "label": "@pewdiepie"
+    }
+  ],
+  "followers": {
+    "x": 677599,
+    "asOf": "2026-11-15"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 51,
+    "xPostCount": 0,
+    "linkedinPostCount": 0,
+    "byType": {
+      "x_post": 0,
+      "linkedin_post": 0,
+      "x_article": 0,
+      "youtube": 51,
+      "podcast": 0,
+      "essay": 0
+    },
+    "transcriptMinutes": 1420,
+    "dateRange": {
+      "from": "2017-11",
+      "to": "2026-10"
+    }
+  },
+  "createdAt": "2026-11-15T13:28:12.989Z",
+  "updatedAt": "2026-11-15T13:28:12.989Z",
+  "sources": [
+    {
+      "id": "yt-H8g4B5ZN7LM",
+      "type": "youtube",
+      "title": "Why PewDiePie ended his family vlogs: fame, privacy and his son's choices",
+      "url": "https://www.youtube.com/watch?v=H8g4B5ZN7LM",
+      "publishedAt": "2026-10-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2206,
+      "views": 13111493,
+      "topicIds": [
+        "youtube-career",
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "PewDiePie closes his 4.5-year vlog series after a six-week family trip. He says he loves making videos and the community, but dislikes being famous. He wants privacy for himself and his son, and Japan"
+    },
+    {
+      "id": "yt-OQUV6kEKwlk",
+      "type": "youtube",
+      "title": "Thanks for 15 years: PewDiePie on a sustainable pace and family life in Japan",
+      "url": "https://www.youtube.com/watch?v=OQUV6kEKwlk",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2292,
+      "views": 6829226,
+      "topicIds": [
+        "youtube-career"
+      ],
+      "excerpt": "A Japan family vlog marking 15 years on YouTube. In a short reflection, PewDiePie says he never expected to last this long. He says he has found a good pace for uploading, and that the vlogs won't go "
+    },
+    {
+      "id": "yt-ea0X-DWVOZo",
+      "type": "youtube",
+      "title": "Ending the vlogs: why PewDiePie and Marzia are stopping after four years in Japan",
+      "url": "https://www.youtube.com/watch?v=ea0X-DWVOZo",
+      "publishedAt": "2026-06-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2034,
+      "views": 2071679,
+      "topicIds": [
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "A Japan vlog (Niigata cycling, Osaka trip) that closes with the announcement that the family vlogs end in September. PewDiePie explains they began as a short share of moving abroad, grew with audience"
+    },
+    {
+      "id": "yt-bdtWVQ-P_7U",
+      "type": "youtube",
+      "title": "PewDiePie Q&A 2020: stepping back from daily uploads, stoicism, minimalism and no regrets",
+      "url": "https://www.youtube.com/watch?v=bdtWVQ-P_7U",
+      "publishedAt": "2020-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1087,
+      "views": 3311840,
+      "topicIds": [
+        "youtube-career",
+        "minimalism"
+      ],
+      "excerpt": "In a casual 2020 Q&A, PewDiePie explains why he slowed down uploads for a healthier life. He also covers Stoicism and death, where to start with philosophy, his dislike of owning stuff, and how outsid"
+    },
+    {
+      "id": "yt-rpQswht3dsc",
+      "type": "youtube",
+      "title": "Bad YouTube Advice: PewDiePie reacts to TikTok growth tips and says what matters",
+      "url": "https://www.youtube.com/watch?v=rpQswht3dsc",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1625,
+      "views": 4183894,
+      "topicIds": [
+        "youtube-career"
+      ],
+      "excerpt": "PewDiePie and Ken mock formulaic TikTok YouTube advice (video podcasts, AI shorts, tag stuffing, watch-time tricks). They share what they believe: make many videos and improve, keep momentum, don't mi"
+    },
+    {
+      "id": "yt-FcLaxJbWHZs",
+      "type": "youtube",
+      "title": "One year of bouldering in Japan: how a Reddit tip became a lasting adult hobby",
+      "url": "https://www.youtube.com/watch?v=FcLaxJbWHZs",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1139,
+      "views": 5173669,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie reviews his first year of bouldering in Japan, from a Reddit suggestion to clearing every V5/V6 route in his gym. He shows how a new physical skill at 34 grows through repetition, social sup"
+    },
+    {
+      "id": "yt-D0-IrQY4ix8",
+      "type": "youtube",
+      "title": "Why Japan?: PewDiePie on moving, learning Japanese, and living freely",
+      "url": "https://www.youtube.com/watch?v=D0-IrQY4ix8",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1520,
+      "views": 5292801,
+      "topicIds": [
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "PewDiePie answers fan questions about his first month in Japan. He covers why he chose it, the quiet appeal of anonymity, learning Japanese for fun, and a definition of a good life as one free from ot"
+    },
+    {
+      "id": "yt-peloHl5sb4I",
+      "type": "youtube",
+      "title": "1 Year in Japan: what PewDiePie likes, dislikes, and what moving there changed",
+      "url": "https://www.youtube.com/watch?v=peloHl5sb4I",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 882,
+      "views": 3268375,
+      "topicIds": [
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "PewDiePie rates his first year in Japan with jokey good/bad pairs. Underneath, he talks about anonymity, letting experience override secondhand expectations, the slow rewards of learning Japanese, and"
+    },
+    {
+      "id": "yt-qPnTTA8BC8A",
+      "type": "youtube",
+      "title": "How PewDiePie reads Plato's Republic: dialogue, justice, censorship, money and tyranny",
+      "url": "https://www.youtube.com/watch?v=qPnTTA8BC8A",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 2955,
+      "views": 4562675,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie reviews Plato's Republic as a newcomer to philosophy. He says dialogue-style writing engages him and explains the history behind the book's ideas. He gives his own takes on censorship and mo"
+    },
+    {
+      "id": "yt-BG_ESa_8-zQ",
+      "type": "youtube",
+      "title": "Epictetus' Discourses: PewDiePie on Stoicism as freedom through what we control",
+      "url": "https://www.youtube.com/watch?v=BG_ESa_8-zQ",
+      "publishedAt": "2021-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 973,
+      "views": 2838293,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie's book review of Epictetus' Discourses as an accessible intro to Stoicism. He explains the dichotomy of control, why we should see things according to nature, and how attachment, including t"
+    },
+    {
+      "id": "yt-6Aj-D8Z8AME",
+      "type": "youtube",
+      "title": "PewDiePie's March 2018 book club: Frankl, Moby Dick, Mishima, Musashi and Bushido",
+      "url": "https://www.youtube.com/watch?v=6Aj-D8Z8AME",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1326,
+      "views": 3550716,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews the books he read for his monthly book club, from Hemingway and Melville to Viktor Frankl, Kafka, Mishima, Musashi and Nitobe. He shows how he picks books on impulse, values discover"
+    },
+    {
+      "id": "yt-sbPjVsfnS_c",
+      "type": "youtube",
+      "title": "PewDiePie's book club: Dice Man, Stoner, Crime and Punishment, No Longer Human",
+      "url": "https://www.youtube.com/watch?v=sbPjVsfnS_c",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1217,
+      "views": 5040940,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews four novels from his monthly book club. He shows what he values in books: honest interior monologue, stoic endurance, and gripping stories about ordinary lives. He also reads what he"
+    },
+    {
+      "id": "yt-b037fgPG9Ow",
+      "type": "youtube",
+      "title": "PewDiePie's book review: Mishima, Sapiens, Buddhism, Greek myths and reading as a link to his grandad",
+      "url": "https://www.youtube.com/watch?v=b037fgPG9Ow",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1386,
+      "views": 3063982,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews his monthly reads: Mishima's Spring Snow and Runaway Horses, Sapiens, Buddhist discourses, Stephen Fry's Mythos and Strindberg. He shows what he values in books (poetic style, ideas "
+    },
+    {
+      "id": "yt-15Mcob5_tyU",
+      "type": "youtube",
+      "title": "PewDiePie on Epicurus' The Art of Happiness: a clear mind, moderation, and not chasing power",
+      "url": "https://www.youtube.com/watch?v=15Mcob5_tyU",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 719,
+      "views": 2338411,
+      "topicIds": [
+        "reading-and-philosophy",
+        "minimalism"
+      ],
+      "excerpt": "PewDiePie reviews Epicurus' The Art of Happiness. He covers how understanding things removes fear, how Epicurean pleasure means a mind free of pain, and the three categories of desire. He says he stil"
+    },
+    {
+      "id": "yt-7tB4jwvvuhQ",
+      "type": "youtube",
+      "title": "PewDiePie's 12 things he can't live without: minimalism as treasuring what you own",
+      "url": "https://www.youtube.com/watch?v=7tB4jwvvuhQ",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1195,
+      "views": 2886508,
+      "topicIds": [
+        "minimalism"
+      ],
+      "excerpt": "PewDiePie jokingly calls himself an \"epic minimalist\" and walks through 12 items he loves. His minimalism is not owning as little as possible but choosing things you truly like and caring for them. He"
+    },
+    {
+      "id": "yt-GPLImB-I71w",
+      "type": "youtube",
+      "title": "How PewDiePie learned to draw: 365 days of daily practice, mistakes and lessons",
+      "url": "https://www.youtube.com/watch?v=GPLImB-I71w",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1012,
+      "views": 7231751,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie reviews a year of drawing every day as a complete beginner at 35. He covers what worked (mileage, colour, books, leaving his comfort zone) and what didn't (repeating the same subject). He al"
+    },
+    {
+      "id": "yt-iRRpvuMG7AM",
+      "type": "youtube",
+      "title": "How PewDiePie drew a manga in 3 months: learning by failing at hard things",
+      "url": "https://www.youtube.com/watch?v=iRRpvuMG7AM",
+      "publishedAt": "2026-07-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1889,
+      "views": 2076814,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie documents drawing a 50-plus page wordless manga in ink and paper in Japan. It took three months instead of one. He argues you learn by attempting hard things and failing, and that finishing "
+    },
+    {
+      "id": "yt-pVI_smLgTY0",
+      "type": "youtube",
+      "title": "Why PewDiePie switched to Linux: control, minimalism, customization and honest trade-offs",
+      "url": "https://www.youtube.com/watch?v=pVI_smLgTY0",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1373,
+      "views": 8549072,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie explains why he moved from Windows to Linux: less bloat, full control, deep customization and better gaming. He is candid about the costs (losing Photoshop, broken drivers, fixing things you"
+    },
+    {
+      "id": "yt-u_Lxkt50xOg",
+      "type": "youtube",
+      "title": "How PewDiePie de-Googled his life with open-source and self-hosting",
+      "url": "https://www.youtube.com/watch?v=u_Lxkt50xOg",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1420,
+      "views": 7753032,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie replaces Google services one by one: search, browser, email, phone OS, passwords, storage and AI. He uses privacy tools and self-hosted software on a Raspberry Pi and a Steam Deck. He is can"
+    },
+    {
+      "id": "yt-qw4fDU18RcU",
+      "type": "youtube",
+      "title": "Self-hosting AI on a 10-GPU rig: what PewDiePie learned about local models, privacy and tooling",
+      "url": "https://www.youtube.com/watch?v=qw4fDU18RcU",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1575,
+      "views": 4807908,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie explains how he maxed out a multi-GPU computer to self-host AI, then realized the model matters less than the tools you give it. He argues for private, free, local AI, shares his skepticism "
+    },
+    {
+      "id": "yt-aV4j5pXLP-I",
+      "type": "youtube",
+      "title": "How PewDiePie fine-tuned his own coding AI model and learned from repeated failure",
+      "url": "https://www.youtube.com/watch?v=aV4j5pXLP-I",
+      "publishedAt": "2026-03-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1535,
+      "views": 2732711,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie fine-tunes an open-source Qwen coding model on his home GPU rig and beats older ChatGPT versions on the Aider Polyglot benchmark. He is candid about the setbacks: bad data, a broken harness,"
+    },
+    {
+      "id": "yt-RtVs87Nd1MQ",
+      "type": "youtube",
+      "title": "PewDiePie on semi-retirement, moving to Japan, and learning Japanese (Trash Taste #124)",
+      "url": "https://www.youtube.com/watch?v=RtVs87Nd1MQ",
+      "publishedAt": "2022-11-15",
+      "outlet": "Trash Taste",
+      "durationSec": 7653,
+      "views": 5567966,
+      "topicIds": [
+        "youtube-career",
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "PewDiePie guests on Trash Taste and explains why he stepped back after ten years of YouTube, how life in Japan has settled in, and how he is learning Japanese. He also shares views on chasing the algo"
+    },
+    {
+      "id": "yt-b6vqucrfzg0",
+      "type": "youtube",
+      "title": "PewDiePie on Trash Taste #188: fatherhood in Japan, drawing, and adapting to life abroad",
+      "url": "https://www.youtube.com/watch?v=b6vqucrfzg0",
+      "publishedAt": "2024-11-15",
+      "outlet": "Trash Taste",
+      "durationSec": 7359,
+      "views": 2189025,
+      "topicIds": [],
+      "excerpt": "A casual, joke-heavy podcast. PewDiePie touches on being a new dad in Japan, drawing as a random whim, and the friction of Japanese bureaucracy. There is little durable insight, mostly anecdotes and b"
+    },
+    {
+      "id": "yt-pNar3Dh9zDk",
+      "type": "youtube",
+      "title": "How PewDiePie started reading: finishing what you start, Mishima, Buddhism and why fiction beats self-help",
+      "url": "https://www.youtube.com/watch?v=pNar3Dh9zDk",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 727,
+      "views": 8689825,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie explains that his 2018 resolution to finish everything he started turned into reading 72 books. He shares discoveries like Mishima, Buddhism as philosophy and Frankl, argues for fiction over"
+    },
+    {
+      "id": "yt-794Bpp8M1pE",
+      "type": "youtube",
+      "title": "Book Review: Woman in the Dunes and Kierkegaard's Either/Or on freedom, boredom, choices",
+      "url": "https://www.youtube.com/watch?v=794Bpp8M1pE",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1160,
+      "views": 7697764,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews Kobo Abe's The Woman in the Dunes (4/5) and Kierkegaard's Either/Or. He reflects on whether the bare minimum is enough, on boredom and repetition, and on owning your choices. He admi"
+    },
+    {
+      "id": "yt-OoRlp3--ckU",
+      "type": "youtube",
+      "title": "Book review: Master and Margarita, Japanese death poems, Don Quixote, and a return to personal interest",
+      "url": "https://www.youtube.com/watch?v=OoRlp3--ckU",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 995,
+      "views": 6038750,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews three books he loved: The Master and Margarita, Japanese Death Poems, and Don Quixote. He reflects on Eastern views of death, encourages writing haiku, and admits that chasing T-Seri"
+    },
+    {
+      "id": "yt-oZ_qiYc133U",
+      "type": "youtube",
+      "title": "Book Review: PewDiePie on getting back into reading (Brave New World, Dorian Gray, 12 Rules)",
+      "url": "https://www.youtube.com/watch?v=oZ_qiYc133U",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1468,
+      "views": 5323198,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews six books from his first month of reading again after YouTube had crowded it out. He explains why reading became a hobby outside YouTube, which books landed (Brave New World, Dorian "
+    },
+    {
+      "id": "yt-s7u-xAWWyK4",
+      "type": "youtube",
+      "title": "PewDiePie's Literature Club (Feb 2018): rediscovering the joy of reading, from Dune to Nietzsche",
+      "url": "https://www.youtube.com/watch?v=s7u-xAWWyK4",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1557,
+      "views": 4441018,
+      "topicIds": [],
+      "excerpt": "PewDiePie reviews a month of reading: I Am Legend, Dune, Kafka on the Shore, American Psycho, Life 3.0 and Beyond Good and Evil. He talks about how fun reading is, why he tackles books above his level"
+    },
+    {
+      "id": "yt-paHz3_4zliE",
+      "type": "youtube",
+      "title": "Book review: Camus, Dante, Tegmark and Siddhartha, and balancing fiction with philosophy",
+      "url": "https://www.youtube.com/watch?v=paHz3_4zliE",
+      "publishedAt": "2021-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 666,
+      "views": 1716483,
+      "topicIds": [],
+      "excerpt": "PewDiePie returns to fiction after a long philosophy streak and recommends four books: The Stranger, Dante's Inferno, Our Mathematical Universe and Siddhartha. He finds books through random pickups an"
+    },
+    {
+      "id": "yt-FinMGtpTud0",
+      "type": "youtube",
+      "title": "Stoicism explained: control what you can, memento mori, and virtue as purpose",
+      "url": "https://www.youtube.com/watch?v=FinMGtpTud0",
+      "publishedAt": "2020-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 516,
+      "views": 4717726,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie walks through Stoicism's origins and core ideas: Epictetus' dichotomy of control, Marcus Aurelius' handling of anger and betrayal, and memento mori. He frames Stoicism as a practical way of "
+    },
+    {
+      "id": "yt-MJDtQTTAogk",
+      "type": "youtube",
+      "title": "How PewDiePie drew every day for 100 days: practice, reference, persistence",
+      "url": "https://www.youtube.com/watch?v=MJDtQTTAogk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 953,
+      "views": 7802756,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie reviews 100 days of daily drawing as an adult beginner. He covers setbacks, drawing from reference, the trap of comparing to your best piece, and the gym mindset: keep showing up. A small da"
+    },
+    {
+      "id": "yt-CMLEudGbxQk",
+      "type": "youtube",
+      "title": "How PewDiePie taught himself to draw in 30 days at 10 minutes a day",
+      "url": "https://www.youtube.com/watch?v=CMLEudGbxQk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 662,
+      "views": 4952202,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie spends 10 minutes a day for a month learning to draw, starting from childhood-level skill. He pushes through about three weeks of frustration, then it clicks once he uses tutorials, referenc"
+    },
+    {
+      "id": "yt-2UN7IJvDqHk",
+      "type": "youtube",
+      "title": "Drawing at an anime studio: facing fear and learning from pros as a beginner",
+      "url": "https://www.youtube.com/watch?v=2UN7IJvDqHk",
+      "publishedAt": "2026-02-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1955,
+      "views": 4849088,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie spends a day at the studio behind Attack on Titan, joining the animators' warm-up sketching and trying key-frame animation and in-betweening. He shows how a two-year beginner handles intimid"
+    },
+    {
+      "id": "yt-rAzT5lcezPs",
+      "type": "youtube",
+      "title": "Odysseus: why PewDiePie built a free, self-hosted AI workspace to own his data",
+      "url": "https://www.youtube.com/watch?v=rAzT5lcezPs",
+      "publishedAt": "2026-06-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1027,
+      "views": 3967454,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie releases Odysseus, a free self-hosted AI workspace (agent, memory, deep research, email, document editor, image editor). He built it because self-hosted UIs lacked what paid subscriptions of"
+    },
+    {
+      "id": "yt-2JzOe1Hs26Q",
+      "type": "youtube",
+      "title": "How PewDiePie built an 8-GPU self-hosted AI rig in a custom aluminum case",
+      "url": "https://www.youtube.com/watch?v=2JzOe1Hs26Q",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1548,
+      "views": 3407794,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie builds a multi-GPU local AI machine in a custom open-air aluminum frame. He learns by doing: rebuilding repeatedly, making beginner mistakes, and getting help from a stranger's BIOS. He fram"
+    },
+    {
+      "id": "yt-ODDJXGY_1kQ",
+      "type": "youtube",
+      "title": "How PewDiePie fine-tuned Ajax, a small local AI model, for his Odysseus harness",
+      "url": "https://www.youtube.com/watch?v=ODDJXGY_1kQ",
+      "publishedAt": "2026-10-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1044,
+      "views": 3400640,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie explains why he trained Ajax, a small de-censored model fine-tuned for his privacy-first Odysseus local AI harness. He covers the data problem, GRPO training, where he drew his ethical line,"
+    },
+    {
+      "id": "yt-pgeTa1PV_40",
+      "type": "youtube",
+      "title": "How PewDiePie built his own Raspberry Pi gadgets instead of paying for subscription hardware",
+      "url": "https://www.youtube.com/watch?v=pgeTa1PV_40",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1345,
+      "views": 3531421,
+      "topicIds": [
+        "linux-self-hosting-ai"
+      ],
+      "excerpt": "PewDiePie walks through three Raspberry Pi projects: a dog cam, an offline nightstand assistant, and a Tamagotchi-style habit device. Frustration with subscriptions and data collection pushed him to b"
+    },
+    {
+      "id": "yt-n_Lv_mw6m6c",
+      "type": "youtube",
+      "title": "Midlife flourish: PewDiePie on owning one thing (or nothing) and living by your principles",
+      "url": "https://www.youtube.com/watch?v=n_Lv_mw6m6c",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 837,
+      "views": 2526318,
+      "topicIds": [
+        "minimalism"
+      ],
+      "excerpt": "PewDiePie jokingly walks through his Diogenes-inspired minimalism: cutting headphones, gym gear, keyboards, displays and even his camera down to one thing or nothing. The real point: keep what means s"
+    },
+    {
+      "id": "yt-L0zminwWyxI",
+      "type": "youtube",
+      "title": "Learning 7 new skills in 7 days: small daily practice, with his son as motivation",
+      "url": "https://www.youtube.com/watch?v=L0zminwWyxI",
+      "publishedAt": "2023-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1522,
+      "views": 2334954,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie spends a week learning one new skill a day, including frisbee spinning, baking, shadow puppets, a front flip, a one-arm push-up and sewing. He concludes that small daily practice gives real "
+    },
+    {
+      "id": "yt-hrHK7FNgnrM",
+      "type": "youtube",
+      "title": "Training like Mishima: why body and mind must be trained together",
+      "url": "https://www.youtube.com/watch?v=hrHK7FNgnrM",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 503,
+      "views": 2756995,
+      "topicIds": [],
+      "excerpt": "PewDiePie breaks down Mishima's Sun and Steel while doing his weekly workout. He argues that thinking alone is hollow, that physical training gives embodied knowledge, and that pain and discomfort dri"
+    },
+    {
+      "id": "yt-17Rw1Lu_iWA",
+      "type": "youtube",
+      "title": "Slinky for 52 days: practicing pointless skills builds confidence you can learn anything",
+      "url": "https://www.youtube.com/watch?v=17Rw1Lu_iWA",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 543,
+      "views": 1802452,
+      "topicIds": [
+        "learning-skills-as-an-adult"
+      ],
+      "excerpt": "PewDiePie spends 52 days learning Slinky tricks for fun, starting as a two-week joke. He argues that small daily practice beats rare long sessions. The real payoff of learning anything, however pointl"
+    },
+    {
+      "id": "yt-zDIyoTGRCZk",
+      "type": "youtube",
+      "title": "Motivation without the grindset: habits, desire and Nietzsche's Übermensch",
+      "url": "https://www.youtube.com/watch?v=zDIyoTGRCZk",
+      "publishedAt": "2024-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1073,
+      "views": 2325773,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie parodies \"sigma\" motivation content, then offers his own take: build habits deliberately to shape character, not to chase an end goal. He draws on Epictetus, Buddhism and Nietzsche, and shar"
+    },
+    {
+      "id": "yt-UDVOuh-LDx8",
+      "type": "youtube",
+      "title": "Why PewDiePie and family finally decided to stay in Japan",
+      "url": "https://www.youtube.com/watch?v=UDVOuh-LDx8",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1749,
+      "views": 3894666,
+      "topicIds": [
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "A family vlog where PewDiePie announces, after a year of struggle, that they are staying in Japan for the foreseeable future. He weighs distance from family and friends against how much they love dail"
+    },
+    {
+      "id": "yt-yfQAnBol6Jw",
+      "type": "youtube",
+      "title": "Book Review 2025: PewDiePie's reading list and why reading changed his life",
+      "url": "https://www.youtube.com/watch?v=yfQAnBol6Jw",
+      "publishedAt": "2025-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1305,
+      "views": 2996939,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie announces a 2025 reading challenge built on books that shaped him, from Tao Te Ching and Buddhist texts to Epictetus, Plato, Aristotle, Nietzsche and Siddhartha. He explains why reading and "
+    },
+    {
+      "id": "yt-yxbO9K7lKbQ",
+      "type": "youtube",
+      "title": "Vlogging in Japan: sharing life online without letting it become the job",
+      "url": "https://www.youtube.com/watch?v=yxbO9K7lKbQ",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1476,
+      "views": 3774449,
+      "topicIds": [
+        "quiet-life-in-japan"
+      ],
+      "excerpt": "A Hakone, Asakusa and surfing vlog from Japan. Near the end PewDiePie reflects on why vlogs work for him now: a positive audience, Marzia editing, natural content, and freedom from drama and judgment."
+    },
+    {
+      "id": "yt-JpnDfDPinPk",
+      "type": "youtube",
+      "title": "PewDiePie's monthly book review: Soseki, Thiel, knots and Ishiguro, and why he reads for ideas",
+      "url": "https://www.youtube.com/watch?v=JpnDfDPinPk",
+      "publishedAt": "2022-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 1241,
+      "views": 2203769,
+      "topicIds": [
+        "reading-and-philosophy"
+      ],
+      "excerpt": "PewDiePie reviews four books and rates them. Along the way he explains why he reads: to sit inside conversations and ideas across time and culture, not for plot. He also shows reading without prejudic"
+    },
+    {
+      "id": "yt-u6bS7gAw58s",
+      "type": "youtube",
+      "title": "Why the YouTube boom-and-bust cycle hurts creators, and why to make videos for enjoyment",
+      "url": "https://www.youtube.com/watch?v=u6bS7gAw58s",
+      "publishedAt": "2018-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 645,
+      "views": 6023390,
+      "topicIds": [
+        "youtube-career"
+      ],
+      "excerpt": "PewDiePie describes the emotional trap of YouTube fame: a channel booms, interest inevitably fades, and creators chase numbers, drop their values, and perform happiness. His advice is to make videos o"
+    },
+    {
+      "id": "yt-D_c4uruJV2U",
+      "type": "youtube",
+      "title": "PewDiePie on his early YouTube years: hot dogs, finding his own thing, and why fun matters",
+      "url": "https://www.youtube.com/watch?v=D_c4uruJV2U",
+      "publishedAt": "2017-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 5058,
+      "views": 12289989,
+      "topicIds": [
+        "youtube-career"
+      ],
+      "excerpt": "A long 2017 interview where Felix recounts life before fame: quitting university, selling hot dogs, a bad network contract, and the slow grind to number one. He explains why he does his own thing, how"
+    },
+    {
+      "id": "yt-78IfMhVFBLk",
+      "type": "youtube",
+      "title": "PewDiePie on quitting YouTube: what he missed and gained, with Marzia (2019 Q&A)",
+      "url": "https://www.youtube.com/watch?v=78IfMhVFBLk",
+      "publishedAt": "2019-11-15",
+      "outlet": "PewDiePie",
+      "durationSec": 610,
+      "views": 20692136,
+      "topicIds": [],
+      "excerpt": "A light Q&A with Marzia in their home. PewDiePie briefly reflects on how it felt to step back from the channel: he missed making videos and having a platform, but gained time to focus on other things."
+    },
+    {
+      "id": "yt-h-GQlkyU7p4",
+      "type": "youtube",
+      "title": "PewDiePie on Cold Ones: changing content, daily uploads, creative control, self-control",
+      "url": "https://www.youtube.com/watch?v=h-GQlkyU7p4",
+      "publishedAt": "2019-11-15",
+      "outlet": "Cold Ones",
+      "durationSec": 6070,
+      "views": 8773328,
+      "topicIds": [],
+      "excerpt": "A loose, drunk 2019 podcast with Australian YouTubers. Felix explains why his content kept shifting, why he resists handing creative control to editors, how daily uploading feels, and how a Buddhism b"
+    },
+    {
+      "id": "yt-b5eb_zHNpDw",
+      "type": "youtube",
+      "title": "PewDiePie on 15 years of YouTube, finding balance, and a simple family life in Japan",
+      "url": "https://www.youtube.com/watch?v=b5eb_zHNpDw",
+      "publishedAt": "2025-11-15",
+      "outlet": "G FUEL",
+      "durationSec": 588,
+      "views": 42869,
+      "topicIds": [
+        "youtube-career"
+      ],
+      "excerpt": "A light G FUEL interview where PewDiePie traces his path from gameplay to vlogs in Japan, explains why he once said he'd retire, and says he has found a sustainable pace. Much of it is favorites chatt"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/pewdiepie/mcp",
+    "serverName": "pewdiepie-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search PewDiePie's views on YouTube, philosophy, books, learning new skills and living simply.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in PewDiePie's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

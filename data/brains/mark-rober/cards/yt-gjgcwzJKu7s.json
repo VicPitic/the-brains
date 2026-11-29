@@ -1,0 +1,39 @@
+{
+  "id": "yt-gjgcwzJKu7s",
+  "title": "Mark Rober on Jay Shetty: engineering failure, storytelling, and saying no to the algorithm",
+  "summary": "Mark Rober explains how the engineering design process and the Super Mario framing turn failure into curiosity. He covers NASA and Apple lessons, why storytelling beats specs, how he started YouTube, and how he builds CrunchLabs by splitting creative and operations roles.",
+  "principles": [
+    {
+      "text": "Reframe failure like a video game: ask what you learned, don't internalize it as 'I'm a failure'.",
+      "quote": "No one picks up a controller to play a video game and falls in a pit say Super Mario Brothers or something and thinks, I'm I'm a failure."
+    },
+    {
+      "text": "Think like an engineer: break things on purpose to learn the limits, and treat each failure as one more way not to do it.",
+      "quote": "If you're not breaking stuff, it means like you're not really testing the limits."
+    },
+    {
+      "text": "When starting content, set a low bar: aim to ship 10 videos, ignore views, and learn by iterating like prototypes.",
+      "quote": "make the goal to just upload 10 videos in 10 weeks. That's my goal. I'm I don't care about metric."
+    },
+    {
+      "text": "Storytelling beats specs: connect heart to heart, not brain to brain. Wrap the whole project in a story.",
+      "quote": "I need to say this in a way that connects heart to heart not brain to brain."
+    },
+    {
+      "text": "If you're the creative founder, hand off operations to a logistics partner and don't try to do both.",
+      "quote": "if you're starting a business and you're the creative one, just don't try and do the other thing."
+    },
+    {
+      "text": "Protect your pace and say no unless it's a hell yes. Chasing the algorithm at a sprint causes burnout.",
+      "quote": "unless it's an absolute hell yes, I don't even consider it, right?"
+    }
+  ],
+  "topics": [
+    "failure",
+    "storytelling",
+    "youtube",
+    "creativity"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

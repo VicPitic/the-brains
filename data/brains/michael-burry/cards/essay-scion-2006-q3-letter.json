@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2006-q3-letter",
+  "title": "Scion Q3 2006 letter: how Burry held the subprime CDS short through mark-to-market losses",
+  "summary": "Burry explains why the fund is down 17.36% in 2006 solely because of credit default swaps, yet he is more optimistic than ever. He details how he tracks subprime pools (delinquencies vs credit support), why he picked 2005 vintage tranches, the counterparty marking problem, and why he stays conservative and concentrated in longs.",
+  "principles": [
+    {
+      "text": "Be right on fundamentals and wait; mark-to-market losses in a liquidity-drunk market don't change the contractual payoff.",
+      "quote": "I knew full well we would be subject to the vagaries of a liquidity-drunk and overconfident market in the meantime."
+    },
+    {
+      "text": "Monitor a short with specific data: problem loans divided by credit support, read from monthly servicer reports.",
+      "quote": "We further make this data useful by calculating a ratio of these problem mortgages divided by the amount of the credit support."
+    },
+    {
+      "text": "Crowded shorts get the easy-to-buy, on-the-run instruments; the best shorts are the ones not being offered.",
+      "quote": "The good shorts from 2005 vintages – those in our portfolio - are not being offered."
+    },
+    {
+      "text": "Short the worst slice of a bubble with a rational thesis rather than betting on Armageddon; read the actual documents others skip.",
+      "quote": "Sooner or later, one of the big boys should really read a prospectus – probably not something they’ve done in a very long time."
+    },
+    {
+      "text": "Stay conservative and don't chase the market or take risk to recover losses; hold cash when nothing is cheap.",
+      "quote": "While the incentive for any hedge fund manager is to get invested, even overinvested, in the wake of a substantial decline in performance, this I will not do."
+    },
+    {
+      "text": "Don't let the counterparty control your marks; contractual rights and collateral and diversification protect you.",
+      "quote": "Of course, this is a bit like buying stock from a short seller and allowing the short-seller to decide how my position is marked."
+    }
+  ],
+  "topics": [
+    "shorting",
+    "bubbles",
+    "risk",
+    "investing"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

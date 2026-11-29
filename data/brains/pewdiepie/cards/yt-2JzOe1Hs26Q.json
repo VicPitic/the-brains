@@ -1,0 +1,39 @@
+{
+  "id": "yt-2JzOe1Hs26Q",
+  "title": "How PewDiePie built an 8-GPU self-hosted AI rig in a custom aluminum case",
+  "summary": "PewDiePie builds a multi-GPU local AI machine in a custom open-air aluminum frame. He learns by doing: rebuilding repeatedly, making beginner mistakes, and getting help from a stranger's BIOS. He frames self-hosting as privacy and independence, and tech difficulty as self-chosen, like Dark Souls.",
+  "principles": [
+    {
+      "text": "Self-hosting gives privacy, no throttling and no bans, which is the case for owning compute over renting cloud.",
+      "quote": "All of this, I get full privacy. I don't get the risk of getting throttled."
+    },
+    {
+      "text": "Iterate and rebuild as often as needed; a project you care about deserves proper thought and attention.",
+      "quote": "I keep changing it cuz I keep finding better ways to optimize it. It's a lot of extra work, but I I don't mind doing it, and I feel like a build like this deserves a proper thought and attention to it."
+    },
+    {
+      "text": "Building beats buying when off-the-shelf parts limit you; make your own to get full freedom.",
+      "quote": "I'm building my own case this time so I can have full freedom for do I want."
+    },
+    {
+      "text": "Beginner mistakes are usually basic (loose cables, an undertightened cooler); check the simple things first.",
+      "quote": "I kept thinking it was the motherboard, but it turns out I didn't click in the cables properly. It's like the biggest noob mistake ever."
+    },
+    {
+      "text": "Persistence plus community help gets hard technical goals done, even when the vendor doesn't respond.",
+      "quote": "by the kindness of a random stranger online and a lot of perseverance, I made it happen cuz I knew it could."
+    },
+    {
+      "text": "Tech difficulty is self-chosen, like Dark Souls, and overcoming it is what makes it fun.",
+      "quote": "Tech stuff is like Dark Souls. All right. There's this imaginary difficulty that you set out for yourself."
+    }
+  ],
+  "topics": [
+    "ai",
+    "technology",
+    "learning",
+    "building"
+  ],
+  "personIsSpeaker": true,
+  "quality": 3
+}

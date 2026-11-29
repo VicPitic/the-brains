@@ -1,0 +1,39 @@
+{
+  "id": "essay-msn-strategy-lab-2001-part-1",
+  "title": "How Burry hunted out-of-favor net-nets in 2001 and caught options-expense distortions at Adobe",
+  "summary": "Burry's 2001 MSN Strategy Lab journal shows him buying hated sectors with limit orders, favoring net-nets and event plays. He argues tech options compensation hides real costs, admits timing mistakes with falling knives, and shares rules like the \"5 to 3\" effect.",
+  "principles": [
+    {
+      "text": "Maximum margin of safety comes from buying the most out-of-favor sectors when irrational selling peaks.",
+      "quote": "As a value investor, one of my favorite places to look for value is among the most out-of-favor sectors in the market. In order to obtain maximum margin of safety, one must buy when irrational selling is at a peak."
+    },
+    {
+      "text": "Treat what the IRS lets a company deduct as a real cost; stock options are real compensation hidden from the income statement.",
+      "quote": "When evaluating U.S. companies, investors ought to assume that if the IRS can tax something, then it is a real profit. And if they allow one to deduct something, then it is a real cost."
+    },
+    {
+      "text": "Rebuild earnings by adding back hidden option expense. Adobe's P/E went to triple digits, so tech firms are private companies in the public domain.",
+      "quote": "This is why I call a lot of technology companies private companies in the public domain - existing for themselves, not for their shareholder owners."
+    },
+    {
+      "text": "Wait for falling knives to stop moving; he admits breaking his own rules and being overly optimistic early in a round.",
+      "quote": "I should always wait for my rules to kick in – and that includes waiting for falling knives to lay motionless on the floor before trying to pick them up."
+    },
+    {
+      "text": "Exit illiquid stocks falling below $5 because margin-call forced selling creates outsized price risk.",
+      "quote": "Illiquid stocks falling beneath 5 often fall much further because of margin calls that kick in in the 3-5 price range."
+    },
+    {
+      "text": "In event-driven trades, exit if the event doesn't play out as predicted, and you only need a plausible argument for a sale.",
+      "quote": "in event-driven investment if the event does not turn out as predicted, the only prudent thing to do is to exit the position."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "accounting",
+    "psychology",
+    "valuation"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

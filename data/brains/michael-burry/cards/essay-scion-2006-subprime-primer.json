@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2006-subprime-primer",
+  "title": "How Burry structured and explained Scion's subprime CDS short in 2006",
+  "summary": "Burry walks investors through securitization mechanics, why he shorted thin mezzanine tranches via cash-settled, pay-as-you-go credit default swaps, and how timing around teaser-rate resets drove the thesis. He also explains counterparty marking, refusing to model-price, and the capped cost of carry.",
+  "principles": [
+    {
+      "text": "Timing matters: catch a bubble's peak before it is generally recognized as a peak.",
+      "quote": "Catching a peak in home prices before it is generally recognized to be a peak would be critical to maximizing the chances for success."
+    },
+    {
+      "text": "When you can't short the asset directly, find a derivative that expresses the view (CDS on mezzanine tranches).",
+      "quote": "Securing a borrow on such tightly held subordinate tranches would be difficult, and as a result shorting these tranches directly is not terribly practical. A derivative method was needed"
+    },
+    {
+      "text": "Know the mechanics of the instrument: cash settlement lets you size beyond the tranche itself.",
+      "quote": "the size of the tranche does not limit the amount of credit default swaps that can be written on the tranche, nor does it impair ultimate settlement of the contract in the event of default."
+    },
+    {
+      "text": "Time the thesis to the catalyst: teaser-rate resets set peak stress about two years after issuance, and early years may look worse.",
+      "quote": "No one shorting these tranches would expect to see a payoff during the first year of holding the short and likely not even during the second year."
+    },
+    {
+      "text": "Choose shorts on proprietary criteria predictive of failure, and accept correlation rather than diversification.",
+      "quote": "As I selected these, I was not looking to set up a diversified portfolio of shorts. Our shorts will have common characteristics that I deemed to be predictive of foreclosure"
+    },
+    {
+      "text": "Don't trust stale dealer marks or models; ultimate outcome matters more than interim marks. Scrutinize counterparties.",
+      "quote": "Again, ultimate performance matters much more than the valuation marks accorded us by our counterparties in the interim."
+    }
+  ],
+  "topics": [
+    "shorting",
+    "bubbles",
+    "research",
+    "risk"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

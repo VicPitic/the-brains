@@ -1,0 +1,39 @@
+{
+  "id": "yt-ODDJXGY_1kQ",
+  "title": "How PewDiePie fine-tuned Ajax, a small local AI model, for his Odysseus harness",
+  "summary": "PewDiePie explains why he trained Ajax, a small de-censored model fine-tuned for his privacy-first Odysseus local AI harness. He covers the data problem, GRPO training, where he drew his ethical line, and why small local models beat giant ones. He also argues AI shouldn't replace learning fundamentals.",
+  "principles": [
+    {
+      "text": "Many problems people have with AI can be solved by running it locally.",
+      "quote": "I saw that a lot of issues and a lot of promise that people have with AI can just be solved by running it locally."
+    },
+    {
+      "text": "Use a small model trained for a specific harness instead of a giant model for simple tasks.",
+      "quote": "I really strongly believe in the small model trained for a specific harness."
+    },
+    {
+      "text": "AI is good at speeding up information work, not at replacing creativity or thinking.",
+      "quote": "that's what it's generally good at, not replacing creativity, not replacing thinking"
+    },
+    {
+      "text": "Stay privacy-first: don't collect user data, ask for it openly instead of taking it.",
+      "quote": "Instead of stealing everyone's data like all these companies do, I will ask for your data."
+    },
+    {
+      "text": "Even when de-censoring AI, draw a line at causing harm to others or yourself.",
+      "quote": "I drew the line of uh causing harm to other people and or causing harm to yourself. That goes against my personal philosophy."
+    },
+    {
+      "text": "AI shouldn't replace learning new things; fundamentals let you accelerate.",
+      "quote": "I strongly believe that AI should not replace you learning new things or thinking for yourself."
+    }
+  ],
+  "topics": [
+    "ai",
+    "technology",
+    "building",
+    "learning"
+  ],
+  "personIsSpeaker": true,
+  "quality": 3
+}

@@ -1,0 +1,39 @@
+{
+  "id": "essay-msn-strategy-lab-2000-part-1",
+  "title": "How Burry bought road-kill stocks in 2000: margin of safety, EV/FCF, and adjusting for misleading data",
+  "summary": "Burry's 2000 MSN Strategy Lab opener lays out his Graham-based value strategy: buy unpopular, best-of-breed companies near 52-week lows using enterprise value and free cash flow, hold 12-18 names, and cut losers at new lows. His first picks (Senior Housing, Paccar, Caterpillar, Healtheon, Clayton) show him fixing misleading screen data.",
+  "principles": [
+    {
+      "text": "Buy unpopular companies that look like road kill and sell once they have been polished up a bit.",
+      "quote": "I try to buy shares of unpopular companies when they look like road kill, and sell them when they've been polished up a bit."
+    },
+    {
+      "text": "Everything rests on a margin of safety to avoid permanent loss of capital. Outrageous value can be enough without a catalyst.",
+      "quote": "I want to protect my downside to prevent permanent loss of capital. Specific, known catalysts are not necessary. Sheer, outrageous value is enough."
+    },
+    {
+      "text": "Value companies on free cash flow and enterprise value, including off-balance-sheet items. Ignore P/E and distrust ROE.",
+      "quote": "When I do this I take into account off-balance sheet items and true free cash flow. I tend to ignore price-earnings ratios. Return on equity is deceptive and dangerous."
+    },
+    {
+      "text": "Hunt out-of-favor industries, where the market throws out the baby with the bathwater, for best-of-breed shares at steep discounts.",
+      "quote": "in general the market delights in throwing babies out with the bathwater. So I find out-of-favor industries a particularly fertile ground for best-of-breed shares at steep discounts."
+    },
+    {
+      "text": "Hold a concentrated 12-18 stocks across depressed industries. Volatility is not risk.",
+      "quote": "I like to hold 12 to 18 stocks diversified among various depressed industries, and tend to be fully invested."
+    },
+    {
+      "text": "Commonly available data and screens can be superficial. Read the filings, such as separating finance-arm debt from industrial debt, to find true value.",
+      "quote": "commonly available data can be very superficial and misleading as to underlying value. Beware to those who rely on screens for stocks!"
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "valuation",
+    "research",
+    "investing"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

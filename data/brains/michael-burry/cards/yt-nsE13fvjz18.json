@@ -1,0 +1,39 @@
+{
+  "id": "yt-nsE13fvjz18",
+  "title": "Michael Burry on the AI bubble: Palantir and Nvidia puts, capex history, and why he closed his fund",
+  "summary": "In a rare interview with Michael Lewis, Burry explains his long-dated Palantir puts and compares AI capex to the dot-com fiber buildout. He argues passive money will make a US bear market worse. He also covers how the 13F distorts option positions, and why he calls Bitcoin a bubble.",
+  "principles": [
+    {
+      "text": "Judge owner earnings by deducting the buybacks used to offset stock-based comp, instead of adding SBC back.",
+      "quote": "You can look at the how much our company's buying back to offset that dilution and you can just take that amount and deduct it from cash flow. And and so if you do that with Palunteer, historically they don't make anything."
+    },
+    {
+      "text": "Map bubbles with net investment (capex less depreciation) against GDP. Stock peaks usually come before capex peaks.",
+      "quote": "you can look at uh net investment which is capital expenditures less depreciation. All right. >> Over time, and you can put it against GDP to kind of a nominal GDP to to compare it across eras."
+    },
+    {
+      "text": "Use far out-of-the-money, long-dated puts so a short can survive being early.",
+      "quote": "I buy them way out of the money two years out."
+    },
+    {
+      "text": "Timing a bubble is usually impossible, and shorting it is high risk. Subprime was a rare exception.",
+      "quote": "In most situations like this, you there's no good way to time it and shorting it is just a a high-risisk endeavor."
+    },
+    {
+      "text": "Be skeptical of luck presented as strategy: Nvidia and Palantir rode the AI theme without building AI products.",
+      "quote": "Palunteer and Nvidia are the two luckiest companies on the planet. Neither produced a product for AI."
+    },
+    {
+      "text": "Don't bet on the timing of macro breaks like a US debt crisis. Waiting for them is not a strategy.",
+      "quote": "I always kind of put it in terms of, you know, waiting for Castro to die. It's not a strategy."
+    }
+  ],
+  "topics": [
+    "bubbles",
+    "shorting",
+    "valuation",
+    "accounting"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

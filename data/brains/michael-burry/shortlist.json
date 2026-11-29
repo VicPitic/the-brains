@@ -1,0 +1,187 @@
+{
+  "slug": "michael-burry",
+  "videos": [
+    {
+      "id": "nsE13fvjz18",
+      "url": "https://www.youtube.com/watch?v=nsE13fvjz18",
+      "title": "Michael Burry Speaks | Against the Rules with Michael Lewis",
+      "channel": "Michael Lewis",
+      "date": "2025-12-02",
+      "seconds": 2183,
+      "why": "Long interview with Michael Lewis for The Big Short anniversary: his own account of the trade, closing Scion, AI bubble",
+      "topics": [
+        "investing",
+        "bubbles",
+        "shorting",
+        "psychology"
+      ]
+    },
+    {
+      "id": "1CLhqjOzoyE",
+      "url": "https://www.youtube.com/watch?v=1CLhqjOzoyE",
+      "title": "Dr. Michael J. Burry at UCLA Economics Commencement 2012",
+      "channel": "UCLA",
+      "date": "2012-06-20",
+      "seconds": 1299,
+      "why": "His 2012 UCLA Economics commencement speech in full",
+      "topics": [
+        "bubbles",
+        "macro",
+        "psychology",
+        "research"
+      ]
+    },
+    {
+      "id": "2sWhvOaavTQ",
+      "url": "https://www.youtube.com/watch?v=2sWhvOaavTQ",
+      "title": "Burry Discusses Investing in Farmland, Real Estate, Gold (Bloomberg, 2010)",
+      "channel": "Bloomberg Originals",
+      "date": "2010-09-07",
+      "seconds": 228,
+      "why": "Short but one of his only on-camera interviews: farmland, water, gold after the crisis",
+      "topics": [
+        "investing",
+        "macro",
+        "risk",
+        "markets"
+      ]
+    },
+    {
+      "id": "bOP4Pt9jEXs",
+      "url": "https://www.youtube.com/watch?v=bOP4Pt9jEXs",
+      "title": "Burry Says No One's Accepting Blame for Financial Crisis (Bloomberg, 2010)",
+      "channel": "Bloomberg Originals",
+      "date": "2010-09-07",
+      "seconds": 177,
+      "why": "Second part of the same Bloomberg interview: accountability and the Fed",
+      "topics": [
+        "bubbles",
+        "macro",
+        "risk",
+        "markets"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.nytimes.com/2010/04/04/opinion/04burry.html",
+      "title": "I Saw the Crisis Coming. Why Didn't the Fed?",
+      "date": "2010-04-03",
+      "why": "Burry's own NYT op-ed on how he saw the housing bubble and why regulators missed it",
+      "topics": [
+        "bubbles",
+        "research",
+        "macro",
+        "risk"
+      ]
+    },
+    {
+      "url": "https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript/",
+      "title": "Missteps to Mayhem: Inside the Doomsday Machine with the Outsider Who Predicted and Profited from America's Financial Armageddon (Vanderbilt talk transcript)",
+      "date": "2011-04-05",
+      "why": "Official transcript of his 2011 Vanderbilt Chancellor's Lecture, his fullest account of the subprime trade",
+      "topics": [
+        "bubbles",
+        "shorting",
+        "research",
+        "macro"
+      ]
+    },
+    {
+      "url": "https://nymag.com/intelligencer/2015/12/big-short-genius-says-another-crisis-is-coming.html",
+      "title": "Michael Burry email Q&A with New York Magazine: another financial crisis is looming",
+      "date": "2015-12-28",
+      "why": "Verbatim email Q&A: Fed policy, water investing, what he learned from the crisis",
+      "topics": [
+        "macro",
+        "risk",
+        "investing",
+        "psychology"
+      ]
+    },
+    {
+      "url": "https://post.substack.com/p/the-ai-revolution-is-here-will-the",
+      "title": "The AI revolution is here. Will the economy survive the transition? (Burry, Jack Clark and Dwarkesh Patel written debate)",
+      "date": "2026-01-09",
+      "why": "Long written Q&A where Burry lays out his AI capex, depreciation and ROIC case in his own words",
+      "topics": [
+        "ai",
+        "bubbles",
+        "accounting",
+        "valuation"
+      ]
+    },
+    {
+      "url": "https://michaeljburry.substack.com/p/foundations-my-summer-of-1994",
+      "title": "Foundations: My Summer of 1994, a history lesson at the American Hospital Association",
+      "date": "2026-01-01",
+      "why": "Free Cassandra Unchained essay by Burry on a formative early lesson",
+      "topics": [
+        "research",
+        "investing",
+        "psychology",
+        "markets"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "2122322051440447848",
+      "url": "https://x.com/michaeljburry/status/2122322051440447848",
+      "why": "Concrete accounting observation on Nvidia geographic revenue reporting",
+      "topics": [
+        "accounting",
+        "research",
+        "ai"
+      ]
+    },
+    {
+      "id": "1984067754270319052",
+      "url": "https://x.com/michaeljburry/status/1984067754270319052",
+      "why": "Principle: with some bubbles the only winning move is not to play",
+      "topics": [
+        "bubbles",
+        "psychology",
+        "investing"
+      ]
+    },
+    {
+      "id": "1987918650104283372",
+      "url": "https://x.com/michaeljburry/status/1987918650104283372",
+      "why": "Depreciation thesis with numbers: hyperscalers understating depreciation by $176B 2026-2028",
+      "topics": [
+        "accounting",
+        "bubbles",
+        "ai",
+        "valuation"
+      ]
+    },
+    {
+      "id": "1988778952299802818",
+      "url": "https://x.com/michaeljburry/status/1988778952299802818",
+      "why": "Concrete numbers on his Palantir put position vs how 13F coverage misreads notional",
+      "topics": [
+        "shorting",
+        "risk",
+        "research"
+      ]
+    },
+    {
+      "id": "1987685417890799877",
+      "url": "https://x.com/michaeljburry/status/1987685417890799877",
+      "why": "Principle: know when your information set is insufficient for valid conclusions",
+      "topics": [
+        "research",
+        "psychology"
+      ]
+    }
+  ],
+  "rejectedNotes": "Rejected ~225 discover videos: nearly all are commentary ABOUT Burry (13F coverage, explainers, documentaries, AI-voice channels), Big Short movie clips, Michael Lewis episodes without Burry, unrelated UCLA/Vanderbilt uploads, and re-uploads of the Vanderbilt/UCLA/Lewis recordings. Vanderbilt talk taken as the official transcript page instead of the video to avoid a duplicate. 60 Minutes segments dropped (mostly narration). Rejected pages: news coverage, third-party strategy explainers, hedgefundalpha/greenbackd posts that paraphrase him, Bloomberg 2019 and Barron's 2021 interviews (paywalled), and all subscriber-only Cassandra Unchained posts. Free Substack posts that are charity notes, a song lyric, a guitar essay or a California wildfire petition were left out as off-focus. Posts: dropped cryptic one-liners, a height joke, a COVID post and a podcast announcement.",
+  "gaps": [
+    "Apify x-deep failed, so X is only the 11 posts discover returned (5 kept); he deletes tweets regularly",
+    "Nearly all Cassandra Unchained essays are subscriber-only (only 1 substantive free essay)",
+    "Scion letters for 2002-2005, 2006 annual and 2007 are not publicly available in full",
+    "Bloomberg 2010 full interview transcript only exists as PDF/Scribd; used the two short Bloomberg clips instead",
+    "Hand-added sources (Scion letters, FCIC interview, MSN Strategy Lab, VIC write-ups, GameStop letters, Silicon Investor posts) come from PDFs/forum pages and live only in sources.json, not this shortlist"
+  ]
+}

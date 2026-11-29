@@ -1,0 +1,39 @@
+{
+  "id": "yt-rAzT5lcezPs",
+  "title": "Odysseus: why PewDiePie built a free, self-hosted AI workspace to own his data",
+  "summary": "PewDiePie releases Odysseus, a free self-hosted AI workspace (agent, memory, deep research, email, document editor, image editor). He built it because self-hosted UIs lacked what paid subscriptions offered. He covers privacy, owning your data, AI as a tool rather than a replacement, and minimalism through one-place tooling.",
+  "principles": [
+    {
+      "text": "The more AI knows about you, the better it works, but that means handing big tech a huge piece of yourself. Own your data.",
+      "quote": "The more you share about yourself with AI, the better it becomes."
+    },
+    {
+      "text": "Privacy and self-hosting matter as a principle, even if no single leak feels dramatic.",
+      "quote": "It's not even about that. It's about the principle."
+    },
+    {
+      "text": "Use AI as a tool that helps your work, not something that does or replaces the work.",
+      "quote": "I don't want AI to do the work for me or replace the work. I want to do it and it can help if if I wanted to."
+    },
+    {
+      "text": "Keep everything in one place instead of integrating many tools. Minimalism applied to software.",
+      "quote": "Because I'm an epic minimalist, everything is in one place."
+    },
+    {
+      "text": "Don't live reactive to email. Let local AI flag urgent items so you can reply on your own schedule.",
+      "quote": "It tells me I can do whatever I want the whole week and then I feel like it's time to reply to emails, I reply to emails."
+    },
+    {
+      "text": "Build things you personally use, then share them and invite others to improve them. Keep it free.",
+      "quote": "I just want it to be good because I'm using it personally myself, and now I'm sharing it with you."
+    }
+  ],
+  "topics": [
+    "ai",
+    "technology",
+    "building",
+    "minimalism"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

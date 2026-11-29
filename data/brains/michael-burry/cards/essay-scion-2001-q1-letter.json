@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2001-q1-letter",
+  "title": "Burry's Q1 2001 letter: hidden stock option costs in tech earnings, and why volatility is not risk",
+  "summary": "Burry shows how to read cash flow statements to expose stock option compensation, using Adobe as a worked example where real earnings were about a tenth of reported. He also argues that volatility is not risk, that price swings create opportunity, and that intelligent investing is unpopular.",
+  "principles": [
+    {
+      "text": "Volatility does not define risk; ill-conceived investment does. Concentration and illiquidity are not risk either.",
+      "quote": "risk is not defined by volatility, but rather by ill-conceived investment. The corollaries, as I pointed out, were that portfolio concentration and illiquidity do not define risk."
+    },
+    {
+      "text": "Price swings in a cheap asset are opportunity, not risk; a wildly fluctuating 50-cent dollar beats a steady overpriced one.",
+      "quote": "A wildly fluctuating dollar selling for 40 or 50 or 60 cents will always remain more attractive – and far less risky."
+    },
+    {
+      "text": "Treat anything the IRS lets a company deduct as a real cost; option compensation is a real expense hidden from the income statement.",
+      "quote": "conservative investors ought to assume that if the IRS can tax something, then it is a real profit. And if they allow one to deduct something, then it is a real cost."
+    },
+    {
+      "text": "Read the cash flow statement's option tax benefit to back out hidden comp; Adobe's real net income was about 1/10 of reported.",
+      "quote": "For this $33 million – roughly 1/10 of the reported earnings – shareholders were paying $8.7 billion around the time of this writing."
+    },
+    {
+      "text": "Stocks must find a floor in fundamental value before price; be coldly realistic, since the floor is usually far below popular opinion.",
+      "quote": "All stocks, including technology stocks, must find a floor in terms of fundamental value and expected return to the stockholder before they find an era-defining floor in price."
+    },
+    {
+      "text": "Intelligent investing is the opposite of a popularity contest; take pride in being unpopular and judge results over five years or more.",
+      "quote": "while capital raising may be a popularity contest, intelligent investment is quite the opposite."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "accounting",
+    "risk",
+    "psychology"
+  ],
+  "personIsSpeaker": true,
+  "quality": 5
+}

@@ -1,0 +1,872 @@
+{
+  "slug": "mrbeast",
+  "fetchedAt": "2026-11-15T13:23:49.270Z",
+  "sources": [
+    {
+      "id": "yt-WGrk7Mzm4uo",
+      "type": "youtube",
+      "title": "MrBeast Gets Flagrant and Walked Away from $1 BILLION DOLLARS",
+      "url": "https://www.youtube.com/watch?v=WGrk7Mzm4uo",
+      "publishedAt": "2022-11-15",
+      "outlet": "FLAGRANT",
+      "durationSec": 13470,
+      "views": 23618040,
+      "topics": [
+        "youtube",
+        "obsession",
+        "creator-economy",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-rTKu9wxEFFo",
+      "type": "youtube",
+      "title": "Joe Rogan Experience #2527 - MrBeast",
+      "url": "https://www.youtube.com/watch?v=rTKu9wxEFFo",
+      "publishedAt": "2026-08-15",
+      "outlet": "PowerfulJRE",
+      "durationSec": 10124,
+      "views": 2000613,
+      "topics": [
+        "youtube",
+        "building",
+        "philanthropy",
+        "leadership"
+      ]
+    },
+    {
+      "id": "yt-cLRLEnPaJLM",
+      "type": "youtube",
+      "title": "Joe Rogan Experience #1788 - Mr. Beast",
+      "url": "https://www.youtube.com/watch?v=cLRLEnPaJLM",
+      "publishedAt": "2022-03-08",
+      "outlet": "PowerfulJRE",
+      "durationSec": 9154,
+      "views": 3438846,
+      "topics": [
+        "youtube",
+        "obsession",
+        "thumbnails",
+        "retention"
+      ]
+    },
+    {
+      "id": "yt-Z3_PwvvfxIU",
+      "type": "youtube",
+      "title": "MrBeast: Future of YouTube, Twitter, TikTok, and Instagram | Lex Fridman Podcast #351",
+      "url": "https://www.youtube.com/watch?v=Z3_PwvvfxIU",
+      "publishedAt": "2023-01-11",
+      "outlet": "Lex Fridman",
+      "durationSec": 8267,
+      "views": 5139802,
+      "topics": [
+        "youtube",
+        "thumbnails",
+        "retention",
+        "hiring",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-JwqM3crbaGM",
+      "type": "youtube",
+      "title": "MrBeast Reveals His Secret YouTube Formula and How He Plans to be Worth $100 Billion!",
+      "url": "https://www.youtube.com/watch?v=JwqM3crbaGM",
+      "publishedAt": "2022-11-15",
+      "outlet": "FULL SEND PODCAST",
+      "durationSec": 7680,
+      "views": 5889545,
+      "topics": [
+        "youtube",
+        "content",
+        "building",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-9IQ_ldV9z_A",
+      "type": "youtube",
+      "title": "A Brutally Honest Conversation with MrBeast",
+      "url": "https://www.youtube.com/watch?v=9IQ_ldV9z_A",
+      "publishedAt": "2023-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 7574,
+      "views": 8628208,
+      "topics": [
+        "storytelling",
+        "retention",
+        "youtube",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-jOP0VDb2rAg",
+      "type": "youtube",
+      "title": "MrBeast | This Past Weekend w/ Theo Von #548",
+      "url": "https://www.youtube.com/watch?v=jOP0VDb2rAg",
+      "publishedAt": "2025-11-15",
+      "outlet": "Theo Von",
+      "durationSec": 7362,
+      "views": 3509675,
+      "topics": [
+        "obsession",
+        "philanthropy",
+        "mindset",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-c8VcUnz3nVc",
+      "type": "youtube",
+      "title": "The Full Story of MrBeast",
+      "url": "https://www.youtube.com/watch?v=c8VcUnz3nVc",
+      "publishedAt": "2021-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 6932,
+      "views": 22610300,
+      "topics": [
+        "youtube",
+        "obsession",
+        "creator-economy",
+        "team"
+      ]
+    },
+    {
+      "id": "yt-FjrJ2DJN_pA",
+      "type": "youtube",
+      "title": "MrBeast: If You Want To Be Liked, Don't Help People & I Lost Tens Of Millions On Beast Games!",
+      "url": "https://www.youtube.com/watch?v=FjrJ2DJN_pA",
+      "publishedAt": "2025-11-15",
+      "outlet": "The Diary Of A CEO",
+      "durationSec": 6195,
+      "views": 5475317,
+      "topics": [
+        "obsession",
+        "philanthropy",
+        "leadership",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-oWpAWnNjoWA",
+      "type": "youtube",
+      "title": "@MrBeast Thinks It's IMPOSSIBLE! How The #1 YouTuber in the WORLD Deals with Hate & Impacts MILLIONS",
+      "url": "https://www.youtube.com/watch?v=oWpAWnNjoWA",
+      "publishedAt": "2025-11-15",
+      "outlet": "Lewis Howes",
+      "durationSec": 6013,
+      "views": 195758,
+      "topics": [
+        "mindset",
+        "philanthropy",
+        "obsession"
+      ]
+    },
+    {
+      "id": "yt-4FRYox-sPP8",
+      "type": "youtube",
+      "title": "MrBeast on Beast Games",
+      "url": "https://www.youtube.com/watch?v=4FRYox-sPP8",
+      "publishedAt": "2024-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 5448,
+      "views": 2660425,
+      "topics": [
+        "content",
+        "storytelling",
+        "team",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-IXEewFEDieU",
+      "type": "youtube",
+      "title": "Why every MrBeast video gets 200M views (interview)",
+      "url": "https://www.youtube.com/watch?v=IXEewFEDieU",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei and MrBeast",
+      "durationSec": 5146,
+      "views": 3770227,
+      "topics": [
+        "youtube",
+        "thumbnails",
+        "retention",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-xf0Mli0LVgI",
+      "type": "youtube",
+      "title": "MrBeast Reflects on the State of YouTube",
+      "url": "https://www.youtube.com/watch?v=xf0Mli0LVgI",
+      "publishedAt": "2025-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 4775,
+      "views": 523837,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "content",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "yt-sHaJFMbgxu4",
+      "type": "youtube",
+      "title": "@MrBeast On YouTube, Income, Business, Career, Content Creators & Beast Games | FO291 Raj Shamani",
+      "url": "https://www.youtube.com/watch?v=sHaJFMbgxu4",
+      "publishedAt": "2025-11-15",
+      "outlet": "Raj Shamani",
+      "durationSec": 4087,
+      "views": 3023950,
+      "topics": [
+        "creator-economy",
+        "youtube",
+        "building",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-xlwwhAeknkA",
+      "type": "youtube",
+      "title": "MrBeast Explains How to Take Over The World",
+      "url": "https://www.youtube.com/watch?v=xlwwhAeknkA",
+      "publishedAt": "2024-11-15",
+      "outlet": "How to Take Over the World",
+      "durationSec": 3858,
+      "views": 346798,
+      "topics": [
+        "team",
+        "hiring",
+        "leadership",
+        "obsession"
+      ]
+    },
+    {
+      "id": "yt-fQPUH2Ylb88",
+      "type": "youtube",
+      "title": "YouTube's Algorithm Explained with Mr. Beast",
+      "url": "https://www.youtube.com/watch?v=fQPUH2Ylb88",
+      "publishedAt": "2022-11-15",
+      "outlet": "VidCon",
+      "durationSec": 3706,
+      "views": 0,
+      "topics": [
+        "youtube",
+        "retention",
+        "thumbnails",
+        "distribution"
+      ]
+    },
+    {
+      "id": "yt-hCmveoGig50",
+      "type": "youtube",
+      "title": "MrBeast & Mark Rober Break Down Their Billion Dollar Empires",
+      "url": "https://www.youtube.com/watch?v=hCmveoGig50",
+      "publishedAt": "2026-01-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 3116,
+      "views": 415328,
+      "topics": [
+        "creator-economy",
+        "building",
+        "product",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-dSAJPNCZLp8",
+      "type": "youtube",
+      "title": "MrBeast Shares What It Really Takes To Become THE BEST On YouTube (Interview w/ MFM & Hasan Minhaj)",
+      "url": "https://www.youtube.com/watch?v=dSAJPNCZLp8",
+      "publishedAt": "2022-11-15",
+      "outlet": "My First Million",
+      "durationSec": 2222,
+      "views": 145516,
+      "topics": [
+        "youtube",
+        "obsession",
+        "building",
+        "growth"
+      ]
+    },
+    {
+      "id": "yt-N9gSO66oC6U",
+      "type": "youtube",
+      "title": "MrBeast on Cracking the Attention Economy",
+      "url": "https://www.youtube.com/watch?v=N9gSO66oC6U",
+      "publishedAt": "2025-12-15",
+      "outlet": "The New York Times and New York Times Events",
+      "durationSec": 2200,
+      "views": 891631,
+      "topics": [
+        "creator-economy",
+        "building",
+        "content",
+        "leadership"
+      ]
+    },
+    {
+      "id": "yt-t6ETJjVNP4M",
+      "type": "youtube",
+      "title": "All-In Summit: MrBeast on his journey, business model, and the future",
+      "url": "https://www.youtube.com/watch?v=t6ETJjVNP4M",
+      "publishedAt": "2023-11-15",
+      "outlet": "All-In Podcast",
+      "durationSec": 2063,
+      "views": 225398,
+      "topics": [
+        "creator-economy",
+        "building",
+        "youtube",
+        "growth"
+      ]
+    },
+    {
+      "id": "yt-fiwxm66BeGo",
+      "type": "youtube",
+      "title": "I asked MrBeast to roast his own videos",
+      "url": "https://www.youtube.com/watch?v=fiwxm66BeGo",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 2047,
+      "views": 1092581,
+      "topics": [
+        "youtube",
+        "retention",
+        "thumbnails",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "yt-CGCwu2ovbAo",
+      "type": "youtube",
+      "title": "MrBeast breaks down his biggest video ever",
+      "url": "https://www.youtube.com/watch?v=CGCwu2ovbAo",
+      "publishedAt": "2024-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 1389,
+      "views": 2840009,
+      "topics": [
+        "retention",
+        "storytelling",
+        "content",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-hwGsbLKxit4",
+      "type": "youtube",
+      "title": "MrBeast on the Creator Economy at the 2026 TIME100 Summit",
+      "url": "https://www.youtube.com/watch?v=hwGsbLKxit4",
+      "publishedAt": "2026-05-15",
+      "outlet": "TIME",
+      "durationSec": 909,
+      "views": 41989,
+      "topics": [
+        "creator-economy",
+        "building",
+        "leadership"
+      ]
+    },
+    {
+      "id": "yt-paIr5TQNIp0",
+      "type": "youtube",
+      "title": "MrBeast Unfiltered: An Exclusive Interview With The World’s Millionaire Top-Earning Creator | Forbes",
+      "url": "https://www.youtube.com/watch?v=paIr5TQNIp0",
+      "publishedAt": "2023-11-15",
+      "outlet": "Forbes",
+      "durationSec": 513,
+      "views": 754492,
+      "topics": [
+        "creator-economy",
+        "building",
+        "obsession"
+      ]
+    },
+    {
+      "id": "yt-4xrfkdO4fBI",
+      "type": "youtube",
+      "title": "MrBeast breaks down his $100M show (Beast Games, Episode 1)",
+      "url": "https://www.youtube.com/watch?v=4xrfkdO4fBI",
+      "publishedAt": "2025-11-15",
+      "outlet": "Jon Youshaei",
+      "durationSec": 3890,
+      "views": 2925997,
+      "topics": [
+        "storytelling",
+        "retention",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-jaKINKK09FY",
+      "type": "youtube",
+      "title": "How MrBeast Spends More Money Than He Makes",
+      "url": "https://www.youtube.com/watch?v=jaKINKK09FY",
+      "publishedAt": "2021-11-15",
+      "outlet": "Colin and Samir",
+      "durationSec": 2646,
+      "views": 3022765,
+      "topics": [
+        "creator-economy",
+        "obsession",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-SOq05_6w0ig",
+      "type": "youtube",
+      "title": "20 Questions with MrBeast!",
+      "url": "https://www.youtube.com/watch?v=SOq05_6w0ig",
+      "publishedAt": "2022-11-15",
+      "outlet": "Marques Brownlee",
+      "durationSec": 1052,
+      "views": 4809326,
+      "topics": [
+        "youtube",
+        "team",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-5XwYPQ9Un1A",
+      "type": "youtube",
+      "title": "MrBeast Faces His Scariest Challenge Yet While Eating Spicy Wings | Hot Ones",
+      "url": "https://www.youtube.com/watch?v=5XwYPQ9Un1A",
+      "publishedAt": "2026-02-15",
+      "outlet": "First We Feast",
+      "durationSec": 1179,
+      "views": 2408178,
+      "topics": [
+        "content",
+        "mindset",
+        "obsession"
+      ]
+    },
+    {
+      "id": "yt-FWl-LMxx5sg",
+      "type": "youtube",
+      "title": "MrBeast Answers The Web's Most Searched Questions | WIRED",
+      "url": "https://www.youtube.com/watch?v=FWl-LMxx5sg",
+      "publishedAt": "2026-01-15",
+      "outlet": "WIRED",
+      "durationSec": 809,
+      "views": 2446828,
+      "topics": [
+        "youtube",
+        "mindset"
+      ]
+    },
+    {
+      "id": "yt-5WDxaY1sits",
+      "type": "youtube",
+      "title": "MrBeast Rewatches His YouTube Videos | Vanity Fair",
+      "url": "https://www.youtube.com/watch?v=5WDxaY1sits",
+      "publishedAt": "2026-02-15",
+      "outlet": "Vanity Fair",
+      "durationSec": 1672,
+      "views": 448907,
+      "topics": [
+        "content",
+        "storytelling",
+        "youtube"
+      ]
+    },
+    {
+      "id": "yt-3ezEDkuo8F4",
+      "type": "youtube",
+      "title": "Why MrBeast Went On 38 Dates Before Meeting His Fiancee | The Job Interview",
+      "url": "https://www.youtube.com/watch?v=3ezEDkuo8F4",
+      "publishedAt": "2026-01-15",
+      "outlet": "WSJ. Style",
+      "durationSec": 734,
+      "views": 1585627,
+      "topics": [
+        "mindset",
+        "leadership"
+      ]
+    },
+    {
+      "id": "yt-F-QqW0Th-Lc",
+      "type": "youtube",
+      "title": "iShowSpeed & MrBeast Leak The Secrets Of Youtube..",
+      "url": "https://www.youtube.com/watch?v=F-QqW0Th-Lc",
+      "publishedAt": "2025-11-15",
+      "outlet": "Live Speedy",
+      "durationSec": 1730,
+      "views": 861556,
+      "topics": [
+        "youtube",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-rAv5y4DzT7w",
+      "type": "youtube",
+      "title": "Stuck In A Maybach With MrBeast!",
+      "url": "https://www.youtube.com/watch?v=rAv5y4DzT7w",
+      "publishedAt": "2026-01-15",
+      "outlet": "JasonTheWeen",
+      "durationSec": 3139,
+      "views": 1242331,
+      "topics": [
+        "youtube",
+        "mindset",
+        "content"
+      ]
+    },
+    {
+      "id": "yt-N26B7IHLpJA",
+      "type": "youtube",
+      "title": "How MrBeast Spends $200,000 Per Day | UNCUT INTERVIEW",
+      "url": "https://www.youtube.com/watch?v=N26B7IHLpJA",
+      "publishedAt": "2022-11-15",
+      "outlet": "The Iced Coffee Hour",
+      "durationSec": 3853,
+      "views": 460637,
+      "topics": [
+        "creator-economy",
+        "obsession",
+        "youtube",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-UYvmvr5_smQ",
+      "type": "youtube",
+      "title": "The Time Mr. Beast Almost Died - IMPAULSIVE EP. 291",
+      "url": "https://www.youtube.com/watch?v=UYvmvr5_smQ",
+      "publishedAt": "2021-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 3855,
+      "views": 8410246,
+      "topics": [
+        "youtube",
+        "content",
+        "obsession",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "yt-SN5Ipf1YUXs",
+      "type": "youtube",
+      "title": "MR. BEAST HATES YOUTUBE - IMPAULSIVE EP. 45",
+      "url": "https://www.youtube.com/watch?v=SN5Ipf1YUXs",
+      "publishedAt": "2019-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 3315,
+      "views": 4763842,
+      "topics": [
+        "youtube",
+        "growth",
+        "obsession"
+      ]
+    },
+    {
+      "id": "yt-iRrEglgrmQo",
+      "type": "youtube",
+      "title": "MrBeast (Jimmy Donaldson) Had A Problem With Steve-O | Wild Ride #277",
+      "url": "https://www.youtube.com/watch?v=iRrEglgrmQo",
+      "publishedAt": "2026-02-15",
+      "outlet": "Steve-O's Wild Ride! - Podcast",
+      "durationSec": 5001,
+      "views": 161229,
+      "topics": [
+        "mindset",
+        "content",
+        "philanthropy"
+      ]
+    },
+    {
+      "id": "yt-1ScAhpjDcrI",
+      "type": "youtube",
+      "title": "MrBeast, Logan Paul & KSI on Launching Lunchly, Fighting Jake Paul, Ronaldo’s YouTube Takeover: 429",
+      "url": "https://www.youtube.com/watch?v=1ScAhpjDcrI",
+      "publishedAt": "2024-11-15",
+      "outlet": "IMPAULSIVE",
+      "durationSec": 4004,
+      "views": 923476,
+      "topics": [
+        "product",
+        "launch",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "yt-zVohi5HMfog",
+      "type": "youtube",
+      "title": "MrBeast on Clubhouse 10.02 - full interview",
+      "url": "https://www.youtube.com/watch?v=zVohi5HMfog",
+      "publishedAt": "2021-11-15",
+      "outlet": "mrhackio",
+      "durationSec": 5044,
+      "views": 3121,
+      "topics": [
+        "youtube",
+        "content",
+        "creator-economy",
+        "growth"
+      ]
+    },
+    {
+      "id": "yt-t3pI3JLsdpA",
+      "type": "youtube",
+      "title": "MrBeast - H3 Podcast #111",
+      "url": "https://www.youtube.com/watch?v=t3pI3JLsdpA",
+      "publishedAt": "2019-11-15",
+      "outlet": "H3 Podcast",
+      "durationSec": 4503,
+      "views": 1717816,
+      "topics": [
+        "youtube",
+        "obsession",
+        "growth"
+      ]
+    },
+    {
+      "id": "yt-5nh5JypgqNI",
+      "type": "youtube",
+      "title": "MrBeast Interview: Beast Games Season 2 and His Plan to Revolutionize Reality TV Competition",
+      "url": "https://www.youtube.com/watch?v=5nh5JypgqNI",
+      "publishedAt": "2026-01-15",
+      "outlet": "Collider Interviews",
+      "durationSec": 651,
+      "views": 4367,
+      "topics": [
+        "content",
+        "storytelling",
+        "building"
+      ]
+    },
+    {
+      "id": "yt-2VYqpgU6vS8",
+      "type": "youtube",
+      "title": "Mr Beast & Ian Borthwick on Clubhouse",
+      "url": "https://www.youtube.com/watch?v=2VYqpgU6vS8",
+      "publishedAt": "2021-11-15",
+      "outlet": "Best Of Clubhouse",
+      "durationSec": 1507,
+      "views": 374,
+      "topics": [
+        "youtube",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "x-1941802940768850033",
+      "type": "x_post",
+      "title": "It’s kind of crazy the amount of good we’ve been able to do thru a YouTube channel 23,000,",
+      "url": "https://x.com/MrBeast/status/1941802940768850033",
+      "publishedAt": "2025-07-06",
+      "outlet": "X",
+      "views": 37265752,
+      "likes": 149688,
+      "topics": [
+        "philanthropy",
+        "youtube"
+      ]
+    },
+    {
+      "id": "x-1620195967008907264",
+      "type": "x_post",
+      "title": "Twitter - Rich people should help others with their money Me - Okay, I’ll use my money to ",
+      "url": "https://x.com/MrBeast/status/1620195967008907264",
+      "publishedAt": "2023-01-30",
+      "outlet": "X",
+      "views": 56007325,
+      "likes": 678930,
+      "topics": [
+        "philanthropy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "x-1620062824776216577",
+      "type": "x_post",
+      "title": "I don’t understand why curable blindness is a thing. Why don’t governments step in and hel",
+      "url": "https://x.com/MrBeast/status/1620062824776216577",
+      "publishedAt": "2023-01-30",
+      "outlet": "X",
+      "views": 52170877,
+      "likes": 501379,
+      "topics": [
+        "philanthropy"
+      ]
+    },
+    {
+      "id": "x-1606341001844387840",
+      "type": "x_post",
+      "title": "My first order of business, make it where creators actually want to post videos on Twitter",
+      "url": "https://x.com/MrBeast/status/1606341001844387840",
+      "publishedAt": "2022-12-23",
+      "outlet": "X",
+      "views": 48015308,
+      "likes": 499342,
+      "topics": [
+        "creator-economy",
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1292818598424129536",
+      "type": "x_post",
+      "title": "I want to build other channels like beast gaming and beast reacts so I can run my main cha",
+      "url": "https://x.com/MrBeast/status/1292818598424129536",
+      "publishedAt": "2020-08-10",
+      "outlet": "X",
+      "views": 0,
+      "likes": 465662,
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "philanthropy",
+        "growth"
+      ]
+    },
+    {
+      "id": "x-1807397374186098960",
+      "type": "x_post",
+      "title": "When we help people (curing 1000 blind people, building 100 houses, 100 wells, etc) people",
+      "url": "https://x.com/MrBeast/status/1807397374186098960",
+      "publishedAt": "2024-06-30",
+      "outlet": "X",
+      "views": 14018581,
+      "likes": 412954,
+      "topics": [
+        "philanthropy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "x-1137482029942083586",
+      "type": "x_post",
+      "title": "I started at 13 years old with no money, a horrible laptop, and no microphone. Everyday fo",
+      "url": "https://x.com/MrBeast/status/1137482029942083586",
+      "publishedAt": "2019-06-08",
+      "outlet": "X",
+      "views": 0,
+      "likes": 390339,
+      "topics": [
+        "obsession",
+        "youtube",
+        "mindset"
+      ]
+    },
+    {
+      "id": "x-1345891684954075136",
+      "type": "x_post",
+      "title": "Literally all I do every single hour of every day is obsess over how I can make the best v",
+      "url": "https://x.com/MrBeast/status/1345891684954075136",
+      "publishedAt": "2021-01-04",
+      "outlet": "X",
+      "views": 0,
+      "likes": 364362,
+      "topics": [
+        "obsession",
+        "content"
+      ]
+    },
+    {
+      "id": "x-1207776581491593218",
+      "type": "x_post",
+      "title": "We did it!! Thank you so much to the over 500,000 different people that donated and the hu",
+      "url": "https://x.com/MrBeast/status/1207776581491593218",
+      "publishedAt": "2019-12-19",
+      "outlet": "X",
+      "views": 0,
+      "likes": 349769,
+      "topics": [
+        "philanthropy",
+        "community"
+      ]
+    },
+    {
+      "id": "x-1720840900283163032",
+      "type": "x_post",
+      "title": "I already know I’m gonna get canceled because I uploaded a video helping people, and to be",
+      "url": "https://x.com/MrBeast/status/1720840900283163032",
+      "publishedAt": "2023-11-04",
+      "outlet": "X",
+      "views": 31723986,
+      "likes": 305153,
+      "topics": [
+        "philanthropy",
+        "mindset"
+      ]
+    },
+    {
+      "id": "x-1463969481164832775",
+      "type": "x_post",
+      "title": "42,000,000 views in a day 😮 I remember when I’d be excited if a video broke 10 views lmao",
+      "url": "https://x.com/MrBeast/status/1463969481164832775",
+      "publishedAt": "2021-11-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 306949,
+      "topics": [
+        "youtube",
+        "mindset"
+      ]
+    },
+    {
+      "id": "x-1670830281450831880",
+      "type": "x_post",
+      "title": "Sometimes I regret going on podcasts and sharing everything I know about YouTube. I though",
+      "url": "https://x.com/MrBeast/status/1670830281450831880",
+      "publishedAt": "2023-06-19",
+      "outlet": "X",
+      "views": 31300416,
+      "likes": 262704,
+      "topics": [
+        "youtube",
+        "content",
+        "creator-economy"
+      ]
+    },
+    {
+      "id": "x-1749499065979576613",
+      "type": "x_post",
+      "title": "MY FIRST X VIDEO MADE OVER $250,000! 😲 But it’s a bit of a facade. Advertisers saw the at",
+      "url": "https://x.com/MrBeast/status/1749499065979576613",
+      "publishedAt": "2024-01-22",
+      "outlet": "X",
+      "views": 33042626,
+      "likes": 255194,
+      "topics": [
+        "creator-economy",
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1703789620180246965",
+      "type": "x_post",
+      "title": "Here’s how subscribers my channel has had every year on my birthday 12 - 1 13 - 10 14 - 25",
+      "url": "https://x.com/MrBeast/status/1703789620180246965",
+      "publishedAt": "2023-09-18",
+      "outlet": "X",
+      "views": 49466075,
+      "likes": 258572,
+      "topics": [
+        "youtube",
+        "growth",
+        "obsession"
+      ]
+    },
+    {
+      "id": "x-1188443738546298880",
+      "type": "x_post",
+      "title": "Just to be clear we all realize 20 million trees won’t fix climate change. But at the end ",
+      "url": "https://x.com/MrBeast/status/1188443738546298880",
+      "publishedAt": "2019-10-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 257705,
+      "topics": [
+        "philanthropy",
+        "mindset"
+      ]
+    }
+  ],
+  "failures": []
+}

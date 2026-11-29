@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2000-annual-letter",
+  "title": "Scion Value Fund 2000 letter: minimizing downside, concentration, and ignoring benchmarks and volatility",
+  "summary": "Burry's first letter, covering Scion's first two months, sets out his philosophy. Maximize upside by minimizing downside through a margin of safety. Respond only to the value of individual investments, hold a concentrated portfolio, and don't treat volatility as risk. He also stakes most of his net worth on the fund.",
+  "principles": [
+    {
+      "text": "Respond only to the value of an individual investment; benchmarks, quarterly scorekeeping and category boxes harm performance.",
+      "quote": "it is imperative that I as manager respond only to the value of an individual investment when making capital allocation decisions."
+    },
+    {
+      "text": "Maximizing upside means first minimizing downside; permanent capital loss is devastating.",
+      "quote": "on the subject of common stock investment, maximizing the upside means first and foremost minimizing the downside. The deleterious effect of permanent capital loss on portfolio returns cannot be overstated."
+    },
+    {
+      "text": "Loss math is asymmetric: lost dollars are harder to replace than gained dollars are to lose, so buy price matters.",
+      "quote": "a 33.3% loss requires a 50% gain just to attain breakeven. On the flip side, 33.3% saved on the buy price makes a 50% gain back to the price of first consideration."
+    },
+    {
+      "text": "The best hedge is buying an appropriately safe and cheap stock, not conventional hedging tools.",
+      "quote": "my firm opinion is that the best hedge is buying an appropriately safe and cheap stock."
+    },
+    {
+      "text": "Volatility is not risk, so the portfolio is not managed to minimize it.",
+      "quote": "I do not view volatility as being in any manner a measure of risk, and hence the Fund is not managed to minimize volatility."
+    },
+    {
+      "text": "Hold a concentrated portfolio of 15-25 stocks or fewer, seeking inefficient parts of the market, with no market view.",
+      "quote": "The Fund maintains a high degree of concentration – typically 15-25 stocks, or even less."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "risk",
+    "investing",
+    "psychology"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

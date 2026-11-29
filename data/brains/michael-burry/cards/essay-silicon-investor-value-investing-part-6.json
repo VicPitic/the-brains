@@ -1,0 +1,39 @@
+{
+  "id": "essay-silicon-investor-value-investing-part-6",
+  "title": "How Burry invested in 1999: deep-value contrarian picks, averaging-down rules, and diversification",
+  "summary": "Young Burry's Silicon Investor posts show a contrarian bottom-fisher buying hated stocks (Brazil telcos, CompUSA, oil drillers, Loews). He sets explicit rules for averaging down, selling winners and cutting losers, rejects options and market timing, and bets against Internet \"tulips.\"",
+  "principles": [
+    {
+      "text": "Buy what is hated for reasons that don't hold up: cyclical lows, tax-loss selling, window dressing.",
+      "quote": "I don't take the following reasons as valid reasons not to buy the stock (in fact I find them good reasons to do the opposite):"
+    },
+    {
+      "text": "Limit averaging down: only once, and only after a 33% drop (ideally 50%), so it materially lowers your basis.",
+      "quote": "I've decided on a 33% rule - a stock I have the utmost confidence in must fall at least 33% before I will even consider it again. And if I can I'll try to hold off for a 50% drop."
+    },
+    {
+      "text": "Don't keep buying at the same or higher price without material new information; this stops accidental concentration.",
+      "quote": "A corollary to this is that I won't buy a stock again at the same price or at a higher price unless significantly material new information is discovered by me."
+    },
+    {
+      "text": "Use diversification as a tool, not a sign of weakness; predicting individual stocks is very hard.",
+      "quote": "I've found that predicting movements in individual stocks over even a few years is very, very hard. Midway and Deswell have taught me that."
+    },
+    {
+      "text": "Stay with your strategy when it is out of favor; keep a slice to bet against bubbles, but focus on stock selection over market calls.",
+      "quote": "there'll probably always be a part of my portfolio that I reserve for actively betting against the tulips."
+    },
+    {
+      "text": "Do your own analysis from SEC filings and common sense, not models or databases; asset plays give a margin of safety.",
+      "quote": "the quantitative model was neat but that I could tell the same by the SEC forms and some common sense."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "psychology",
+    "risk",
+    "valuation"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

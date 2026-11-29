@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "slug": "michael-burry",
+  "name": "Michael Burry",
+  "shortName": "Michael Burry",
+  "tagline": "Scion founder who shorted subprime with credit default swaps before 2008",
+  "role": "Value investor, former hedge fund manager",
+  "company": "Scion Asset Management (fund closed 2025)",
+  "categories": [
+    "investors",
+    "thinkers"
+  ],
+  "quote": {
+    "text": "Sometimes, we see bubbles. Sometimes, there is something to do about it. Sometimes, the only winning move is not to play.",
+    "sourceId": "x-1984067754270319052"
+  },
+  "topics": [
+    {
+      "id": "deep-value-margin-of-safety",
+      "label": "Deep value and margin of safety",
+      "summary": "Buying ick, out-of-favor and net-net stocks on free cash flow and enterprise value, at prices no acquirer would pay.",
+      "sampleQuestion": "How do I know a hated stock is cheap enough to buy with a real margin of safety?",
+      "sourceIds": [
+        "essay-scion-2000-annual-letter",
+        "essay-msn-strategy-lab-2000-part-1",
+        "essay-msn-strategy-lab-2000-part-2",
+        "essay-scion-2001-annual-letter",
+        "essay-scion-2001-q3-letter",
+        "essay-silicon-investor-value-investing-part-2",
+        "essay-silicon-investor-value-investing-part-5",
+        "essay-vic-writeups-part-2"
+      ]
+    },
+    {
+      "id": "shorting-subprime",
+      "label": "Shorting the subprime bubble",
+      "summary": "Reading mortgage-pool filings, CDS on BBB tranches, counterparty and collateral terms, and holding through bad marks.",
+      "sampleQuestion": "How did Burry structure and hold the subprime CDS short through 2006 losses?",
+      "sourceIds": [
+        "essay-04burry-html",
+        "essay-michael-burry-transcript",
+        "essay-scion-2006-subprime-primer",
+        "essay-scion-2006-q3-letter",
+        "essay-scion-2006-rmbs-cds-side-pockets-qa",
+        "essay-fcic-interview-part-1",
+        "essay-fcic-interview-part-2",
+        "yt-1CLhqjOzoyE"
+      ]
+    },
+    {
+      "id": "filings-and-accounting",
+      "label": "Reading filings and accounting",
+      "summary": "Backing out stock option costs, checking receivables and cash flow, and distrusting screens and others' figures.",
+      "sampleQuestion": "How should I adjust reported earnings for stock-based compensation?",
+      "sourceIds": [
+        "essay-scion-2001-q1-letter",
+        "essay-msn-strategy-lab-2001-part-1",
+        "essay-msn-strategy-lab-2001-part-2",
+        "essay-silicon-investor-value-investing-part-1",
+        "essay-silicon-investor-value-investing-part-4",
+        "essay-msn-strategy-lab-2001-2002",
+        "x-1987918650104283372"
+      ]
+    },
+    {
+      "id": "ai-capex-bubble",
+      "label": "AI capex and the AI bubble",
+      "summary": "Why AI spending is faith-based: ROIC trends, depreciation of chips, stock comp, and long-dated puts on Palantir.",
+      "sampleQuestion": "Why does Burry think hyperscaler AI capex is a bubble, and how is he betting on it?",
+      "sourceIds": [
+        "yt-nsE13fvjz18",
+        "essay-the-ai-revolution-is-here-will-the",
+        "x-1987918650104283372",
+        "x-1988778952299802818",
+        "x-1984067754270319052",
+        "x-2122322051440447848"
+      ]
+    },
+    {
+      "id": "concentration-and-risk",
+      "label": "Concentration, volatility and risk",
+      "summary": "Holding 10-25 stocks, treating volatility as opportunity, rules for averaging down, and judging results over five years.",
+      "sampleQuestion": "How many stocks should a concentrated value portfolio hold, and when do I average down?",
+      "sourceIds": [
+        "essay-scion-2000-annual-letter",
+        "essay-scion-2001-q1-letter",
+        "essay-scion-2001-q2-letter",
+        "essay-scion-2001-q3-letter",
+        "essay-silicon-investor-value-investing-part-3",
+        "essay-silicon-investor-value-investing-part-6",
+        "essay-silicon-investor-value-investing-part-8"
+      ]
+    },
+    {
+      "id": "contrarian-psychology",
+      "label": "Contrarian psychology and incentives",
+      "summary": "Following incentives and history, doing original research, and enduring opposition when standing alone.",
+      "sampleQuestion": "How do you keep conviction when investors and Wall Street say you're wrong?",
+      "sourceIds": [
+        "yt-1CLhqjOzoyE",
+        "essay-04burry-html",
+        "essay-michael-burry-transcript",
+        "essay-scion-2008-q1-letter",
+        "essay-foundations-my-summer-of-1994",
+        "essay-fcic-interview-part-2"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "Maximizing the upside means first minimizing the downside. Fear permanent capital loss, not missing a rally.",
+      "sourceIds": [
+        "essay-scion-2000-annual-letter",
+        "essay-msn-strategy-lab-2001-2002"
+      ]
+    },
+    {
+      "text": "Volatility is not risk; ill-conceived investment is. A wildly swinging 50-cent dollar beats a steady overpriced one.",
+      "sourceIds": [
+        "essay-scion-2001-q1-letter",
+        "essay-scion-2001-q2-letter",
+        "essay-scion-2001-q3-letter"
+      ]
+    },
+    {
+      "text": "Read the filings and compute the ratios yourself. Screens and other people's figures are superficial and misleading.",
+      "sourceIds": [
+        "essay-silicon-investor-value-investing-part-1",
+        "essay-msn-strategy-lab-2000-part-1",
+        "essay-michael-burry-transcript"
+      ]
+    },
+    {
+      "text": "If the IRS lets a company deduct it, it is a real cost. Stock comp can erase much of reported profit.",
+      "sourceIds": [
+        "essay-scion-2001-q1-letter",
+        "essay-msn-strategy-lab-2001-part-1",
+        "essay-the-ai-revolution-is-here-will-the"
+      ]
+    },
+    {
+      "text": "The point where credit is most lax marks the peak price of the asset. Watch lending standards to find a bubble's top.",
+      "sourceIds": [
+        "essay-michael-burry-transcript",
+        "essay-04burry-html"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "How does Burry decide a stock is cheap enough to buy?",
+      "answer": [
+        {
+          "text": "He values companies on free cash flow and enterprise value, including off-balance-sheet items, and ignores P/E. He calls ROE deceptive.",
+          "sourceIds": [
+            "essay-msn-strategy-lab-2000-part-1"
+          ]
+        },
+        {
+          "text": "He tries to buy at prices per share no acquirer could pay for the whole company, and holds cash when nothing qualifies.",
+          "sourceIds": [
+            "essay-scion-2001-annual-letter"
+          ]
+        },
+        {
+          "text": "He hunts 'ick' stocks and out-of-favor industries, where the market throws the baby out with the bathwater.",
+          "sourceIds": [
+            "essay-scion-2001-q3-letter",
+            "essay-msn-strategy-lab-2000-part-1"
+          ]
+        },
+        {
+          "text": "For net-nets he wants Graham's 2/3 of net net value, and uses EDGAR to cut a list of 15 down to one or none.",
+          "sourceIds": [
+            "essay-silicon-investor-value-investing-part-4"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Why is Burry bearish on the AI trade?",
+      "answer": [
+        {
+          "text": "He calls AI capex faith-based and FOMO-based: no one points to numbers that work, and end revenue grows at GDP rates.",
+          "sourceIds": [
+            "essay-the-ai-revolution-is-here-will-the"
+          ]
+        },
+        {
+          "text": "Hyperscalers extended the useful lives of chips that run on 2-3 year cycles, which understates depreciation and boosts earnings.",
+          "sourceIds": [
+            "x-1987918650104283372"
+          ]
+        },
+        {
+          "text": "He deducts buybacks used to offset stock comp from cash flow; on that basis Palantir historically makes nothing, and about half of Nvidia's profit goes to stock comp.",
+          "sourceIds": [
+            "yt-nsE13fvjz18",
+            "essay-the-ai-revolution-is-here-will-the"
+          ]
+        },
+        {
+          "text": "He bets with far out-of-the-money puts two years out: $9.2 million for the right to sell PLTR at $50 in 2027.",
+          "sourceIds": [
+            "yt-nsE13fvjz18",
+            "x-1988778952299802818"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How did Burry set up the subprime short?",
+      "answer": [
+        {
+          "text": "He read the securitization filings, then waited for lenders to offer the riskiest mortgages to the least qualified buyers.",
+          "sourceIds": [
+            "essay-04burry-html",
+            "essay-michael-burry-transcript"
+          ]
+        },
+        {
+          "text": "Borrowing thin tranches was impractical, so he bought cash-settled, pay-as-you-go CDS, mostly on BBB and BBB- tranches.",
+          "sourceIds": [
+            "essay-scion-2006-subprime-primer",
+            "essay-scion-2006-rmbs-cds-side-pockets-qa"
+          ]
+        },
+        {
+          "text": "He used six counterparties, avoided Lehman and Bear Stearns, and demanded daily collateral.",
+          "sourceIds": [
+            "essay-04burry-html",
+            "essay-fcic-interview-part-1"
+          ]
+        },
+        {
+          "text": "He expected no payoff in year one; the fund was down 17.36% in 2006 on CDS marks and he held.",
+          "sourceIds": [
+            "essay-scion-2006-subprime-primer",
+            "essay-scion-2006-q3-letter"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "essay-scion-2001-q1-letter",
+    "essay-scion-2006-subprime-primer",
+    "essay-the-ai-revolution-is-here-will-the",
+    "yt-nsE13fvjz18",
+    "essay-michael-burry-transcript",
+    "essay-scion-2000-annual-letter"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/2033996139310059520/QBXxwgye_400x400.jpg",
+    "alt": "Photo of Michael Burry"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/michaeljburry",
+      "label": "@michaeljburry"
+    },
+    {
+      "kind": "website",
+      "url": "https://cassandraunchained.substack.com"
+    },
+    {
+      "kind": "website",
+      "url": "https://michaeljburry.substack.com"
+    },
+    {
+      "kind": "website",
+      "url": "https://csinvesting.org"
+    },
+    {
+      "kind": "website",
+      "url": "https://siliconinvestor.com"
+    }
+  ],
+  "followers": {
+    "x": 2129110,
+    "asOf": "2026-11-17"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 38,
+    "xPostCount": 5,
+    "linkedinPostCount": 0,
+    "byType": {
+      "x_post": 5,
+      "linkedin_post": 0,
+      "x_article": 0,
+      "youtube": 4,
+      "podcast": 0,
+      "essay": 34
+    },
+    "transcriptMinutes": 65,
+    "dateRange": {
+      "from": "1996-12",
+      "to": "2026-11"
+    }
+  },
+  "createdAt": "2026-11-17T13:52:18.196Z",
+  "updatedAt": "2026-11-17T13:52:18.196Z",
+  "sources": [
+    {
+      "id": "yt-nsE13fvjz18",
+      "type": "youtube",
+      "title": "Michael Burry on the AI bubble: Palantir and Nvidia puts, capex history, and why he closed his fund",
+      "url": "https://www.youtube.com/watch?v=nsE13fvjz18",
+      "publishedAt": "2025-12-02",
+      "outlet": "Michael Lewis",
+      "durationSec": 2183,
+      "views": 181280,
+      "topicIds": [
+        "ai-capex-bubble"
+      ],
+      "excerpt": "In a rare interview with Michael Lewis, Burry explains his long-dated Palantir puts and compares AI capex to the dot-com fiber buildout. He argues passive money will make a US bear market worse. He al"
+    },
+    {
+      "id": "yt-1CLhqjOzoyE",
+      "type": "youtube",
+      "title": "How Burry shorted subprime: questions, conviction and standing alone (UCLA 2012 commencement)",
+      "url": "https://www.youtube.com/watch?v=1CLhqjOzoyE",
+      "publishedAt": "2012-06-20",
+      "outlet": "UCLA",
+      "durationSec": 1299,
+      "views": 927830,
+      "topicIds": [
+        "shorting-subprime",
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry's UCLA commencement speech traces how relentless question-asking led him from medicine to a bet against subprime. He covers the pain of negative carry and social pressure, his critique of mainst"
+    },
+    {
+      "id": "yt-2sWhvOaavTQ",
+      "type": "youtube",
+      "title": "Burry 2010: why he bought farmland and gold after closing his fund",
+      "url": "https://www.youtube.com/watch?v=2sWhvOaavTQ",
+      "publishedAt": "2010-09-07",
+      "outlet": "Bloomberg Originals",
+      "durationSec": 228,
+      "views": 665749,
+      "topicIds": [],
+      "excerpt": "In a 2010 Bloomberg interview, Burry says he is putting a significant share of his money into raw agricultural land with water, plus physical real estate and gold. He stays a value guy hunting special"
+    },
+    {
+      "id": "yt-bOP4Pt9jEXs",
+      "type": "youtube",
+      "title": "Burry on the 2010 housing aftermath: no one accepts blame and the market is artificial",
+      "url": "https://www.youtube.com/watch?v=bOP4Pt9jEXs",
+      "publishedAt": "2010-09-07",
+      "outlet": "Bloomberg Originals",
+      "durationSec": 177,
+      "views": 388535,
+      "topicIds": [],
+      "excerpt": "In a 2010 Bloomberg interview, Burry says the biggest problem after the crisis is a total abdication of personal responsibility, from borrowers to Congress. He calls housing an artificial market propp"
+    },
+    {
+      "id": "essay-04burry-html",
+      "type": "essay",
+      "title": "How Burry called the subprime bust from filings and bet against it with credit default swaps",
+      "url": "https://www.nytimes.com/2010/04/04/opinion/04burry.html",
+      "publishedAt": "2010-04-03",
+      "outlet": "www.nytimes.com",
+      "topicIds": [
+        "shorting-subprime",
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry's 2010 NYT op-ed rebuts Greenspan's claim that no one saw the housing bubble. He explains how filings research and lending-standard signals let him time the bust, how he limited counterparty ris"
+    },
+    {
+      "id": "essay-michael-burry-transcript",
+      "type": "essay",
+      "title": "How Burry spotted and shorted the subprime bubble by reading mortgage-pool filings (2011 Vanderbilt talk)",
+      "url": "https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript/",
+      "publishedAt": "2011-04-05",
+      "outlet": "news.vanderbilt.edu",
+      "topicIds": [
+        "shorting-subprime",
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry explains how he saw the housing collapse coming. He studied government policy and the private market's overreaction, then read mandatory securitization filings to find peak credit. He also cover"
+    },
+    {
+      "id": "essay-big-short-genius-says-another-crisis-is-coming-html",
+      "type": "essay",
+      "title": "Burry on the 2008 crisis aftermath: broken risk pricing, debt, and personal responsibility",
+      "url": "https://nymag.com/intelligencer/2015/12/big-short-genius-says-another-crisis-is-coming.html",
+      "publishedAt": "2015-12-28",
+      "outlet": "nymag.com",
+      "topicIds": [],
+      "excerpt": "In a 2015 email Q&A, Burry reflects on the crisis, why zero-rate policy broke risk pricing, and why borrowers must read the terms of \"free money.\" He also explains his water thesis: invest via food, n"
+    },
+    {
+      "id": "essay-the-ai-revolution-is-here-will-the",
+      "type": "essay",
+      "title": "How Burry argues the AI capex boom is a ROIC, depreciation and FOMO problem",
+      "url": "https://post.substack.com/p/the-ai-revolution-is-here-will-the",
+      "publishedAt": "2026-01-09",
+      "outlet": "post.substack.com",
+      "topicIds": [
+        "ai-capex-bubble"
+      ],
+      "excerpt": "In a Google-doc debate with Jack Clark and Dwarkesh Patel, Burry argues AI spending is faith-based and bounded by GDP-sized pies. He stresses ROIC trends, stock comp, short asset lives, and constructi"
+    },
+    {
+      "id": "essay-foundations-my-summer-of-1994",
+      "type": "essay",
+      "title": "How Burry used a 1994 hospital library to learn that incentives predict industry booms and busts",
+      "url": "https://michaeljburry.substack.com/p/foundations-my-summer-of-1994",
+      "publishedAt": "2026-01-01",
+      "outlet": "michaeljburry.substack.com",
+      "topicIds": [
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry recounts a med-student summer self-researching health care reimbursement history in the AHA library, then reprints his prize-winning 1994 paper. It shows his habit of using history and incentive"
+    },
+    {
+      "id": "essay-scion-2000-annual-letter",
+      "type": "essay",
+      "title": "Scion Value Fund 2000 letter: minimizing downside, concentration, and ignoring benchmarks and volatility",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-01-08",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "deep-value-margin-of-safety",
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry's first letter, covering Scion's first two months, sets out his philosophy. Maximize upside by minimizing downside through a margin of safety. Respond only to the value of individual investments"
+    },
+    {
+      "id": "essay-scion-2001-q1-letter",
+      "type": "essay",
+      "title": "Burry's Q1 2001 letter: hidden stock option costs in tech earnings, and why volatility is not risk",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-04-03",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "filings-and-accounting",
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry shows how to read cash flow statements to expose stock option compensation, using Adobe as a worked example where real earnings were about a tenth of reported. He also argues that volatility is "
+    },
+    {
+      "id": "essay-scion-2001-q2-letter",
+      "type": "essay",
+      "title": "Scion Q2 2001 letter: buying dollars at 50 cents, ignoring quarters, and digging into options accounting",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-07-03",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry explains why short-term results and the S&P benchmark are meaningless, why volatility is an opportunity rather than risk, and why he runs a concentrated, unhedged book. He also walks through opt"
+    },
+    {
+      "id": "essay-scion-2001-q3-letter",
+      "type": "essay",
+      "title": "Scion Q3 2001: how Burry averaged down into ick stocks and held airlines through September 11",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-10-02",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "deep-value-margin-of-safety",
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry explains a bad quarter driven by averaging down into a hated, very cheap stock and holding airline and hotel names on 9/11. He defends \"ick\" investing, a concentrated portfolio with low intrinsi"
+    },
+    {
+      "id": "essay-scion-2001-annual-letter",
+      "type": "essay",
+      "title": "Scion 2001 letter: buying stocks as businesses at deep discounts, holding cash, shorting only on original theses",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2002-01-06",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Burry's 2001 letter explains buying stocks as pieces of businesses at prices no acquirer would pay. It also covers holding cash when nothing is cheap, shorting rarely and only on original theses, and "
+    },
+    {
+      "id": "essay-scion-2006-q3-letter",
+      "type": "essay",
+      "title": "Scion Q3 2006 letter: how Burry held the subprime CDS short through mark-to-market losses",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-10-05",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "shorting-subprime"
+      ],
+      "excerpt": "Burry explains why the fund is down 17.36% in 2006 solely because of credit default swaps, yet he is more optimistic than ever. He details how he tracks subprime pools (delinquencies vs credit support"
+    },
+    {
+      "id": "essay-scion-2006-subprime-primer",
+      "type": "essay",
+      "title": "How Burry structured and explained Scion's subprime CDS short in 2006",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-11-07",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "shorting-subprime"
+      ],
+      "excerpt": "Burry walks investors through securitization mechanics, why he shorted thin mezzanine tranches via cash-settled, pay-as-you-go credit default swaps, and how timing around teaser-rate resets drove the "
+    },
+    {
+      "id": "essay-scion-2006-rmbs-cds-side-pockets-qa",
+      "type": "essay",
+      "title": "How Burry explained the subprime CDS short to Scion investors: structure, marks and side pockets",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2006-11-07",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "shorting-subprime"
+      ],
+      "excerpt": "Burry's November 2006 Q&A to Scion investors explains how his mortgage CDS shorts work: BBB tranches, trustees versus servicers, cash-settled contracts, and why he side-pockets them. It shows his skep"
+    },
+    {
+      "id": "essay-scion-2008-q1-letter",
+      "type": "essay",
+      "title": "Scion Q1 2008 letter: Black swans are predictable if you do the work",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2008-04-01",
+      "outlet": "Scion Capital",
+      "topicIds": [
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry rejects Taleb's view that crises are random: the subprime collapse, like the dot-com bust, was foreseeable to those who did the work. He also shows how he judged bank valuations amid opaque fina"
+    },
+    {
+      "id": "essay-fcic-interview-part-1",
+      "type": "essay",
+      "title": "FCIC interview, part 1: how Burry built the subprime CDS short and fought dealers over marks and collateral",
+      "url": "https://fcic.law.stanford.edu/interviews/view/14",
+      "publishedAt": "2010-05-18",
+      "outlet": "Financial Crisis Inquiry Commission",
+      "topicIds": [
+        "shorting-subprime"
+      ],
+      "excerpt": "Burry tells the FCIC how he went from stock picking to shorting subprime RMBS via CDS. He covers reading mortgage insurer filings, moral hazard in originate-and-sell lending, and negotiating daily col"
+    },
+    {
+      "id": "essay-fcic-interview-part-2",
+      "type": "essay",
+      "title": "Burry's FCIC interview pt 2: why he shorted AIG, avoided indices, and distrusted standardized derivatives",
+      "url": "https://fcic.law.stanford.edu/interviews/view/14",
+      "publishedAt": "2010-05-18",
+      "outlet": "Financial Crisis Inquiry Commission",
+      "topicIds": [
+        "shorting-subprime",
+        "contrarian-psychology"
+      ],
+      "excerpt": "Burry tells FCIC staff how WorldCom led him to credit default swaps, why he shorted AAA names like AIG over collateral, and why he avoided the AVX indices. He calls derivatives and originate-and-sell "
+    },
+    {
+      "id": "essay-msn-strategy-lab-2000-part-1",
+      "type": "essay",
+      "title": "How Burry bought road-kill stocks in 2000: margin of safety, EV/FCF, and adjusting for misleading data",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-01",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Burry's 2000 MSN Strategy Lab opener lays out his Graham-based value strategy: buy unpopular, best-of-breed companies near 52-week lows using enterprise value and free cash flow, hold 12-18 names, and"
+    },
+    {
+      "id": "essay-msn-strategy-lab-2000-part-2",
+      "type": "essay",
+      "title": "How Burry bought ugly, cheap stocks in 2000: Carnival, Huttig, Pixar, Deswell and a merger-arb exception",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-07",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Burry's August 2000 MSN Strategy Lab journal shows him buying hated, cash-generative stocks that trade near or below replacement value. He reads the 10-K, proxy and annual report, calls the company, a"
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-1",
+      "type": "essay",
+      "title": "How Burry hunted out-of-favor net-nets in 2001 and caught options-expense distortions at Adobe",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-03-09",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [
+        "filings-and-accounting"
+      ],
+      "excerpt": "Burry's 2001 MSN Strategy Lab journal shows him buying hated sectors with limit orders, favoring net-nets and event plays. He argues tech options compensation hides real costs, admits timing mistakes "
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-2",
+      "type": "essay",
+      "title": "How Burry dissected Cisco, Intel and Krispy Kreme in 2001: option dilution, big-bath write-offs, shorts",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-04-02",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [
+        "filings-and-accounting"
+      ],
+      "excerpt": "Burry's April 2001 Strategy Lab journal shows him treating stock options as a real expense, reading Cisco's and Intel's releases for hidden charges, and shorting overvalued names like GE, Kohl's and K"
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-part-3",
+      "type": "essay",
+      "title": "How Burry hunted cheap, catalyst-rich stocks and guarded against loss in the 2001 MSN Strategy Lab",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-05-23",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [],
+      "excerpt": "Burry's 2001 journal entries show him buying illiquid, orphaned stocks (Wellsford, Cascade, Mesaba, American Physicians) priced far below asset value, with a margin of safety. He warns the post-bubble"
+    },
+    {
+      "id": "essay-msn-strategy-lab-2001-2002",
+      "type": "essay",
+      "title": "Michael Burry's MSN Strategy Lab journals: shorting Magma, cheap Bachoco, and the Elan mea culpa",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2001-12-03",
+      "outlet": "MSN Money Strategy Lab",
+      "topicIds": [
+        "filings-and-accounting"
+      ],
+      "excerpt": "Burry's 2001-02 public portfolio journals show him avoiding market forecasts, holding cash rather than chasing rallies, and shorting the Magma IPO after reading its filings. He buys deep-value names l"
+    },
+    {
+      "id": "essay-vic-writeups-part-1",
+      "type": "essay",
+      "title": "How Burry hunted net-nets, spin-offs and post-bankruptcy equities on Value Investors Club",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-08-27",
+      "outlet": "Value Investors Club",
+      "topicIds": [],
+      "excerpt": "Four early VIC write-ups show Burry buying ignored, statistically absurd stocks: a debt-free net-net, a confusing spin-off, a Mexican chicken ADR at 2x free cash flow, and a post-bankruptcy equity hit"
+    },
+    {
+      "id": "essay-vic-writeups-part-2",
+      "type": "essay",
+      "title": "How Burry found deep-value setups in Quipp, ValueClick and Wellsford (VIC, 2000-2001)",
+      "url": "https://investorkurs.no/wp-content/uploads/2025/07/Michael-Burry-Investorletters.pdf",
+      "publishedAt": "2000-11-06",
+      "outlet": "Value Investors Club",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Three early Value Investors Club write-ups show Burry hunting for assets priced below cash or liquidation value. He sizes the margin of safety with EV/EBITDA, free cash flow and adjustments to book va"
+    },
+    {
+      "id": "essay-scion-letters-to-gamestop-2019",
+      "type": "essay",
+      "title": "How Burry pushed GameStop's board to finish its buyback and fix governance (2019)",
+      "url": "https://www.newsecurityanalysis.com/Control2023/ewExternalFiles/SCION-LettersTo-GME.pdf",
+      "publishedAt": "2019-08-16",
+      "outlet": "Scion Asset Management",
+      "topicIds": [],
+      "excerpt": "Two August 2019 letters from Burry to GameStop's board. He argues cash exceeded market cap, so completing the buyback would retire most shares. He also attacks poor capital allocation, a board lacking"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-1",
+      "type": "essay",
+      "title": "How young Burry did value investing on Silicon Investor, 1996-97: net-nets, margin of safety, shorts",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=588777",
+      "publishedAt": "1996-12-26",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "filings-and-accounting"
+      ],
+      "excerpt": "Early forum posts by Burry, then a self-taught physician, show him screening for cash-rich busted stocks, applying Graham's net-net and margin-of-safety rules, and checking cash flow and accounting. H"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-2",
+      "type": "essay",
+      "title": "How Burry did deep value in 1997: margin of safety, net-nets and balance sheet checks",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=1257449",
+      "publishedAt": "1997-04-24",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Young Burry's Silicon Investor posts show his early method. He used Graham-style margin of safety, bought beaten-down and overlooked stocks, and checked cash, buybacks and balance sheets. He distruste"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-3",
+      "type": "essay",
+      "title": "How young Burry invested in 1997-98: Silicon Investor posts on net-nets, Nike and market froth",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=2973104",
+      "publishedAt": "1997-12-15",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry's early forum posts show a Graham-style value investor who waits for his price, reads balance sheets for problems the Street hasn't priced, and refuses to buy hyped \"forever\" stocks. He sets con"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-4",
+      "type": "essay",
+      "title": "How Burry practiced value investing in 1998: net nets, concentration, and shorting Nike",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=3616933",
+      "publishedAt": "1998-03-05",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "filings-and-accounting"
+      ],
+      "excerpt": "Young Burry's Silicon Investor posts show filings-based work on Graham net nets, a concentrated 10-stock portfolio, admitting mistakes, and turning bearish as value candidates degraded. He distrusts \""
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-5",
+      "type": "essay",
+      "title": "How Burry practiced Graham value investing in 1998: margin of safety, USEC, and shorting Amazon",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=5124296",
+      "publishedAt": "1998-07-07",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "deep-value-margin-of-safety"
+      ],
+      "excerpt": "Young Burry's Silicon Investor posts from 1998 show him adjusting book value asset by asset, defining margin of safety, buying despised stocks, and taking painful losses. He also shorts Amazon as a ba"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-6",
+      "type": "essay",
+      "title": "How Burry invested in 1999: deep-value contrarian picks, averaging-down rules, and diversification",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=7290193",
+      "publishedAt": "1999-01-14",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "concentration-and-risk"
+      ],
+      "excerpt": "Young Burry's Silicon Investor posts show a contrarian bottom-fisher buying hated stocks (Brazil telcos, CompUSA, oil drillers, Loews). He sets explicit rules for averaging down, selling winners and c"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-7",
+      "type": "essay",
+      "title": "How young Burry did deep-value picking in 1999: Apple, Silverleaf, Loews, Champion Homes",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=9039971",
+      "publishedAt": "1999-04-20",
+      "outlet": "Silicon Investor",
+      "topicIds": [],
+      "excerpt": "Burry's 1999 forum posts show his early method: buy hated stocks on enterprise-value ratios, read filings for accounting warts, demand a catalyst and margin of safety, and refuse to clone Buffett. He "
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-8",
+      "type": "essay",
+      "title": "How Burry picked value stocks on Silicon Investor in 1999: contrarian rules, moats, early bubble doubts",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=10398827",
+      "publishedAt": "1999-07-06",
+      "outlet": "Silicon Investor",
+      "topicIds": [
+        "concentration-and-risk"
+      ],
+      "excerpt": "Burry's 1999 forum posts show a diversified, rules-driven contrarian value investor. He bought hated stocks, read 10-Ks and proxies, and demanded a moat behind any high ROE. He also doubted the dot-co"
+    },
+    {
+      "id": "essay-silicon-investor-value-investing-part-9",
+      "type": "essay",
+      "title": "How Burry invested in the dot-com bubble: new-lows rule, EVA, shorts, margin of safety",
+      "url": "https://www.siliconinvestor.com/readmsg.aspx?msgid=12244966",
+      "publishedAt": "1999-12-10",
+      "outlet": "Silicon Investor",
+      "topicIds": [],
+      "excerpt": "Michael Burry's Silicon Investor posts from 1999-2000 show his early process. He mixed deep-value screens, return-on-capital analysis and a \"sell on new lows\" rule. He shorted Amazon, Exodus and Pre-P"
+    },
+    {
+      "id": "x-2122322051440447848",
+      "type": "x_post",
+      "title": "in late 2025 (Q3 of FY2026), NVIDIA moved from counting revenue by billing or invoicing lo",
+      "url": "https://x.com/michaeljburry/status/2122322051440447848",
+      "publishedAt": "2026-11-16",
+      "outlet": "X",
+      "views": 131127,
+      "topicIds": [
+        "ai-capex-bubble"
+      ],
+      "excerpt": "in late 2025 (Q3 of FY2026), NVIDIA moved from counting revenue by billing or invoicing location to counting revenue by headquarters (HQ) location, a much less geographically informative methodology"
+    },
+    {
+      "id": "x-1984067754270319052",
+      "type": "x_post",
+      "title": "Sometimes, we see bubbles. Sometimes, there is something to do about it. Sometimes, the on",
+      "url": "https://x.com/michaeljburry/status/1984067754270319052",
+      "publishedAt": "2025-10-31",
+      "outlet": "X",
+      "views": 15365587,
+      "topicIds": [
+        "ai-capex-bubble"
+      ],
+      "excerpt": "Sometimes, we see bubbles.\nSometimes, there is something to do about it.\nSometimes, the only winning move is not to play. https://t.co/xNBSvjGgvs"
+    },
+    {
+      "id": "x-1987918650104283372",
+      "type": "x_post",
+      "title": "Understating depreciation by extending useful life of assets artificially boosts earnings ",
+      "url": "https://x.com/michaeljburry/status/1987918650104283372",
+      "publishedAt": "2025-11-10",
+      "outlet": "X",
+      "views": 5603893,
+      "topicIds": [
+        "filings-and-accounting",
+        "ai-capex-bubble"
+      ],
+      "excerpt": "Understating depreciation by extending useful life of assets artificially boosts earnings -one of the more common frauds of the modern era.\n\nMassively ramping capex through purchase of Nvidia chips/se"
+    },
+    {
+      "id": "x-1988778952299802818",
+      "type": "x_post",
+      "title": "So, I bought 50,000 of these things for $1.84. Each of those things is 100 doodads. So I s",
+      "url": "https://x.com/michaeljburry/status/1988778952299802818",
+      "publishedAt": "2025-11-13",
+      "outlet": "X",
+      "views": 8234683,
+      "topicIds": [
+        "ai-capex-bubble"
+      ],
+      "excerpt": "So, I bought 50,000 of these things for $1.84.\nEach of those things is 100 doodads. \nSo I spent $9,200,000, \n\nNot $912,000,000. @CNBC @WSJ @FT\n\nEach of those doodads let me sell $PLTR at $50 in 2027. "
+    },
+    {
+      "id": "x-1987685417890799877",
+      "type": "x_post",
+      "title": "Doesn’t surprise me one bit that Alex Karp and his “ontology” @PalantirTech cannot crack a",
+      "url": "https://x.com/michaeljburry/status/1987685417890799877",
+      "publishedAt": "2025-11-10",
+      "outlet": "X",
+      "views": 1733786,
+      "topicIds": [],
+      "excerpt": "Doesn’t surprise me one bit that Alex Karp and his “ontology” @PalantirTech cannot crack a simple 13F.\nA fundamental principle of any rigorous ontological/epistemological model - whether philosophical"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/michael-burry/mcp",
+    "serverName": "michael-burry-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search Michael Burry's principles on value investing, research, risk and spotting bubbles.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in Michael Burry's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

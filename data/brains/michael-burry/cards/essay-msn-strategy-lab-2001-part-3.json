@@ -1,0 +1,39 @@
+{
+  "id": "essay-msn-strategy-lab-2001-part-3",
+  "title": "How Burry hunted cheap, catalyst-rich stocks and guarded against loss in the 2001 MSN Strategy Lab",
+  "summary": "Burry's 2001 journal entries show him buying illiquid, orphaned stocks (Wellsford, Cascade, Mesaba, American Physicians) priced far below asset value, with a margin of safety. He warns the post-bubble market never went on sale, explains the breakeven trap, and admits his mistakes.",
+  "principles": [
+    {
+      "text": "Buy cheaply enough that any news is good news; forced sellers like arbitrageurs create the mispricing.",
+      "quote": "Buy stocks cheap enough and the news is bound to be good."
+    },
+    {
+      "text": "Margin of safety comes from prior bids and asset value well above the current price, not from forecasts.",
+      "quote": "with a trio of bidders willing to pay over $16 a share just a few months ago, there is a margin of safety here."
+    },
+    {
+      "text": "After speculative booms, declines often overshoot to absurd values, so don't assume the first drop is a bargain.",
+      "quote": "Speculative booms like the 1920s and the 1960s were followed not only by steep stock declines, but also by stocks falling to absurd values."
+    },
+    {
+      "text": "Hold no market view; \"I don't know\" doesn't sell, so Wall Street is biased toward confident bullish forecasts.",
+      "quote": "I continue to believe the prudent view is no market view."
+    },
+    {
+      "text": "Breakeven is not a conservative goal; chasing it with extra risk compounds losses, so investigate why you strayed from your method.",
+      "quote": "If one has lost 50%, one requires a 100% gain to break even."
+    },
+    {
+      "text": "Treat management's optimism like a car salesman's pitch and stay defensive when listening.",
+      "quote": "Think of management as a car salesman desperate to please."
+    }
+  ],
+  "topics": [
+    "value-investing",
+    "valuation",
+    "psychology",
+    "risk"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

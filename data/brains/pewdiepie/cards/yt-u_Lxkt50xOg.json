@@ -1,0 +1,39 @@
+{
+  "id": "yt-u_Lxkt50xOg",
+  "title": "How PewDiePie de-Googled his life with open-source and self-hosting",
+  "summary": "PewDiePie replaces Google services one by one: search, browser, email, phone OS, passwords, storage and AI. He uses privacy tools and self-hosted software on a Raspberry Pi and a Steam Deck. He is candid about which swaps were worth it and which were a hassle.",
+  "principles": [
+    {
+      "text": "Changing your search engine and browser takes two minutes, so don't be lazy about it.",
+      "quote": "I think just most people are either oblivious or lazy. So, I'm telling you now, don't be lazy."
+    },
+    {
+      "text": "There is almost always an open-source alternative, and it is often better. It just lacks a marketing budget.",
+      "quote": "I realized there's always an open-source alternative and a lot of times they're better. They just don't have a billion dollar budget to market themselves."
+    },
+    {
+      "text": "Putting unwanted apps in a separate phone profile makes using them intentional, so the phone feels like a tool again.",
+      "quote": "It feels intentional going there. I don't even see these apps when I use my phone on a regular basis."
+    },
+    {
+      "text": "Self-hosting is intimidating at first, but once you understand it, it becomes fun and replaces subscriptions.",
+      "quote": "once you start understanding how this works, it's really not that bad. If anything, it became super fun"
+    },
+    {
+      "text": "Use hardware you already have for self-hosting instead of buying more.",
+      "quote": "if you wanted to de Google, you can use whatever you have at your disposal. It shouldn't cost you any extra money."
+    },
+    {
+      "text": "His problem is with big tech in general: needless subscriptions, ads and lock-in. Hosting your own apps avoids them.",
+      "quote": "If I host my own apps, there's none of that."
+    }
+  ],
+  "topics": [
+    "technology",
+    "minimalism",
+    "learning",
+    "building"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

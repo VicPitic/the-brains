@@ -1,0 +1,39 @@
+{
+  "id": "essay-scion-2006-rmbs-cds-side-pockets-qa",
+  "title": "How Burry explained the subprime CDS short to Scion investors: structure, marks and side pockets",
+  "summary": "Burry's November 2006 Q&A to Scion investors explains how his mortgage CDS shorts work: BBB tranches, trustees versus servicers, cash-settled contracts, and why he side-pockets them. It shows his skepticism of counterparty incentives and of ABX as a proxy for his book.",
+  "principles": [
+    {
+      "text": "Know the plumbing: the trustee, not the servicer, decides tranche write-downs and pays cash flows.",
+      "quote": "As far as deciding when a tranche should be written down, this duty is left to the trustee rather than the servicer. It is the trustee, not the servicer, which administers cash flows to investors within the trust."
+    },
+    {
+      "text": "Short the thin, subordinated tranches; his book is concentrated in BBB- and BBB.",
+      "quote": "On a notional basis, 41.6% and 49.8% of our shorts are on BBB- and BBB tranches, respectively. The remaining are A-rated tranches."
+    },
+    {
+      "text": "Check deal-specific features, like swap protection, that make some pools less attractive shorts.",
+      "quote": "Not all pools have this feature, and all else equal pools with this feature tend to be less interesting as shorts."
+    },
+    {
+      "text": "Follow incentives: counterparties' interests may not align with yours, even without evidence of collusion.",
+      "quote": "I do not believe our counterparties best interests are necessarily aligned with the Funds’ best interests, and I feel it is the better part of prudence to maintain that opinion. I generally feel people follow the incentives before them."
+    },
+    {
+      "text": "Contract terms beat daily marks: pay-as-you-go CDS settle on write-downs, not on valuation.",
+      "quote": "These are cash-settle, pay-as-you-go contracts backed by the full credit of our counterparty. When the trustee reports a tranche has had write-downs, we will have the contractual right to payment from our counterparty."
+    },
+    {
+      "text": "Don't use an index as a proxy for your actual positions; the ABX looked little like his book.",
+      "quote": "The first ABX index was launched in early 2006, and the structure of the index bears very little resemblance to the Funds’ portfolio of mortgage shorts. I do not view any such index as a good proxy for the Funds’ positions."
+    }
+  ],
+  "topics": [
+    "shorting",
+    "research",
+    "risk",
+    "markets"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

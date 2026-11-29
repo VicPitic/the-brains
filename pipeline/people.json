@@ -1613,5 +1613,238 @@
       "search": "principles on leadership, strategy, company building and AI",
       "sourcesLabel": "interviews, fireside chats, commencement speeches and keynotes"
     }
+  },
+  {
+    "slug": "mrbeast",
+    "name": "MrBeast",
+    "x": "MrBeast",
+    "youtubeChannelQuery": null,
+    "youtubeQueries": [
+      "MrBeast interview",
+      "MrBeast Colin and Samir",
+      "MrBeast Lex Fridman",
+      "MrBeast Joe Rogan",
+      "MrBeast Diary of a CEO",
+      "MrBeast podcast how to go viral on YouTube",
+      "MrBeast thumbnails titles retention advice",
+      "Jimmy Donaldson interview Feastables business",
+      "MrBeast Jon Youshaei",
+      "MrBeast advice for small YouTubers"
+    ],
+    "sites": [],
+    "focus": {
+      "domain": "making videos people actually watch: YouTube strategy, ideas, titles and thumbnails, retention and storytelling, obsession and reinvesting everything, building a creator team and company (Beast Industries, Feastables), and philanthropy at scale",
+      "substance": "concrete YouTube, creator and business substance",
+      "topics": [
+        "youtube",
+        "content",
+        "thumbnails",
+        "retention",
+        "storytelling",
+        "creator-economy",
+        "obsession",
+        "team",
+        "philanthropy"
+      ],
+      "audience": "a creator or founder",
+      "xTerms": "(YouTube OR video OR videos OR thumbnail OR thumbnails OR title OR views OR retention OR creator OR creators OR subscribers OR Feastables OR business OR team OR hiring OR idea OR ideas OR viral OR audience OR advice OR learned)",
+      "search": "playbook on YouTube, virality, content and building a creator business",
+      "sourcesLabel": "interviews, podcasts and posts"
+    }
+  },
+  {
+    "slug": "mark-rober",
+    "name": "Mark Rober",
+    "x": "MarkRober",
+    "youtubeChannelQuery": null,
+    "youtubeQueries": [
+      "Mark Rober interview",
+      "Mark Rober Colin and Samir",
+      "Mark Rober Super Mario Effect TEDx",
+      "Mark Rober podcast NASA Apple engineer",
+      "Mark Rober CrunchLabs founder interview",
+      "Mark Rober how he makes YouTube videos storytelling",
+      "Mark Rober commencement speech MIT",
+      "Mark Rober creativity advice engineering",
+      "Mark Rober Jon Youshaei",
+      "Mark Rober talk"
+    ],
+    "sites": [],
+    "focus": {
+      "domain": "engineering and creative problem solving, making science and learning fun, storytelling and YouTube craft, video ideas and virality, lessons from NASA and Apple, building CrunchLabs, and reframing failure (the Super Mario Effect)",
+      "substance": "concrete engineering, creativity and creator substance",
+      "topics": [
+        "engineering",
+        "creativity",
+        "learning",
+        "science",
+        "storytelling",
+        "youtube",
+        "content",
+        "failure",
+        "education",
+        "creator-economy"
+      ],
+      "audience": "a creator, engineer or maker",
+      "xTerms": "(engineering OR engineer OR build OR built OR science OR learn OR learning OR video OR videos OR YouTube OR CrunchLabs OR NASA OR idea OR ideas OR creative OR creativity OR kids OR fail OR failure OR story)",
+      "search": "principles on engineering, creativity, storytelling and making science fun",
+      "sourcesLabel": "interviews, talks, podcasts and posts"
+    }
+  },
+  {
+    "slug": "pewdiepie",
+    "name": "PewDiePie",
+    "x": "pewdiepie",
+    "youtubeChannelQuery": null,
+    "youtubeQueries": [
+      "PewDiePie book review",
+      "PewDiePie philosophy stoicism",
+      "PewDiePie interview",
+      "PewDiePie advice life lessons",
+      "PewDiePie quitting YouTube retirement",
+      "PewDiePie Linux self hosting AI",
+      "PewDiePie learning to draw",
+      "PewDiePie learning Japanese",
+      "PewDiePie minimalism",
+      "PewDiePie Cold Ones podcast",
+      "PewDiePie YouTube career reflection",
+      "PewDiePie life in Japan"
+    ],
+    "sites": [],
+    "focus": {
+      "domain": "a long career on YouTube and stepping back from it, staying independent as a creator, reading and philosophy (Stoicism and beyond), learning new skills as an adult (drawing, Japanese, programming, Linux and self-hosted AI), minimalism, and a quiet life in Japan",
+      "substance": "concrete substance on creating, learning and living well",
+      "topics": [
+        "youtube",
+        "creator-economy",
+        "philosophy",
+        "stoicism",
+        "books",
+        "learning",
+        "minimalism",
+        "technology",
+        "lifestyle",
+        "creativity"
+      ],
+      "audience": "a creator or anyone trying to learn and live deliberately",
+      "xTerms": "()",
+      "search": "views on YouTube, philosophy, books, learning new skills and living simply",
+      "sourcesLabel": "his own videos, book reviews and interviews"
+    }
+  },
+  {
+    "slug": "michael-burry",
+    "name": "Michael Burry",
+    "x": "michaeljburry",
+    "youtubeChannelQuery": null,
+    "youtubeQueries": [
+      "Michael Burry interview",
+      "Michael Burry UCLA commencement speech",
+      "Michael Burry Vanderbilt talk",
+      "Michael Burry Bloomberg interview",
+      "Michael Burry Michael Lewis podcast Against the Rules",
+      "Michael Burry value investing lecture",
+      "Michael Burry testimony Financial Crisis Inquiry Commission",
+      "Michael Burry Scion Capital letters read",
+      "Michael Burry Cassandra Unchained",
+      "Michael Burry AI bubble Nvidia depreciation interview",
+      "Michael Burry water farmland investing interview",
+      "Michael Burry 60 Minutes OR CNBC full interview"
+    ],
+    "sites": [
+      {
+        "domain": "cassandraunchained.substack.com",
+        "search": "Michael Burry essays on investing, bubbles, AI capex, accounting, valuation and market history"
+      },
+      {
+        "domain": "michaeljburry.substack.com",
+        "search": "Michael Burry essays on investing, bubbles, accounting, valuation and market history"
+      },
+      {
+        "domain": "csinvesting.org",
+        "search": "Michael Burry Scion Capital letters, MSN Money value investing articles, case studies"
+      },
+      {
+        "domain": "siliconinvestor.com",
+        "search": "Michael Burry value investing posts"
+      }
+    ],
+    "focus": {
+      "domain": "value investing and contrarian thinking: finding ick and deep-value stocks, margin of safety, doing original primary research, reading filings and accounting closely, position sizing and concentration, shorting bubbles (subprime, AI capex), market history, and the psychology of standing alone",
+      "substance": "concrete investing substance",
+      "topics": [
+        "investing",
+        "value-investing",
+        "research",
+        "accounting",
+        "risk",
+        "bubbles",
+        "shorting",
+        "valuation",
+        "macro",
+        "psychology",
+        "markets"
+      ],
+      "audience": "an investor",
+      "xTerms": "(stock OR stocks OR market OR markets OR bubble OR value OR valuation OR earnings OR debt OR inflation OR short OR risk OR investors OR investing OR depreciation OR capex OR Fed OR recession OR crash OR accounting)",
+      "search": "principles on value investing, research, risk and spotting bubbles",
+      "sourcesLabel": "investor letters, essays, speeches, interviews and posts"
+    }
+  },
+  {
+    "slug": "fred-jean-bart",
+    "name": "Fred Jean-Bart",
+    "x": null,
+    "linkedin": "fjeanbart",
+    "youtubeChannelQuery": "Fred Jean-Bart",
+    "youtubeQueries": [
+      "Fred Jean-Bart affiliate marketing",
+      "Frederic Jean-Bart Performance Partners",
+      "Frederic Jean-Bart podcast affiliate",
+      "Fred Jean-Bart affiliate program ecommerce brands",
+      "Frederic Jean-Bart interview agency",
+      "Performance Partners affiliate agency Fred",
+      "Frederic Jean-Bart super affiliates DTC",
+      "Affiliate Nerd Out Fred Jean-Bart",
+      "Frederic Jean-Bart Thoughtful Entrepreneur",
+      "Frederic Jean-Bart Agency Uplift systems"
+    ],
+    "sites": [
+      {
+        "domain": "performancepartners.agency",
+        "search": "articles on affiliate marketing, affiliate program management, recruiting affiliates, commissions and DTC growth"
+      }
+    ],
+    "links": [
+      {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/@fredjeanbart",
+        "label": "YouTube"
+      },
+      {
+        "kind": "website",
+        "url": "https://performancepartners.agency",
+        "label": "Performance Partners"
+      }
+    ],
+    "focus": {
+      "domain": "affiliate marketing for ecommerce and DTC brands (recruiting and closing top affiliates, commission and deal structures, media buyers and content partners, affiliate networks and tracking, incrementality and ROI, running a program) and growing a performance-based agency (winning and keeping clients, pricing, systems, hiring and team)",
+      "substance": "concrete affiliate and agency-growth substance",
+      "topics": [
+        "affiliate",
+        "partnerships",
+        "agency",
+        "ecommerce",
+        "recruiting",
+        "commissions",
+        "clients",
+        "systems",
+        "retention"
+      ],
+      "audience": "a DTC brand operator, affiliate manager or agency founder",
+      "xTerms": "()",
+      "search": "playbooks on affiliate programs, partner recruitment and agency growth",
+      "sourcesLabel": "his own videos, podcast interviews and LinkedIn posts"
+    }
   }
 ]

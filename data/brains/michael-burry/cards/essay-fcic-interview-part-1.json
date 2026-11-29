@@ -1,0 +1,39 @@
+{
+  "id": "essay-fcic-interview-part-1",
+  "title": "FCIC interview, part 1: how Burry built the subprime CDS short and fought dealers over marks and collateral",
+  "summary": "Burry tells the FCIC how he went from stock picking to shorting subprime RMBS via CDS. He covers reading mortgage insurer filings, moral hazard in originate-and-sell lending, and negotiating daily collateral and wider NAV triggers to protect against counterparty risk.",
+  "principles": [
+    {
+      "text": "A thesis can start from a stock-picking question: homebuilder returns were inflated by land values, so he studied how housing was financed.",
+      "quote": "I decided that I didn’t think they were terribly attractive because they were benefiting tremendously from the increase in land values on their inventory and that this was contributing to a great extent on their returns."
+    },
+    {
+      "text": "Read the filings of adjacent industries (mortgage insurers) and chase what you don't understand, like bulk transactions.",
+      "quote": "I read their filings. I noted that they were getting involved in so-called insuring negotiation transactions or bulk transactions. So what the time I didn’t even know what they were so I said OK what are these"
+    },
+    {
+      "text": "Study the mortgage pools themselves, not just the headlines, then pair that with knowledge of derivatives history.",
+      "quote": "So I was watching these mortgage pools, and it came to a point where I paired my understanding of the derivatives markets to what I saw in the mortgage pools."
+    },
+    {
+      "text": "Look for broken incentives across a whole chain: agency risk, moral hazard and adverse selection in originate-and-sell lending.",
+      "quote": "I saw all kinds of problems with agency risk, moral hazard, and adverse selection throughout that entire process."
+    },
+    {
+      "text": "Negotiate terms hard to protect against counterparty risk: daily collateral, wider NAV triggers, near-equal thresholds, even as a new fund.",
+      "quote": "The reason that I demanded daily collaterals is because I thought to these could disappear very quickly overnight and it was protection against… It was me protecting against counterparty risk."
+    },
+    {
+      "text": "Do not rely on dealer marks blindly; question and protest them, and watch the indices for fairness.",
+      "quote": "we would attempt to be sure that we were being marked fairly so that we could collector collateral."
+    }
+  ],
+  "topics": [
+    "shorting",
+    "research",
+    "risk",
+    "markets"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

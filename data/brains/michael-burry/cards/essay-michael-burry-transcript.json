@@ -1,0 +1,39 @@
+{
+  "id": "essay-michael-burry-transcript",
+  "title": "How Burry spotted and shorted the subprime bubble by reading mortgage-pool filings (2011 Vanderbilt talk)",
+  "summary": "Burry explains how he saw the housing collapse coming. He studied government policy and the private market's overreaction, then read mandatory securitization filings to find peak credit. He also covers building the CDS short, fights with counterparties, standing alone against investors, and why individuals should think independently.",
+  "principles": [
+    {
+      "text": "Study how government actions trigger private-market overreactions; the biggest consequences are usually unforeseen.",
+      "quote": "my focus was on the interplay between the actions of our government, and the over‐reactions of the private market. The most important consequences, it seemed, were almost always unforeseen."
+    },
+    {
+      "text": "Find the top by watching credit standards: the laxest lending marks the peak price of the asset.",
+      "quote": "The point at which the provision of credit was most lax would mark the point of maximal price in the asset."
+    },
+    {
+      "text": "Primary-source filings are where the edge is: securitization disclosures revealed the deterioration others ignored.",
+      "quote": "Importantly, because subprime mortgages were being turned into securities, there were mandatory regulatory filings, and this is how I educated myself."
+    },
+    {
+      "text": "Prefer standardized, tradable instruments for a short to avoid contract and counterparty risk.",
+      "quote": "Bespoke one offs were full of contract and counterparty risk and were not my thing."
+    },
+    {
+      "text": "Expect severe doubt from credentialed critics and investors when you stand alone, and hold on if your analysis is right.",
+      "quote": "But I knew my analysis was correct, and not one of the detractors seemed to be able to get any of the details right. We retained the positions we could."
+    },
+    {
+      "text": "Societies can follow the wrong path for long; breaking from the social norm is fine and blind faith in anyone is unwise.",
+      "quote": "entire societies can and often do follow the wrong path for a very long time, and that there is nothing wrong with breaking from the social norm to ensure good outcomes."
+    }
+  ],
+  "topics": [
+    "bubbles",
+    "shorting",
+    "research",
+    "psychology"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}
