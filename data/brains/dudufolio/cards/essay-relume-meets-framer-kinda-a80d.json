@@ -1,0 +1,31 @@
+{
+  "id": "essay-relume-meets-framer-kinda-a80d",
+  "title": "How Dudu gets Relume wireframes into Framer without a native integration",
+  "summary": "Dudu shares a workaround: generate a sitemap and wireframe in Relume, export to Figma with the Relume plugin, then move it to Framer with Framer's HTML to Framer plugin. Designers can start sites without building from scratch.",
+  "principles": [
+    {
+      "text": "When two tools lack a native integration, bridge them through an intermediate: Relume to Figma to Framer.",
+      "quote": "there isn’t a native integration between [Relume Library](https://relume.io/?via=toolfolio&utm_campaign=relume-meets-framer-kinda&utm_medium=referral&utm_source=toolfolio.beehiiv.com)"
+    },
+    {
+      "text": "Start from wireframe components and translate them into your site builder instead of designing from a blank canvas.",
+      "quote": "You can build entire websites in Figma before translating those designs to"
+    },
+    {
+      "text": "AI-generated sitemaps and wireframes can serve as a customizable starting point for a website.",
+      "quote": "It will then generate a customizable Sitemap using AI and then proceed to provide wireframe designs based on the sitemap."
+    },
+    {
+      "text": "A fast wireframe-to-Framer workflow can save many hours.",
+      "quote": "This can easily save you 10+ hours"
+    }
+  ],
+  "topics": [
+    "design",
+    "tools",
+    "landing-pages",
+    "ai"
+  ],
+  "personIsSpeaker": true,
+  "quality": 2
+}

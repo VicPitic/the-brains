@@ -1846,5 +1846,52 @@
       "search": "playbooks on affiliate programs, partner recruitment and agency growth",
       "sourcesLabel": "his own videos, podcast interviews and LinkedIn posts"
     }
+  },
+  {
+    "slug": "dudufolio",
+    "name": "Dudu",
+    "x": "dudufolio",
+    "youtubeChannelQuery": null,
+    "youtubeQueries": [
+      "dudufolio",
+      "dudufolio Toolfolio interview",
+      "Shotbase Macfolio Toolfolio dudu"
+    ],
+    "sites": [
+      {
+        "domain": "toolfolio.beehiiv.com",
+        "search": "newsletter issues by dudu on building Toolfolio, design, tools and indie making"
+      }
+    ],
+    "links": [
+      {
+        "kind": "website",
+        "url": "https://shotbase.com",
+        "label": "Shotbase"
+      },
+      {
+        "kind": "website",
+        "url": "https://toolfolio.com",
+        "label": "Toolfolio"
+      }
+    ],
+    "focus": {
+      "domain": "UI and product design craft, landing pages, building and launching small products solo (Shotbase, Toolfolio, Macfolio), growing an audience on X, directories, sponsorships and affiliate income, and indie making",
+      "substance": "concrete design, audience and indie-product substance",
+      "topics": [
+        "design",
+        "landing-pages",
+        "audience",
+        "x-growth",
+        "indie-making",
+        "directories",
+        "sponsorships",
+        "tools"
+      ],
+      "audience": "a designer or indie maker",
+      "xTerms": "(design OR designer OR landing OR UI OR revenue OR MRR OR users OR launch OR shipped OR build OR building OR followers OR audience OR Toolfolio OR Shotbase OR Macfolio OR affiliate OR sponsor OR customers OR product OR pricing)",
+      "search": "takes on design, landing pages, growing on X and shipping indie products",
+      "sourcesLabel": "X posts, newsletters and interviews"
+    }
   }
 ]

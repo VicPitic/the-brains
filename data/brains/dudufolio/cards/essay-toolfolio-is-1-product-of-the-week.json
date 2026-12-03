@@ -1,0 +1,31 @@
+{
+  "id": "essay-toolfolio-is-1-product-of-the-week",
+  "title": "How Dudu launched OGfolio, an Open Graph image gallery born from running Toolfolio",
+  "summary": "Dudu announces OGfolio, a passion project that grew out of seeing many Open Graph images while maintaining Toolfolio. It is a filterable, free, no-account gallery meant to showcase favorites and inspire better OG images.",
+  "principles": [
+    {
+      "text": "Let side projects grow out of patterns you see while maintaining your main product.",
+      "quote": "OGfolio is a Passion Project which stemmed from maintaining Toolfolio and getting to see hundreds if not thousands of Open Graph images everyday!"
+    },
+    {
+      "text": "OG images are under-appreciated and deserve extra design effort, even though they only show when shared.",
+      "quote": "Due to their nature being seen only when shared on social media, I think they are under appreciated and this is what I wanna change with ogfolio!"
+    },
+    {
+      "text": "A curated gallery can showcase your favorites and push others to raise their craft.",
+      "quote": "have a place to showcase my favorites and inspire people to put in the extra effort to create beautiful OG images."
+    },
+    {
+      "text": "Remove friction: let people use features like favoriting for free without an account.",
+      "quote": "You can also favorite your favorite ones! -** **_No account required, 100% Free_"
+    }
+  ],
+  "topics": [
+    "launch",
+    "design",
+    "directories",
+    "indie-making"
+  ],
+  "personIsSpeaker": true,
+  "quality": 2
+}

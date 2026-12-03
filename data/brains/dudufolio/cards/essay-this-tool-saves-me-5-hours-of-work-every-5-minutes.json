@@ -1,0 +1,35 @@
+{
+  "id": "essay-this-tool-saves-me-5-hours-of-work-every-5-minutes",
+  "title": "How Dudu automated Toolfolio submissions and content tasks with Make.com and GPT",
+  "summary": "Dudu walks through three Make.com automations: processing Toolfolio tool suggestions, turning RSS items into social posts, and scraping pages for data and images. He estimates 20 links take about 5 minutes automated versus 5 hours by hand. The post carries a referral link to Make.com.",
+  "principles": [
+    {
+      "text": "Automate the repetitive checking in your product's workflow, such as reviewing every submitted tool link by hand.",
+      "quote": "It took too much time to check every single link just to get an idea of what each tool did."
+    },
+    {
+      "text": "Ask the GPT step for output with a fixed delimiter so it can be split into variables and sent to specific sheet cells.",
+      "quote": "We used ### in between them so we can split them up using the Tools Module into variables"
+    },
+    {
+      "text": "When source pages share a consistent structure, tell the AI which section to look in for each piece of data.",
+      "quote": "the URL is a CMS page that always has the same structure of information, which is why I’m telling GPT where to look."
+    },
+    {
+      "text": "Add error handling for missing items so one short input doesn't break the whole automation.",
+      "quote": "IF there is less than 5 Image links, **ignore**, and continue the flow. This is needed because otherwise it would break the whole automation."
+    },
+    {
+      "text": "Judge an automation by the manual time it removes across your whole backlog.",
+      "quote": "thats 125 hours of life that I don’t have to waste doing the same oring task over and over again."
+    }
+  ],
+  "topics": [
+    "productivity",
+    "tools",
+    "ai",
+    "directories"
+  ],
+  "personIsSpeaker": true,
+  "quality": 3
+}

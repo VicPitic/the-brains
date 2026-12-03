@@ -12,7 +12,7 @@ Add one to Claude, Cursor, ChatGPT or Codex. Every answer cites its source.
 [**brains.ceo**](https://brains.ceo) · [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml) · [How it works](#how-it-works) · [Run your own](#run-it-yourself)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff0083.svg)](LICENSE)
-[![Brains](https://img.shields.io/badge/brains-73-202020.svg)](https://brains.ceo)
+[![Brains](https://img.shields.io/badge/brains-74-202020.svg)](https://brains.ceo)
 [![MCP](https://img.shields.io/badge/MCP-streamable%20HTTP%20%2B%20OAuth-4a4a4a.svg)](https://modelcontextprotocol.io)
 
 <img src="docs/assets/home.png" alt="The Brains directory" width="900">
@@ -134,6 +134,7 @@ A roundtable puts a few people on one topic behind one connector, like `https://
 | [PewDiePie](https://brains.ceo/pewdiepie) | YouTuber for 15 years, now learning to draw and code from Japan. His own videos on books, philosophy, learning and living simply | 51 | n/a | 24 |
 | [Michael Burry](https://brains.ceo/michael-burry) | Scion founder who shorted subprime before 2008. **Investing brain**: Scion letters, MSN Strategy Lab articles, Silicon Investor posts, speeches and interviews on deep value, filings and bubbles | 38 | 5 | 1 |
 | [Fred Jean-Bart](https://brains.ceo/fred-jean-bart) | Co-founder and CEO of Performance Partners, an affiliate agency for DTC brands. **Affiliate brain**: recruiting top affiliates, deal structures, running a program and growing an agency | 59 | 80 | 10 |
+| [Dudu](https://brains.ceo/dudufolio) | Maker of Toolfolio, Macfolio and Shotbase (@dudufolio). Building distribution before product, directories, affiliate income, design and landing pages | 12 | 174 | n/a |
 
 Missing someone? [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml). The most-requested ones get built first.
 

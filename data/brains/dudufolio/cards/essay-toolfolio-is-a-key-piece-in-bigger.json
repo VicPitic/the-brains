@@ -1,0 +1,39 @@
+{
+  "id": "essay-toolfolio-is-a-key-piece-in-bigger",
+  "title": "How Dudu built Toolfolio as a distribution channel before building his own tools",
+  "summary": "Dudu explains flipping the usual order: build distribution first (Toolfolio directory), use its data to find ideas, then launch tools through it. He also covers monetization timing, directory workload, the limits of what a listing can do, and X's role.",
+  "principles": [
+    {
+      "text": "Build the distribution channel first, then use its data to pick ideas and market what you build through it.",
+      "quote": "I build a distribution channel, use the data to help me find a good idea, Build it and Market and distribute it using my own distribution center."
+    },
+    {
+      "text": "Scratch your own itch: enter a crowded space where existing options neglect quality and design, then see if others care.",
+      "quote": "Toolfolio as an idea began because of the lack of directories that:\n\n→ cared about the quality of the tools they added. \n→ cared about the design and user experience."
+    },
+    {
+      "text": "Ugly, rushed UI that works can still ship and move the numbers.",
+      "quote": "Those were so rushed they looked extremely ugly, but they worked and drastically increased email sign-ups!"
+    },
+    {
+      "text": "Gains usually come from many small changes adding up, not a single A/B test.",
+      "quote": "it’s usually many small changes that you do as you go that yield good results collectively."
+    },
+    {
+      "text": "A directory listing only brings users to the door; results depend heavily on how the tool's own site converts.",
+      "quote": "I can’t do much after a user lands on a tool’s website and many people do not realize that. Some websites convert like crazy..."
+    },
+    {
+      "text": "Running a directory is ongoing work: content, email, new listings, social, affiliates and sponsorships.",
+      "quote": "It actually takes a lot of time to keep it up-to-date with articles, guides, tutorials, news distributed through the website and through email"
+    }
+  ],
+  "topics": [
+    "directories",
+    "distribution",
+    "indie-making",
+    "x-growth"
+  ],
+  "personIsSpeaker": true,
+  "quality": 4
+}

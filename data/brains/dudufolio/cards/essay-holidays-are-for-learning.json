@@ -1,0 +1,39 @@
+{
+  "id": "essay-holidays-are-for-learning",
+  "title": "How Dudu uses holiday downtime to learn tools that fill execution gaps",
+  "summary": "Dudu argues that learning the right tools closes skill gaps and lets online builders execute. He shares Toolfolio's organic growth to 36,000 monthly visitors, his Make automation for triaging tool submissions, and picks including Jitter, Framer, Replo and Airtable.",
+  "principles": [
+    {
+      "text": "Spend time learning new tools and apply them to what you're passionate about; they fill the knowledge gaps that block execution.",
+      "quote": "Most importantly, they fill gap in our knowledge to execute"
+    },
+    {
+      "text": "Self-directed learning can outpace formal education, and it powered everything built with Toolfolio.",
+      "quote": "My college degree was in Advertising (I learned more in two months on YouTube)"
+    },
+    {
+      "text": "Automate the first pass on high-volume submissions with AI, but keep the final curation human to protect quality.",
+      "quote": "(I curate everything myself to make sure I’m recommending quality tools!)"
+    },
+    {
+      "text": "Toolfolio's growth to 36,000 monthly visitors came organically, through community and quality content, not paid ads.",
+      "quote": "No paid ads. Just the power of community, quality content, and the drive to help people like you find the right tools."
+    },
+    {
+      "text": "Choose a site builder by experience: Framer for beginners, Webflow for experienced builders needing dynamic multi-source sites.",
+      "quote": "If you’ve never had any experience with building websites, I’d recommend starting with Framer, its much easier of a learning curve"
+    },
+    {
+      "text": "Pick sponsors proactively, reaching out to tools you trust so quality stays high for users.",
+      "quote": "Unlike others, I reach out to tools to sponsor Toolfolio."
+    }
+  ],
+  "topics": [
+    "tools",
+    "directories",
+    "indie-making",
+    "sponsorships"
+  ],
+  "personIsSpeaker": true,
+  "quality": 3
+}

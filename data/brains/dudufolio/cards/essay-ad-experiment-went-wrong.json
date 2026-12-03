@@ -1,0 +1,39 @@
+{
+  "id": "essay-ad-experiment-went-wrong",
+  "title": "How Dudu ran a video-views ad experiment for Toolfolio that mostly missed",
+  "summary": "Dudu tested video-views ads on Meta and X as a cheap way to drive Toolfolio traffic. Reach was cheap (about $1 CPM) and followers grew by ~40, but views didn't turn into matching traffic. He concludes link-click objectives are probably better and mobile isn't ideal for his product.",
+  "principles": [
+    {
+      "text": "Cheap video views don't reliably become site traffic; a link-click objective is probably better if you want visits.",
+      "quote": "Link clicks objective is probably a better option than Video views"
+    },
+    {
+      "text": "Treat ads as continuous A/B testing of targeting, creative and placement until they resonate.",
+      "quote": "ads are a constant A/B test of targeting, creatives, placements etc."
+    },
+    {
+      "text": "Better optimized targeting, creative and placement make campaigns cheaper and more effective.",
+      "quote": "the better you optimize the aforementioned metrics, the cheaper and more effective your campaigns will be."
+    },
+    {
+      "text": "Match ad placement to the product; mobile-only ads were a poor fit for Toolfolio.",
+      "quote": "Mobile is not the best option for my product"
+    },
+    {
+      "text": "A raw screen recording can slightly beat a polished product video, so test rawer creative.",
+      "quote": "my screen recording (ad #2) outperformed the Product video (#1). The more raw the better?"
+    },
+    {
+      "text": "A failed experiment still pays off if you extract lessons; persist without shame.",
+      "quote": "No shame in that, its all about persistence."
+    }
+  ],
+  "topics": [
+    "marketing",
+    "distribution",
+    "directories",
+    "growth"
+  ],
+  "personIsSpeaker": true,
+  "quality": 3
+}

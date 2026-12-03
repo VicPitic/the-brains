@@ -1,0 +1,2411 @@
+{
+  "slug": "dudufolio",
+  "fetchedAt": "2026-12-03T14:36:10.125Z",
+  "sources": [
+    {
+      "id": "essay-toolfolio-is-a-key-piece-in-bigger",
+      "type": "essay",
+      "title": "Toolfolio is a key piece in bigger plan (interview)",
+      "url": "https://uncoverfaces.substack.com/p/toolfolio-is-a-key-piece-in-bigger",
+      "publishedAt": "2025-11-26",
+      "outlet": "uncoverfaces.substack.com",
+      "topics": [
+        "indie-making",
+        "distribution",
+        "directories"
+      ]
+    },
+    {
+      "id": "essay-ad-experiment-went-wrong",
+      "type": "essay",
+      "title": "Ad Experiment went Wrong",
+      "url": "https://toolfolio.beehiiv.com/p/ad-experiment-went-wrong",
+      "publishedAt": "2024-10-30",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "marketing"
+      ]
+    },
+    {
+      "id": "essay-holidays-are-for-learning",
+      "type": "essay",
+      "title": "Holidays are for learning",
+      "url": "https://toolfolio.beehiiv.com/p/holidays-are-for-learning",
+      "publishedAt": "2024-12-20",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "tools",
+        "productivity"
+      ]
+    },
+    {
+      "id": "essay-i-m-super-excited-for-2025",
+      "type": "essay",
+      "title": "I'm super excited for 2025 (2024 recap)",
+      "url": "https://toolfolio.beehiiv.com/p/i-m-super-excited-for-2025",
+      "publishedAt": "2024-12-27",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "directories",
+        "growth"
+      ]
+    },
+    {
+      "id": "essay-i-ll-let-you-in-on-a-little-secret",
+      "type": "essay",
+      "title": "I'll let you in on a little secret (3.3M impressions on a new channel)",
+      "url": "https://toolfolio.beehiiv.com/p/i-ll-let-you-in-on-a-little-secret",
+      "publishedAt": "2024-12-30",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "audience",
+        "growth"
+      ]
+    },
+    {
+      "id": "essay-this-tool-saves-me-5-hours-of-work-every-5-minutes",
+      "type": "essay",
+      "title": "This Tool Saves me 5 hours of work every 5 MINUTES",
+      "url": "https://toolfolio.beehiiv.com/p/this-tool-saves-me-5-hours-of-work-every-5-minutes",
+      "publishedAt": "2024-10-15",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "productivity",
+        "tools"
+      ]
+    },
+    {
+      "id": "essay-using-chatgpt-to-generate-local-leads",
+      "type": "essay",
+      "title": "Using ChatGPT to Generate Local Leads",
+      "url": "https://toolfolio.beehiiv.com/p/using-chatgpt-to-generate-local-leads",
+      "publishedAt": "2024-10-11",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "sales",
+        "ai"
+      ]
+    },
+    {
+      "id": "essay-best-screenshot-tools-for-mac-comparison",
+      "type": "essay",
+      "title": "Best Screenshot Tools for Mac (Comparison)",
+      "url": "https://toolfolio.beehiiv.com/p/best-screenshot-tools-for-mac-comparison",
+      "publishedAt": "2024-11-20",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "essay-lemon-squeezy-vs-gumroad",
+      "type": "essay",
+      "title": "Lemon Squeezy vs Gumroad",
+      "url": "https://toolfolio.beehiiv.com/p/lemon-squeezy-vs-gumroad",
+      "publishedAt": "2024-10-20",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "tools",
+        "pricing"
+      ]
+    },
+    {
+      "id": "essay-productive-value-articles-coming-soon",
+      "type": "essay",
+      "title": "Productive Value Articles Coming Soon",
+      "url": "https://toolfolio.beehiiv.com/p/productive-value-articles-coming-soon",
+      "publishedAt": "2024-10-06",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "essay-toolfolio-is-1-product-of-the-week",
+      "type": "essay",
+      "title": "Toolfolio is #1 Product of the Week (OGfolio launch)",
+      "url": "https://toolfolio.beehiiv.com/p/toolfolio-is-1-product-of-the-week",
+      "publishedAt": "2025-05-12",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "launch",
+        "design"
+      ]
+    },
+    {
+      "id": "essay-relume-meets-framer-kinda-a80d",
+      "type": "essay",
+      "title": "Relume meets Framer, kinda",
+      "url": "https://toolfolio.beehiiv.com/p/relume-meets-framer-kinda-a80d",
+      "publishedAt": "2024-11-27",
+      "outlet": "toolfolio.beehiiv.com",
+      "topics": [
+        "design",
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1824045454935392419",
+      "type": "x_post",
+      "title": "Websites need to have a Max width opening a full width website on a 27-inch monitor is not",
+      "url": "https://x.com/dudufolio/status/1824045454935392419",
+      "publishedAt": "2024-08-15",
+      "outlet": "X",
+      "views": 63503,
+      "likes": 463,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1890774944209928202",
+      "type": "x_post",
+      "title": "Im not a designer at least not the designer that focus on UI as much I'm not trying to pus",
+      "url": "https://x.com/dudufolio/status/1890774944209928202",
+      "publishedAt": "2025-02-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 147,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1970137395111580049",
+      "type": "x_post",
+      "title": "Here's my beef IMO You can't just design a high-converting landing page and deliver it. It",
+      "url": "https://x.com/dudufolio/status/1970137395111580049",
+      "publishedAt": "2025-09-22",
+      "outlet": "X",
+      "views": 0,
+      "likes": 155,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1797643354098016714",
+      "type": "x_post",
+      "title": "It's 20X time harder designing for clients than it is for yourself",
+      "url": "https://x.com/dudufolio/status/1797643354098016714",
+      "publishedAt": "2024-06-03",
+      "outlet": "X",
+      "views": 0,
+      "likes": 59,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1882797822891753646",
+      "type": "x_post",
+      "title": "I judge products by their design I go through hundreds of websites every month to add to T",
+      "url": "https://x.com/dudufolio/status/1882797822891753646",
+      "publishedAt": "2025-01-24",
+      "outlet": "X",
+      "views": 0,
+      "likes": 45,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-2032171646979645602",
+      "type": "x_post",
+      "title": "The first 10 seconds of the video showcase why I love the UXUI of @floraai https://t.co/Fv",
+      "url": "https://x.com/dudufolio/status/2032171646979645602",
+      "publishedAt": "2026-03-12",
+      "outlet": "X",
+      "views": 0,
+      "likes": 184,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1812886174677049389",
+      "type": "x_post",
+      "title": "In my head, I call this the olive oil effect Everything from consumables to tech in the ne",
+      "url": "https://x.com/dudufolio/status/1812886174677049389",
+      "publishedAt": "2024-07-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-2119452190947389703",
+      "type": "x_post",
+      "title": "you know when you open an app and can tell someone really gave a shit? that's what we're b",
+      "url": "https://x.com/dudufolio/status/2119452190947389703",
+      "publishedAt": "2026-11-08",
+      "outlet": "X",
+      "views": 0,
+      "likes": 23,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-2044799878878933168",
+      "type": "x_post",
+      "title": "Design agencies should also sell software Brand designers are already building their own m",
+      "url": "https://x.com/dudufolio/status/2044799878878933168",
+      "publishedAt": "2026-04-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 38,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-2033659104598585407",
+      "type": "x_post",
+      "title": "the plot thickens @dorukkavcioglu literally whipped up this awesome micro tool to test dif",
+      "url": "https://x.com/dudufolio/status/2033659104598585407",
+      "publishedAt": "2026-03-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 72,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1903484179263770961",
+      "type": "x_post",
+      "title": "I think I've been misleading Toolfolio V2's biggest changes are in experience and feel (mo",
+      "url": "https://x.com/dudufolio/status/1903484179263770961",
+      "publishedAt": "2025-03-22",
+      "outlet": "X",
+      "views": 0,
+      "likes": 22,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1865093951008526662",
+      "type": "x_post",
+      "title": "by using Toolfolio daily I made a UX improvement for something that was bothering me if it",
+      "url": "https://x.com/dudufolio/status/1865093951008526662",
+      "publishedAt": "2024-12-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1898135709094949085",
+      "type": "x_post",
+      "title": "Use your friends One of the most insightful tests to see where ur website could improve in",
+      "url": "https://x.com/dudufolio/status/1898135709094949085",
+      "publishedAt": "2025-03-07",
+      "outlet": "X",
+      "views": 0,
+      "likes": 23,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1829146997099569292",
+      "type": "x_post",
+      "title": "Toolfolio Update for 16-inch or Higher screen sizes Took my own advice and introduced a ne",
+      "url": "https://x.com/dudufolio/status/1829146997099569292",
+      "publishedAt": "2024-08-29",
+      "outlet": "X",
+      "views": 0,
+      "likes": 6,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1750308568140484870",
+      "type": "x_post",
+      "title": "Underrated UX Practice: Having a Scroll-Progress-Bar in Blogs or Long Pages https://t.co/u",
+      "url": "https://x.com/dudufolio/status/1750308568140484870",
+      "publishedAt": "2024-01-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 2,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1786489560832135241",
+      "type": "x_post",
+      "title": "Preview Youtube Thumbnails Prior to Posting Tools You Need to Know About - (Day 110)",
+      "url": "https://x.com/dudufolio/status/1786489560832135241",
+      "publishedAt": "2024-05-03",
+      "outlet": "X",
+      "views": 0,
+      "likes": 24,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1827287943096025262",
+      "type": "x_post",
+      "title": "What is it about framer sites that scream that they were made in framer ? Has to be someth",
+      "url": "https://x.com/dudufolio/status/1827287943096025262",
+      "publishedAt": "2024-08-24",
+      "outlet": "X",
+      "views": 0,
+      "likes": 54,
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "x-1967266768164114876",
+      "type": "x_post",
+      "title": "Webflow + Rive + Taste = one of the best landing pages I've seen https://t.co/1WWcDEsEXL",
+      "url": "https://x.com/dudufolio/status/1967266768164114876",
+      "publishedAt": "2025-09-14",
+      "outlet": "X",
+      "views": 490419,
+      "likes": 7564,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1803067022252576829",
+      "type": "x_post",
+      "title": "So Nobody is gonna talk about this Hero Section? Love the Web design of @LumaLabsAI https:",
+      "url": "https://x.com/dudufolio/status/1803067022252576829",
+      "publishedAt": "2024-06-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 218,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1794454161112584298",
+      "type": "x_post",
+      "title": "Copy is as Important as Design Tools You Need to Know About - (Day 132)",
+      "url": "https://x.com/dudufolio/status/1794454161112584298",
+      "publishedAt": "2024-05-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 209,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1873369063872762088",
+      "type": "x_post",
+      "title": "simplicity is key a page with 1 CTA will get more CTR than a page with 2 similar to a funn",
+      "url": "https://x.com/dudufolio/status/1873369063872762088",
+      "publishedAt": "2024-12-29",
+      "outlet": "X",
+      "views": 0,
+      "likes": 25,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1882076984387539212",
+      "type": "x_post",
+      "title": "Now I understand why some YouTube Thumbnails can cost $200+ Below are links of tool listin",
+      "url": "https://x.com/dudufolio/status/1882076984387539212",
+      "publishedAt": "2025-01-22",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-2005047535765721268",
+      "type": "x_post",
+      "title": "My advice to all Featured or Boosted Placements on Toolfolio is to always keep it simple P",
+      "url": "https://x.com/dudufolio/status/2005047535765721268",
+      "publishedAt": "2025-12-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 16,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1850934933260480952",
+      "type": "x_post",
+      "title": "Real Life Example why OG images Matter Yesterday, @Mike_Andreuzza Commented his cool Color",
+      "url": "https://x.com/dudufolio/status/1850934933260480952",
+      "publishedAt": "2024-10-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 12,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1871334009869135984",
+      "type": "x_post",
+      "title": "Everything is hook and story YT: Thumbnails+ intro ->story Music: Cover +intro-> story Web",
+      "url": "https://x.com/dudufolio/status/1871334009869135984",
+      "publishedAt": "2024-12-23",
+      "outlet": "X",
+      "views": 0,
+      "likes": 24,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1975185599876456841",
+      "type": "x_post",
+      "title": "this is literally the result of adding an email capture where it matters by looking at the",
+      "url": "https://x.com/dudufolio/status/1975185599876456841",
+      "publishedAt": "2025-10-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 23,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1986447493656191359",
+      "type": "x_post",
+      "title": "This pop-up brought it 4.4K Subscribers since added on Toolfolio lesson is that you never ",
+      "url": "https://x.com/dudufolio/status/1986447493656191359",
+      "publishedAt": "2025-11-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 55,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1897695623601705179",
+      "type": "x_post",
+      "title": "Optimizing your Funnel + User Flow> Marketing think about it logically Case 1 : going heav",
+      "url": "https://x.com/dudufolio/status/1897695623601705179",
+      "publishedAt": "2025-03-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 22,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1870481147093713074",
+      "type": "x_post",
+      "title": "Lately I've been thinking Robust funnels & Automations are more Important than Marketing i",
+      "url": "https://x.com/dudufolio/status/1870481147093713074",
+      "publishedAt": "2024-12-21",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-1851316031689515047",
+      "type": "x_post",
+      "title": "Not a fan of Apple using substantially more copy on its website It used to be so much bett",
+      "url": "https://x.com/dudufolio/status/1851316031689515047",
+      "publishedAt": "2024-10-29",
+      "outlet": "X",
+      "views": 0,
+      "likes": 99,
+      "topics": [
+        "landing-pages"
+      ]
+    },
+    {
+      "id": "x-2029959470642569313",
+      "type": "x_post",
+      "title": "This is so fucking true Started posting on X/Twitter Jan 2024 with 0 followers from Jan ->",
+      "url": "https://x.com/dudufolio/status/2029959470642569313",
+      "publishedAt": "2026-03-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 196,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1999521377460634031",
+      "type": "x_post",
+      "title": "So tired of this app Why do I have to ragebait for people to see my posts when I have 17 f",
+      "url": "https://x.com/dudufolio/status/1999521377460634031",
+      "publishedAt": "2025-12-12",
+      "outlet": "X",
+      "views": 0,
+      "likes": 236,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-2011416601049125029",
+      "type": "x_post",
+      "title": "My X reach is now inversely proportional to how much money I make W https://t.co/XBbl1qrpR",
+      "url": "https://x.com/dudufolio/status/2011416601049125029",
+      "publishedAt": "2026-01-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 236,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1807835196751769781",
+      "type": "x_post",
+      "title": "I honestly think these Background or Pantone Color Posts are actually hurting your Account",
+      "url": "https://x.com/dudufolio/status/1807835196751769781",
+      "publishedAt": "2024-07-01",
+      "outlet": "X",
+      "views": 0,
+      "likes": 31,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1779574213424058466",
+      "type": "x_post",
+      "title": "My best Advice for Growing on X - The Algorithm is Open Source - People Think & Feel in Si",
+      "url": "https://x.com/dudufolio/status/1779574213424058466",
+      "publishedAt": "2024-04-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 29,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1795510365763117466",
+      "type": "x_post",
+      "title": "\"The New Algorithm gives Exposure to Smaller accounts\" Meanwhile, showed an Org.account (I",
+      "url": "https://x.com/dudufolio/status/1795510365763117466",
+      "publishedAt": "2024-05-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 34,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1794425340867317760",
+      "type": "x_post",
+      "title": "This is Why you should share your work Here's what happened when I did: - ~60 followers in",
+      "url": "https://x.com/dudufolio/status/1794425340867317760",
+      "publishedAt": "2024-05-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 32,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1786744807743705149",
+      "type": "x_post",
+      "title": "Creators preaching community Yet only respond to comments and dms only when A) they can ma",
+      "url": "https://x.com/dudufolio/status/1786744807743705149",
+      "publishedAt": "2024-05-04",
+      "outlet": "X",
+      "views": 0,
+      "likes": 51,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1852129270585286678",
+      "type": "x_post",
+      "title": "Marketing is saying one thing 100 times (+memes), not saying 100 things once",
+      "url": "https://x.com/dudufolio/status/1852129270585286678",
+      "publishedAt": "2024-10-31",
+      "outlet": "X",
+      "views": 0,
+      "likes": 40,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1835657675822051459",
+      "type": "x_post",
+      "title": "\"Marketing is Saying one thing 100 times Not saying 100 things once\" If you're not annoyin",
+      "url": "https://x.com/dudufolio/status/1835657675822051459",
+      "publishedAt": "2024-09-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 21,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1838142022093320661",
+      "type": "x_post",
+      "title": "X is the type of place where you meet people making brain rot content and find out they're",
+      "url": "https://x.com/dudufolio/status/1838142022093320661",
+      "publishedAt": "2024-09-23",
+      "outlet": "X",
+      "views": 0,
+      "likes": 45,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1974805335132012913",
+      "type": "x_post",
+      "title": "being anonymous is awesome IRL people think I'm unemployed Internet people think I'm fat a",
+      "url": "https://x.com/dudufolio/status/1974805335132012913",
+      "publishedAt": "2025-10-05",
+      "outlet": "X",
+      "views": 38144,
+      "likes": 465,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1869021805102674267",
+      "type": "x_post",
+      "title": "If you use your competitors posts to promote your product ngmi",
+      "url": "https://x.com/dudufolio/status/1869021805102674267",
+      "publishedAt": "2024-12-17",
+      "outlet": "X",
+      "views": 0,
+      "likes": 14,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-2028151119743008988",
+      "type": "x_post",
+      "title": "Reddit's culture is essentially people that dont want to be sold to But will buy if u ment",
+      "url": "https://x.com/dudufolio/status/2028151119743008988",
+      "publishedAt": "2026-03-01",
+      "outlet": "X",
+      "views": 0,
+      "likes": 40,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1828077059437978033",
+      "type": "x_post",
+      "title": "so what you're saying is - I share awesome tools with people - help indie hackers gain tra",
+      "url": "https://x.com/dudufolio/status/1828077059437978033",
+      "publishedAt": "2024-08-26",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-2029567649475166450",
+      "type": "x_post",
+      "title": "Negative Timeline Filters would've been 10X better The problem with the algorithm isn't th",
+      "url": "https://x.com/dudufolio/status/2029567649475166450",
+      "publishedAt": "2026-03-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-2040430579615744046",
+      "type": "x_post",
+      "title": "2 years of hiding my face Today I'm revealing it on Toolfolio's 2nd Birthday https://t.co/",
+      "url": "https://x.com/dudufolio/status/2040430579615744046",
+      "publishedAt": "2026-04-04",
+      "outlet": "X",
+      "views": 0,
+      "likes": 448,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1822627281489043771",
+      "type": "x_post",
+      "title": "I guess people are sleeping on Telegram Channels and tbh so am I, some people shared toolf",
+      "url": "https://x.com/dudufolio/status/1822627281489043771",
+      "publishedAt": "2024-08-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 16,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1770840492990754945",
+      "type": "x_post",
+      "title": "Got 12 New Email Sign-ups after posting this Kinda Crazy that a Month ago I would've only ",
+      "url": "https://x.com/dudufolio/status/1770840492990754945",
+      "publishedAt": "2024-03-21",
+      "outlet": "X",
+      "views": 0,
+      "likes": 6,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1830296247833342076",
+      "type": "x_post",
+      "title": "Update #1: Started Exploring other Platforms to add to the Traffic Funnel I will be experi",
+      "url": "https://x.com/dudufolio/status/1830296247833342076",
+      "publishedAt": "2024-09-01",
+      "outlet": "X",
+      "views": 0,
+      "likes": 54,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1761454891778634031",
+      "type": "x_post",
+      "title": "Ive Been Sharing tools everyday for 41 Days ...and wow there a shitload of amazing tools r",
+      "url": "https://x.com/dudufolio/status/1761454891778634031",
+      "publishedAt": "2024-02-24",
+      "outlet": "X",
+      "views": 0,
+      "likes": 7,
+      "topics": [
+        "x-growth"
+      ]
+    },
+    {
+      "id": "x-1828806956733038620",
+      "type": "x_post",
+      "title": "It used to be: Idea ---> Product ---> Establish Distribution Channel It's shifting to: Est",
+      "url": "https://x.com/dudufolio/status/1828806956733038620",
+      "publishedAt": "2024-08-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 27,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1862902432952418338",
+      "type": "x_post",
+      "title": "Common denominator of all successful products is distribution There's no AI for that (yet)",
+      "url": "https://x.com/dudufolio/status/1862902432952418338",
+      "publishedAt": "2024-11-30",
+      "outlet": "X",
+      "views": 0,
+      "likes": 20,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1939679951898243425",
+      "type": "x_post",
+      "title": "Distribution was and always will be the moat You can only vibe distribution up to a point ",
+      "url": "https://x.com/dudufolio/status/1939679951898243425",
+      "publishedAt": "2025-06-30",
+      "outlet": "X",
+      "views": 0,
+      "likes": 16,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1936812936778969243",
+      "type": "x_post",
+      "title": "the amount of good tools with inexistent marketing is staggering sometimes I just wanna st",
+      "url": "https://x.com/dudufolio/status/1936812936778969243",
+      "publishedAt": "2025-06-22",
+      "outlet": "X",
+      "views": 0,
+      "likes": 12,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-1982849237734789524",
+      "type": "x_post",
+      "title": ">be doodoo >Follow a random stranger on the internet >Pay that stranger to sponsor his wed",
+      "url": "https://x.com/dudufolio/status/1982849237734789524",
+      "publishedAt": "2025-10-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 65,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-2066174915661758549",
+      "type": "x_post",
+      "title": "~36 hrs ago we migrated Toolfolio V2 -> V3 No Launch Video, No Email announcement, No Post",
+      "url": "https://x.com/dudufolio/status/2066174915661758549",
+      "publishedAt": "2026-06-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 89,
+      "topics": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "x-2054948604444340569",
+      "type": "x_post",
+      "title": "Companies on Toolfolio V3 will have their own dashboard Instead of just sending clicks to ",
+      "url": "https://x.com/dudufolio/status/2054948604444340569",
+      "publishedAt": "2026-05-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 60,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2064331017406583033",
+      "type": "x_post",
+      "title": "Millions of people Discovered Software on Toolfolio Ok, 1.5M+, but its still in the Millio",
+      "url": "https://x.com/dudufolio/status/2064331017406583033",
+      "publishedAt": "2026-06-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 60,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2076648437383061792",
+      "type": "x_post",
+      "title": "I seriously need to reconsider Toolfolio's prices we're currently guaranteeing $0.5-1 CPC ",
+      "url": "https://x.com/dudufolio/status/2076648437383061792",
+      "publishedAt": "2026-07-13",
+      "outlet": "X",
+      "views": 0,
+      "likes": 39,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2046247468744986996",
+      "type": "x_post",
+      "title": "Macfolio 48-hr post launch results: - 6.2K Visitors (20% USA, 15% India, 5% UK) - Top 3 So",
+      "url": "https://x.com/dudufolio/status/2046247468744986996",
+      "publishedAt": "2026-04-20",
+      "outlet": "X",
+      "views": 0,
+      "likes": 65,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1795887927907492212",
+      "type": "x_post",
+      "title": "People underestimate the amount of time it takes me to update the @toolfolio Inventory - I",
+      "url": "https://x.com/dudufolio/status/1795887927907492212",
+      "publishedAt": "2024-05-29",
+      "outlet": "X",
+      "views": 0,
+      "likes": 43,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1980641814639214743",
+      "type": "x_post",
+      "title": "TOOLFOLIO UPDATE I've paused free Tool submissions for the rest of 2025 (possibly indefini",
+      "url": "https://x.com/dudufolio/status/1980641814639214743",
+      "publishedAt": "2025-10-21",
+      "outlet": "X",
+      "views": 0,
+      "likes": 27,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2039686574758056274",
+      "type": "x_post",
+      "title": "Being Listed on Toolfolio also has indirect benefits - Influencer/content creators: Popula",
+      "url": "https://x.com/dudufolio/status/2039686574758056274",
+      "publishedAt": "2026-04-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 21,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2070894005953421717",
+      "type": "x_post",
+      "title": "2 weeks since we took Toolfolio V3 live Here are some stats: ~1600 people Created an Accou",
+      "url": "https://x.com/dudufolio/status/2070894005953421717",
+      "publishedAt": "2026-06-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 49,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2071987095984537828",
+      "type": "x_post",
+      "title": "We added Lead Magnets on Toolfolio Get fresh email leads in your drip campaigns every mont",
+      "url": "https://x.com/dudufolio/status/2071987095984537828",
+      "publishedAt": "2026-06-30",
+      "outlet": "X",
+      "views": 0,
+      "likes": 34,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2016603720838946903",
+      "type": "x_post",
+      "title": "I'm rebuilding Toolfolio from scratch I need your feedback, Inputs, opinions or whatever i",
+      "url": "https://x.com/dudufolio/status/2016603720838946903",
+      "publishedAt": "2026-01-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 38,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1833154426510483690",
+      "type": "x_post",
+      "title": "Toolfolio Marketplace is in full force & hoping to launch it very soon Including: - Notion",
+      "url": "https://x.com/dudufolio/status/1833154426510483690",
+      "publishedAt": "2024-09-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 93,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1858543292297650642",
+      "type": "x_post",
+      "title": "A Thread 🧵about Toolfolio 1. Navigation - Ridiculously Seamless - 2 Clicks away from any ",
+      "url": "https://x.com/dudufolio/status/1858543292297650642",
+      "publishedAt": "2024-11-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 13,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1770435766159647088",
+      "type": "x_post",
+      "title": "Officially added 256 Tools to Toolfolio The Beta Launch will include 6 Core Categories and",
+      "url": "https://x.com/dudufolio/status/1770435766159647088",
+      "publishedAt": "2024-03-20",
+      "outlet": "X",
+      "views": 0,
+      "likes": 21,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1938265528864272772",
+      "type": "x_post",
+      "title": "The other day I made my first refund for \"skip the line\" Listing The tool just didn't alig",
+      "url": "https://x.com/dudufolio/status/1938265528864272772",
+      "publishedAt": "2025-06-26",
+      "outlet": "X",
+      "views": 0,
+      "likes": 23,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1762818644944339186",
+      "type": "x_post",
+      "title": "My Goals for Toolfolio - Create a Go-to resource for digital entrepreneurs to find digital",
+      "url": "https://x.com/dudufolio/status/1762818644944339186",
+      "publishedAt": "2024-02-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 4,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2069453988571865278",
+      "type": "x_post",
+      "title": "btw @ogfolio is now completely powered by @toolfolio OG Images of Tools on Toolfolio get s",
+      "url": "https://x.com/dudufolio/status/2069453988571865278",
+      "publishedAt": "2026-06-23",
+      "outlet": "X",
+      "views": 0,
+      "likes": 33,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2046293408021725212",
+      "type": "x_post",
+      "title": "The synergy is insane @toolfolio is the 3rd largest source of traffic for @hellomacfolio w",
+      "url": "https://x.com/dudufolio/status/2046293408021725212",
+      "publishedAt": "2026-04-20",
+      "outlet": "X",
+      "views": 0,
+      "likes": 46,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-2079567293781082343",
+      "type": "x_post",
+      "title": "I haven't posted about @hellomacfolio in ~3 months but i've been updating it and posting o",
+      "url": "https://x.com/dudufolio/status/2079567293781082343",
+      "publishedAt": "2026-07-21",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "directories"
+      ]
+    },
+    {
+      "id": "x-1887143980955062378",
+      "type": "x_post",
+      "title": "so I can make money from companies, when I make them money, at no extra cost to users? win",
+      "url": "https://x.com/dudufolio/status/1887143980955062378",
+      "publishedAt": "2025-02-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 102,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1846589091594305630",
+      "type": "x_post",
+      "title": "Celebrating a small Milestone today One of the Affiliate platforms I use hit $1K 🎉 https:",
+      "url": "https://x.com/dudufolio/status/1846589091594305630",
+      "publishedAt": "2024-10-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 83,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1846925744993083692",
+      "type": "x_post",
+      "title": "Yesterday I posted this and I think people didn't quite understand what I was celebrating.",
+      "url": "https://x.com/dudufolio/status/1846925744993083692",
+      "publishedAt": "2024-10-17",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1843630260421857367",
+      "type": "x_post",
+      "title": "Toolfolio has generated $3671 in Revenue for Screen studio one of the best sellers and per",
+      "url": "https://x.com/dudufolio/status/1843630260421857367",
+      "publishedAt": "2024-10-08",
+      "outlet": "X",
+      "views": 0,
+      "likes": 25,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1808114788808999058",
+      "type": "x_post",
+      "title": "Extremely Happy to find out @toolfolio surpassed 110+ Affiliate sales Recently! btw, only ",
+      "url": "https://x.com/dudufolio/status/1808114788808999058",
+      "publishedAt": "2024-07-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1836440595914473801",
+      "type": "x_post",
+      "title": "Affiliate Marketing Current Pain points: - Discovering you've made sales on a platform whi",
+      "url": "https://x.com/dudufolio/status/1836440595914473801",
+      "publishedAt": "2024-09-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 18,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1813953723225563541",
+      "type": "x_post",
+      "title": "Affiliate Programs for your tools/software are a no-brainer imo Especially if you're in th",
+      "url": "https://x.com/dudufolio/status/1813953723225563541",
+      "publishedAt": "2024-07-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 15,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1858523327377076501",
+      "type": "x_post",
+      "title": "Whoever is not doing affiliate programs for their SaaS is NGMI I have yet to find a good r",
+      "url": "https://x.com/dudufolio/status/1858523327377076501",
+      "publishedAt": "2024-11-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 13,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2038688879432376813",
+      "type": "x_post",
+      "title": "STOP banning affiliates for self-referral. It's counterproductive. I just got banned from ",
+      "url": "https://x.com/dudufolio/status/2038688879432376813",
+      "publishedAt": "2026-03-30",
+      "outlet": "X",
+      "views": 0,
+      "likes": 43,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1986085770122207251",
+      "type": "x_post",
+      "title": "I love how Toolfolio has a win-win-win business model 1) User have a source of quality too",
+      "url": "https://x.com/dudufolio/status/1986085770122207251",
+      "publishedAt": "2025-11-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 45,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2020976620052292015",
+      "type": "x_post",
+      "title": "Theres something poetic about win-win-win business models like Toolfolio - Users find cura",
+      "url": "https://x.com/dudufolio/status/2020976620052292015",
+      "publishedAt": "2026-02-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 48,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1842184492045287608",
+      "type": "x_post",
+      "title": "I got paid $100 to get on a call with an affiliate manager of a software tool on Toolfolio",
+      "url": "https://x.com/dudufolio/status/1842184492045287608",
+      "publishedAt": "2024-10-04",
+      "outlet": "X",
+      "views": 0,
+      "likes": 38,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1986127827238871182",
+      "type": "x_post",
+      "title": "Cold email story: You know those automated Welcome emails where they ask you about your ex",
+      "url": "https://x.com/dudufolio/status/1986127827238871182",
+      "publishedAt": "2025-11-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 27,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1889695747894903018",
+      "type": "x_post",
+      "title": "(short) Story time >A month and a half ago I replied to an automated email asking me how I",
+      "url": "https://x.com/dudufolio/status/1889695747894903018",
+      "publishedAt": "2025-02-12",
+      "outlet": "X",
+      "views": 0,
+      "likes": 20,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1930640501801091236",
+      "type": "x_post",
+      "title": "win-win-win Users find useful products> Product owners get more customers> Toolfolio Preva",
+      "url": "https://x.com/dudufolio/status/1930640501801091236",
+      "publishedAt": "2025-06-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 27,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2111737592626413847",
+      "type": "x_post",
+      "title": "UGC creators are smoking literal crack all of them, especially ones with sub 5K followers ",
+      "url": "https://x.com/dudufolio/status/2111737592626413847",
+      "publishedAt": "2026-10-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 79,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2021607471488335970",
+      "type": "x_post",
+      "title": "I always wondered how different things would be if i was open about my Toolfolio's financi",
+      "url": "https://x.com/dudufolio/status/2021607471488335970",
+      "publishedAt": "2026-02-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 55,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1857080077130834056",
+      "type": "x_post",
+      "title": "Chat need your help How much should I charge for these spots here? Landing page gets 48K i",
+      "url": "https://x.com/dudufolio/status/1857080077130834056",
+      "publishedAt": "2024-11-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 29,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2047341600884294138",
+      "type": "x_post",
+      "title": "Macfolio's first Featured Sponsor @lookawaymac I remember coming across Lookaway by @kushs",
+      "url": "https://x.com/dudufolio/status/2047341600884294138",
+      "publishedAt": "2026-04-23",
+      "outlet": "X",
+      "views": 0,
+      "likes": 49,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1940374191951528268",
+      "type": "x_post",
+      "title": "If its not a good fit, its not a good fit money has very little effect on me https://t.co/",
+      "url": "https://x.com/dudufolio/status/1940374191951528268",
+      "publishedAt": "2025-07-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 46,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-2083288550083002721",
+      "type": "x_post",
+      "title": "Very ironic In the last few hours ive made competitors of shotbase $300 through toolfolio ",
+      "url": "https://x.com/dudufolio/status/2083288550083002721",
+      "publishedAt": "2026-07-31",
+      "outlet": "X",
+      "views": 0,
+      "likes": 31,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1854261609914392912",
+      "type": "x_post",
+      "title": "Stock Portfolio up $6K in the last few days BUT, I get more excited when I make a $10 affi",
+      "url": "https://x.com/dudufolio/status/1854261609914392912",
+      "publishedAt": "2024-11-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 36,
+      "topics": [
+        "sponsorships"
+      ]
+    },
+    {
+      "id": "x-1972983340530540754",
+      "type": "x_post",
+      "title": "painful but necessary I labeled 2.5K emails as inactive on my newsletter > here's what I d",
+      "url": "https://x.com/dudufolio/status/1972983340530540754",
+      "publishedAt": "2025-09-30",
+      "outlet": "X",
+      "views": 0,
+      "likes": 18,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-1979177441005572476",
+      "type": "x_post",
+      "title": "I had to share this Win 20 days ago, I made the hard decision of labeling 2.5K email subsc",
+      "url": "https://x.com/dudufolio/status/1979177441005572476",
+      "publishedAt": "2025-10-17",
+      "outlet": "X",
+      "views": 0,
+      "likes": 33,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-1844028040608666104",
+      "type": "x_post",
+      "title": "Power to the Readers! ❌ Writing articles purely for SEO ✅ Writing articles people want to ",
+      "url": "https://x.com/dudufolio/status/1844028040608666104",
+      "publishedAt": "2024-10-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 19,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-1846523592713842911",
+      "type": "x_post",
+      "title": "Is you website/blog readable by RSS Feeds? RSS Feeds are not crazy popular, but sources sa",
+      "url": "https://x.com/dudufolio/status/1846523592713842911",
+      "publishedAt": "2024-10-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 13,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-1898760075994374322",
+      "type": "x_post",
+      "title": "Need your opinion I've been pondering with the idea of a Creator Network why: No matter ho",
+      "url": "https://x.com/dudufolio/status/1898760075994374322",
+      "publishedAt": "2025-03-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 56,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-2070129996778123610",
+      "type": "x_post",
+      "title": "I need help for our Toolfolio Newsletter Its so heavily underrated, not sure how to prove ",
+      "url": "https://x.com/dudufolio/status/2070129996778123610",
+      "publishedAt": "2026-06-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 22,
+      "topics": [
+        "audience"
+      ]
+    },
+    {
+      "id": "x-2084640818132836646",
+      "type": "x_post",
+      "title": "Tomorrow is my Birthday! but more importantly, Tomorrow we will start rolling out @shotbas",
+      "url": "https://x.com/dudufolio/status/2084640818132836646",
+      "publishedAt": "2026-08-04",
+      "outlet": "X",
+      "views": 0,
+      "likes": 168,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2010046574903099765",
+      "type": "x_post",
+      "title": "I've acquired @typotab Quick back story: I tested out Typotab back in July when I approach",
+      "url": "https://x.com/dudufolio/status/2010046574903099765",
+      "publishedAt": "2026-01-10",
+      "outlet": "X",
+      "views": 0,
+      "likes": 153,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2011128082502144241",
+      "type": "x_post",
+      "title": "2026 is a make it or break it year I launched https://t.co/uAPi7oDuRP - a Chrome extension",
+      "url": "https://x.com/dudufolio/status/2011128082502144241",
+      "publishedAt": "2026-01-13",
+      "outlet": "X",
+      "views": 0,
+      "likes": 84,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2084958034371936551",
+      "type": "x_post",
+      "title": "I know switching tools is not easy but i really do think we have something really really g",
+      "url": "https://x.com/dudufolio/status/2084958034371936551",
+      "publishedAt": "2026-08-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 47,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2063215782276849777",
+      "type": "x_post",
+      "title": "ofc we had to add a quick access tray to @shotbaseapp Remember, I'm a power user of many o",
+      "url": "https://x.com/dudufolio/status/2063215782276849777",
+      "publishedAt": "2026-06-06",
+      "outlet": "X",
+      "views": 0,
+      "likes": 30,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1815793767573512551",
+      "type": "x_post",
+      "title": "Toolfolio was ready for beta launch for some time before I actually launched it I wanted i",
+      "url": "https://x.com/dudufolio/status/1815793767573512551",
+      "publishedAt": "2024-07-23",
+      "outlet": "X",
+      "views": 0,
+      "likes": 38,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2000624535402393816",
+      "type": "x_post",
+      "title": "Entering PHASE II By the end of Jan 2026 I will have 3 Directories and 3 Software Products",
+      "url": "https://x.com/dudufolio/status/2000624535402393816",
+      "publishedAt": "2025-12-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 44,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2059650831553556835",
+      "type": "x_post",
+      "title": "Duality of Startup Founder On one hand, ~2 years ago I didn't know how to make a website, ",
+      "url": "https://x.com/dudufolio/status/2059650831553556835",
+      "publishedAt": "2026-05-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 31,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2096047268218732906",
+      "type": "x_post",
+      "title": "We added purchasing parity to shotbase Coffee doesn't cost the same across the world neith",
+      "url": "https://x.com/dudufolio/status/2096047268218732906",
+      "publishedAt": "2026-09-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 97,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2023353000891183283",
+      "type": "x_post",
+      "title": "Tabsurfer now has an Affiliate Program! I've seen lifetime pricing perform so good for me ",
+      "url": "https://x.com/dudufolio/status/2023353000891183283",
+      "publishedAt": "2026-02-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 25,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2010325777221378204",
+      "type": "x_post",
+      "title": "Its been about 2 weeks since @tabsurfer went live (Beta) - 128 Active Users - 30 PRO Users",
+      "url": "https://x.com/dudufolio/status/2010325777221378204",
+      "publishedAt": "2026-01-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 34,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2022365882521879034",
+      "type": "x_post",
+      "title": "Just hit $1K Revenue with @tabsurfer on the same day my favorite updates went live! https:",
+      "url": "https://x.com/dudufolio/status/2022365882521879034",
+      "publishedAt": "2026-02-13",
+      "outlet": "X",
+      "views": 0,
+      "likes": 54,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2011804417721295055",
+      "type": "x_post",
+      "title": "I really love the pricing component we cooked up for @tabsurfer It didn't perform as well ",
+      "url": "https://x.com/dudufolio/status/2011804417721295055",
+      "publishedAt": "2026-01-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 45,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2085808526480253353",
+      "type": "x_post",
+      "title": "Feedback is so valueable We have been receiving such good feedback and bug reports I appre",
+      "url": "https://x.com/dudufolio/status/2085808526480253353",
+      "publishedAt": "2026-08-07",
+      "outlet": "X",
+      "views": 0,
+      "likes": 74,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1874864165749473633",
+      "type": "x_post",
+      "title": "To everyone telling me \" You can get a similar tool for free\" \" your stupid for paying for",
+      "url": "https://x.com/dudufolio/status/1874864165749473633",
+      "publishedAt": "2025-01-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 61,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2119775449685332047",
+      "type": "x_post",
+      "title": "Buying domains saves me money I can't stop myself from getting new ideas, and with every i",
+      "url": "https://x.com/dudufolio/status/2119775449685332047",
+      "publishedAt": "2026-11-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 36,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1776301149341057041",
+      "type": "x_post",
+      "title": "The BEST 24 Hours yet! - Went from 380 --> 1000+ Followers - Launched @toolfolio with 1.4K",
+      "url": "https://x.com/dudufolio/status/1776301149341057041",
+      "publishedAt": "2024-04-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 57,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1783854279972762003",
+      "type": "x_post",
+      "title": "0 --> 23K Unique Visitors in 22 Days I haven't even started marketing outside of X yet",
+      "url": "https://x.com/dudufolio/status/1783854279972762003",
+      "publishedAt": "2024-04-26",
+      "outlet": "X",
+      "views": 0,
+      "likes": 52,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2072268197433053634",
+      "type": "x_post",
+      "title": "2000+ Users signed up for Toolfolio in the first 20 days No launch post, No ads, No nothin",
+      "url": "https://x.com/dudufolio/status/2072268197433053634",
+      "publishedAt": "2026-07-01",
+      "outlet": "X",
+      "views": 0,
+      "likes": 50,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2066880259098632208",
+      "type": "x_post",
+      "title": "It's day 4 and Toolfolio is at 464 signups This is better than I expected since I didn't d",
+      "url": "https://x.com/dudufolio/status/2066880259098632208",
+      "publishedAt": "2026-06-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2080721964855873759",
+      "type": "x_post",
+      "title": "Toolfolio hit 4K sign ups! I could larp and pretend I did something specific but in realit",
+      "url": "https://x.com/dudufolio/status/2080721964855873759",
+      "publishedAt": "2026-07-24",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2005333567120024002",
+      "type": "x_post",
+      "title": "Tabsurfer was built to solve my problem Constantly having 15+ tabs open for all the task i",
+      "url": "https://x.com/dudufolio/status/2005333567120024002",
+      "publishedAt": "2025-12-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 36,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2056416301313077570",
+      "type": "x_post",
+      "title": " Macfolio Turns 30-days old Today Next order of business: Build a Digital Apple Museum ht",
+      "url": "https://x.com/dudufolio/status/2056416301313077570",
+      "publishedAt": "2026-05-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 76,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2122703584802341091",
+      "type": "x_post",
+      "title": "Im selling a product that takes screenshots and screen recordings but in fact the product ",
+      "url": "https://x.com/dudufolio/status/2122703584802341091",
+      "publishedAt": "2026-11-17",
+      "outlet": "X",
+      "views": 0,
+      "likes": 36,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1800559356477309348",
+      "type": "x_post",
+      "title": "This is a one man show Yes, theres a few referrals but ~93% is non referral Number One pri",
+      "url": "https://x.com/dudufolio/status/1800559356477309348",
+      "publishedAt": "2024-06-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 20,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2005247418292723841",
+      "type": "x_post",
+      "title": "Just because you can, doesn't mean you should Never launch on XMAS 😂",
+      "url": "https://x.com/dudufolio/status/2005247418292723841",
+      "publishedAt": "2025-12-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 54,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1883094080575680863",
+      "type": "x_post",
+      "title": "I'll be launching on Producthunt, Microlaunch, Uneed, etc. am I the only one that doesn't ",
+      "url": "https://x.com/dudufolio/status/1883094080575680863",
+      "publishedAt": "2025-01-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 124,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1993321599693447283",
+      "type": "x_post",
+      "title": "I promised my Intern $450 bonus if he reaches 5M Impressions before the year end on @toolf",
+      "url": "https://x.com/dudufolio/status/1993321599693447283",
+      "publishedAt": "2025-11-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 47,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1942605469492629938",
+      "type": "x_post",
+      "title": "Common Misconception = Opportunity People tend to use the argument \"but this guy did it fi",
+      "url": "https://x.com/dudufolio/status/1942605469492629938",
+      "publishedAt": "2025-07-08",
+      "outlet": "X",
+      "views": 0,
+      "likes": 12,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2023789796997603360",
+      "type": "x_post",
+      "title": "Tabsurfer is a HUGE success! not because of the revenue, but because I freaking love using",
+      "url": "https://x.com/dudufolio/status/2023789796997603360",
+      "publishedAt": "2026-02-17",
+      "outlet": "X",
+      "views": 0,
+      "likes": 29,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2020879548422701532",
+      "type": "x_post",
+      "title": "Crazy how I'm recording a demo about updates to @tabsurfer and I'm using my other startups",
+      "url": "https://x.com/dudufolio/status/2020879548422701532",
+      "publishedAt": "2026-02-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 17,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2083892633697464499",
+      "type": "x_post",
+      "title": "bought https://t.co/w7abYpyPir for $2.3K went to whois, found and emailed, started at $5K ",
+      "url": "https://x.com/dudufolio/status/2083892633697464499",
+      "publishedAt": "2026-08-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 136,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1948769910156296546",
+      "type": "x_post",
+      "title": "Its painful to buy a 2.5K domain pre-product but its more painful to have all that money i",
+      "url": "https://x.com/dudufolio/status/1948769910156296546",
+      "publishedAt": "2025-07-25",
+      "outlet": "X",
+      "views": 0,
+      "likes": 15,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1921287305207173320",
+      "type": "x_post",
+      "title": "SEO experts chime in bottom is April 17-24, top is May 2-10 I launched V2 April 24 my ques",
+      "url": "https://x.com/dudufolio/status/1921287305207173320",
+      "publishedAt": "2025-05-10",
+      "outlet": "X",
+      "views": 0,
+      "likes": 15,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2077376721028874245",
+      "type": "x_post",
+      "title": "SEO still recovering from domain change ~30 days ago crazy that you can build a complex ap",
+      "url": "https://x.com/dudufolio/status/2077376721028874245",
+      "publishedAt": "2026-07-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 28,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1962212014970798373",
+      "type": "x_post",
+      "title": "torn between building in public and teasing the fk out of everyone until launch how would ",
+      "url": "https://x.com/dudufolio/status/1962212014970798373",
+      "publishedAt": "2025-08-31",
+      "outlet": "X",
+      "views": 0,
+      "likes": 18,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2128101832392331490",
+      "type": "x_post",
+      "title": "Recorded on Shotbase btw Cannot explain how happy it makes me to wake up everyday, pour co",
+      "url": "https://x.com/dudufolio/status/2128101832392331490",
+      "publishedAt": "2026-12-02",
+      "outlet": "X",
+      "views": 0,
+      "likes": 22,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2123110774016991399",
+      "type": "x_post",
+      "title": "WE GOT OUR FIRST AFFILIATE SALE!!! and it doesnt look like a self affiliation letsgooooo h",
+      "url": "https://x.com/dudufolio/status/2123110774016991399",
+      "publishedAt": "2026-11-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 51,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2056367876169253189",
+      "type": "x_post",
+      "title": "Higgsfield is worth studying first off if u ignore all the pettiness on X you'll realize i",
+      "url": "https://x.com/dudufolio/status/2056367876169253189",
+      "publishedAt": "2026-05-18",
+      "outlet": "X",
+      "views": 0,
+      "likes": 73,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2106401165856362591",
+      "type": "x_post",
+      "title": "Never ever using @framer again in my life We exceeded the bandwidth allowed one month, we ",
+      "url": "https://x.com/dudufolio/status/2106401165856362591",
+      "publishedAt": "2026-10-03",
+      "outlet": "X",
+      "views": 0,
+      "likes": 348,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-2120112534061822141",
+      "type": "x_post",
+      "title": "Toolfolio got 70K visitors in the last 30 days Black Friday is in 17 days do with that inf",
+      "url": "https://x.com/dudufolio/status/2120112534061822141",
+      "publishedAt": "2026-11-10",
+      "outlet": "X",
+      "views": 0,
+      "likes": 52,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1848450403312054732",
+      "type": "x_post",
+      "title": "Meta vs X ads - Comparing Day 1 CPMs Results are for Vertical Videos - 2 Creatives in each",
+      "url": "https://x.com/dudufolio/status/1848450403312054732",
+      "publishedAt": "2024-10-21",
+      "outlet": "X",
+      "views": 0,
+      "likes": 12,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1910690763517682018",
+      "type": "x_post",
+      "title": "Excited to spend a lot of money on Marketing Toolfolio Been thinking of all the paid marke",
+      "url": "https://x.com/dudufolio/status/1910690763517682018",
+      "publishedAt": "2025-04-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 51,
+      "topics": [
+        "indie-making"
+      ]
+    },
+    {
+      "id": "x-1940066322781548911",
+      "type": "x_post",
+      "title": "I think a lot of people still don't get it. The internet won't operate the way we've gotte",
+      "url": "https://x.com/dudufolio/status/1940066322781548911",
+      "publishedAt": "2025-07-01",
+      "outlet": "X",
+      "views": 0,
+      "likes": 32,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2021981355442053377",
+      "type": "x_post",
+      "title": "A big chunk of our ICPs are going to be bots and it really make you think \"What does X Pro",
+      "url": "https://x.com/dudufolio/status/2021981355442053377",
+      "publishedAt": "2026-02-12",
+      "outlet": "X",
+      "views": 0,
+      "likes": 12,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2033168848296259857",
+      "type": "x_post",
+      "title": "I understand this might sound dumb but this has been my workflow this past week: Claude De",
+      "url": "https://x.com/dudufolio/status/2033168848296259857",
+      "publishedAt": "2026-03-15",
+      "outlet": "X",
+      "views": 0,
+      "likes": 27,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2109612587272856062",
+      "type": "x_post",
+      "title": "Primary -> Secondary -> Tertiary at each stage technology replaced humans, it didn't make ",
+      "url": "https://x.com/dudufolio/status/2109612587272856062",
+      "publishedAt": "2026-10-12",
+      "outlet": "X",
+      "views": 0,
+      "likes": 16,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2075901861119312036",
+      "type": "x_post",
+      "title": "Designer are cooked by AI Designers cook with AI both can be true, now please stfu & get b",
+      "url": "https://x.com/dudufolio/status/2075901861119312036",
+      "publishedAt": "2026-07-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 110,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2051705737911378112",
+      "type": "x_post",
+      "title": "Your DM inbox could become your app drawer thats my hunch Social profiles could double as ",
+      "url": "https://x.com/dudufolio/status/2051705737911378112",
+      "publishedAt": "2026-05-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 18,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2114662244110004692",
+      "type": "x_post",
+      "title": "Indiehackers rushing to clone an app to save $10/m even if it take $300 in tokens for mvp ",
+      "url": "https://x.com/dudufolio/status/2114662244110004692",
+      "publishedAt": "2026-10-26",
+      "outlet": "X",
+      "views": 0,
+      "likes": 104,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1879285657740435651",
+      "type": "x_post",
+      "title": "People say AI wont replace X Y Z AI has only been publicly available for 26 Months Conside",
+      "url": "https://x.com/dudufolio/status/1879285657740435651",
+      "publishedAt": "2025-01-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 16,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2030753494047891489",
+      "type": "x_post",
+      "title": "I find it interesting how people freak out when told AI will replace them Their arguments ",
+      "url": "https://x.com/dudufolio/status/2030753494047891489",
+      "publishedAt": "2026-03-08",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2027415785778372702",
+      "type": "x_post",
+      "title": "How I start my day knowing that what I'm building has a coin flip chance of being rendered",
+      "url": "https://x.com/dudufolio/status/2027415785778372702",
+      "publishedAt": "2026-02-27",
+      "outlet": "X",
+      "views": 0,
+      "likes": 55,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2084358338234519577",
+      "type": "x_post",
+      "title": "AI usage is optional and 100% local During onboarding you will be asked if u want to downl",
+      "url": "https://x.com/dudufolio/status/2084358338234519577",
+      "publishedAt": "2026-08-03",
+      "outlet": "X",
+      "views": 0,
+      "likes": 38,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2071272301388038268",
+      "type": "x_post",
+      "title": "I think the future of saas is a base subscription renting the tech/data and bringing your ",
+      "url": "https://x.com/dudufolio/status/2071272301388038268",
+      "publishedAt": "2026-06-28",
+      "outlet": "X",
+      "views": 0,
+      "likes": 22,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1876025632439914526",
+      "type": "x_post",
+      "title": "You can just tell AI to do things Literally built a color palette tool in this video (in m",
+      "url": "https://x.com/dudufolio/status/1876025632439914526",
+      "publishedAt": "2025-01-05",
+      "outlet": "X",
+      "views": 0,
+      "likes": 175,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2020923883004756394",
+      "type": "x_post",
+      "title": "Ever since I started vibe coding, I don't have the attention span for designing anymore",
+      "url": "https://x.com/dudufolio/status/2020923883004756394",
+      "publishedAt": "2026-02-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1936018504127222026",
+      "type": "x_post",
+      "title": "How I feel paying for Vibe Coding tools to create errors, and then getting asked to pay mo",
+      "url": "https://x.com/dudufolio/status/1936018504127222026",
+      "publishedAt": "2025-06-20",
+      "outlet": "X",
+      "views": 0,
+      "likes": 40,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1913299662376755256",
+      "type": "x_post",
+      "title": "Consistent Generations in 4o using JSON style Guides Instruction + Prompts 🧵 https://t.co",
+      "url": "https://x.com/dudufolio/status/1913299662376755256",
+      "publishedAt": "2025-04-18",
+      "outlet": "X",
+      "views": 79509,
+      "likes": 753,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-2108552876683350114",
+      "type": "x_post",
+      "title": "I'm planning a bunch of new things for Toolfolio one of the main goals is to make it into ",
+      "url": "https://x.com/dudufolio/status/2108552876683350114",
+      "publishedAt": "2026-10-09",
+      "outlet": "X",
+      "views": 0,
+      "likes": 26,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1851292547014132111",
+      "type": "x_post",
+      "title": "Product Name Fit Ask GPT, If AI can't understand, how do you expect people to? https://t.c",
+      "url": "https://x.com/dudufolio/status/1851292547014132111",
+      "publishedAt": "2024-10-29",
+      "outlet": "X",
+      "views": 0,
+      "likes": 15,
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "x-1799125987621323061",
+      "type": "x_post",
+      "title": "Things I wish I knew about my  Mac earlier 1. Use Stacks - Declutter your Desktop",
+      "url": "https://x.com/dudufolio/status/1799125987621323061",
+      "publishedAt": "2024-06-07",
+      "outlet": "X",
+      "views": 702533,
+      "likes": 3385,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1850291633742315777",
+      "type": "x_post",
+      "title": "If you're a designer, and you don't use these color tools are you even a designer? 1. Radi",
+      "url": "https://x.com/dudufolio/status/1850291633742315777",
+      "publishedAt": "2024-10-26",
+      "outlet": "X",
+      "views": 265015,
+      "likes": 2373,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1789017538254242236",
+      "type": "x_post",
+      "title": "Chrome Extensions I use almost Everyday 1. SVG Grabber - Grab SVGs from any Website",
+      "url": "https://x.com/dudufolio/status/1789017538254242236",
+      "publishedAt": "2024-05-10",
+      "outlet": "X",
+      "views": 130013,
+      "likes": 1193,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1791547691643621528",
+      "type": "x_post",
+      "title": "Design Inspiration Libraries No one is talking about 1. NavBar Gallery - Real World Naviga",
+      "url": "https://x.com/dudufolio/status/1791547691643621528",
+      "publishedAt": "2024-05-17",
+      "outlet": "X",
+      "views": 110763,
+      "likes": 914,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1845852852213744011",
+      "type": "x_post",
+      "title": "Screenshots...Screenshots everywhere If you work online, you probably take a Sh*t ton of s",
+      "url": "https://x.com/dudufolio/status/1845852852213744011",
+      "publishedAt": "2024-10-14",
+      "outlet": "X",
+      "views": 0,
+      "likes": 39,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1845455037725606054",
+      "type": "x_post",
+      "title": "Framer Builders Wether your building templates or client sites, this will boost your workf",
+      "url": "https://x.com/dudufolio/status/1845455037725606054",
+      "publishedAt": "2024-10-13",
+      "outlet": "X",
+      "views": 0,
+      "likes": 32,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1811066128824709215",
+      "type": "x_post",
+      "title": "Pro tip: Try cancelling your subscription to any services most time's they'll offer you 30",
+      "url": "https://x.com/dudufolio/status/1811066128824709215",
+      "publishedAt": "2024-07-10",
+      "outlet": "X",
+      "views": 0,
+      "likes": 57,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1988274784086446582",
+      "type": "x_post",
+      "title": "I lost my NDA Virginity to @beehiiv they made me sign something (didn't read it just signe",
+      "url": "https://x.com/dudufolio/status/1988274784086446582",
+      "publishedAt": "2025-11-11",
+      "outlet": "X",
+      "views": 0,
+      "likes": 82,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1835772277167694207",
+      "type": "x_post",
+      "title": "There's no way you can't find leads for Websites 1. Fire up good ol chatGPT https://t.co/U",
+      "url": "https://x.com/dudufolio/status/1835772277167694207",
+      "publishedAt": "2024-09-16",
+      "outlet": "X",
+      "views": 0,
+      "likes": 221,
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "id": "x-1785755362097779110",
+      "type": "x_post",
+      "title": "Mac  users Need to see this 240+ Apple Approved Apps - One Subscription Here are my curre",
+      "url": "https://x.com/dudufolio/status/1785755362097779110",
+      "publishedAt": "2024-05-01",
+      "outlet": "X",
+      "views": 402084,
+      "likes": 1345,
+      "topics": [
+        "tools"
+      ]
+    }
+  ],
+  "failures": []
+}
