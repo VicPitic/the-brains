@@ -177,8 +177,100 @@ export const store = {
   },
 };
 
+/* ---------- Top-bar Brains Wrapped 2026 banner ---------- */
+function mountWrappedBanner() {
+  if (location.pathname === "/wrapped" || location.pathname.startsWith("/wrapped/")) return;
+  try {
+    if (sessionStorage.getItem("brains.wrapped26.dismissed") === "1") return;
+  } catch {}
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+
+  const input = h("input", {
+    class: "wrapped-bar-input",
+    type: "email",
+    name: "email",
+    autocomplete: "email",
+    placeholder: "Enter your email…",
+    "aria-label": "Your email for Brains Wrapped 2026",
+    required: true,
+  });
+
+  const form = h(
+    "form",
+    {
+      class: "wrapped-bar-form",
+      onsubmit: (e) => {
+        e.preventDefault();
+        const email = input.value.trim();
+        location.href = email ? `/wrapped?email=${encodeURIComponent(email)}` : "/wrapped";
+      },
+    },
+    input,
+    h(
+      "button",
+      { class: "wrapped-bar-btn", type: "submit" },
+      h("span", {}, "Unlock"),
+      icon("arrowRight", "wrapped-bar-arrow"),
+    ),
+  );
+
+  const dismiss = h(
+    "button",
+    {
+      class: "wrapped-bar-close",
+      type: "button",
+      "aria-label": "Dismiss Brains Wrapped banner",
+      onclick: () => {
+        try {
+          sessionStorage.setItem("brains.wrapped26.dismissed", "1");
+        } catch {}
+        if (REDUCED_MOTION.matches) {
+          bar.remove();
+          return;
+        }
+        bar.classList.add("is-closing");
+        bar.addEventListener("transitionend", () => bar.remove(), { once: true });
+        setTimeout(() => bar.remove(), 260);
+      },
+    },
+    icon("close"),
+  );
+
+  const bar = h(
+    "aside",
+    { class: "wrapped-bar", "aria-label": "Brains Wrapped 2026" },
+    h(
+      "div",
+      { class: "wrap wrapped-bar-inner" },
+      h(
+        "a",
+        { class: "wrapped-bar-lead", href: "/wrapped" },
+        h("span", { class: "wrapped-bar-badge" }, "2026"),
+        h(
+          "span",
+          { class: "wrapped-bar-copy" },
+          h("strong", {}, "Brains Wrapped"),
+          h("span", { class: "wrapped-bar-sub" }, "See which founders you thought with this year."),
+        ),
+      ),
+      form,
+      h(
+        "a",
+        { class: "wrapped-bar-cta-mobile", href: "/wrapped" },
+        "Unlock",
+        icon("arrowRight", "wrapped-bar-arrow"),
+      ),
+      dismiss,
+    ),
+  );
+
+  header.parentNode.insertBefore(bar, header);
+}
+
 /* ---------- Chrome: header, theme, footer ---------- */
 export function mountChrome() {
+  mountWrappedBanner();
   const header = document.querySelector(".site-header");
   if (header) {
     const onScroll = () => header.classList.toggle("is-scrolled", scrollY > 4);

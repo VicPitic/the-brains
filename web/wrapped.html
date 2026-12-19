@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Brains Wrapped 2026 · The Brains</title>
+    <meta
+      name="description"
+      content="Brains Wrapped 2026: enter your email to see which founders you consulted most, what you kept asking, and your 2026 card."
+    />
+    <meta property="og:title" content="Brains Wrapped 2026 · The Brains" />
+    <meta
+      property="og:description"
+      content="See which founders you thought with in 2026. Enter your email to unlock your Brains Wrapped."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131313" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        const t = localStorage.getItem("brains.theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lato:wght@400;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <link rel="stylesheet" href="/assets/wrapped.css" />
+    <script type="module" src="/assets/wrapped.js"></script>
+    <script defer async data-host="brains.ceo" src="https://liteanalytics.com/lite.js"></script>
+  </head>
+  <body class="wrapped-page">
+    <a class="skip" href="#wrapped-gate">Skip to unlock</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/" data-logo>The Brains</a>
+        <nav class="nav" aria-label="Main">
+          <a class="nav-link optional" href="/">All brains</a>
+          <a class="nav-link" href="/roundtables">Roundtables</a>
+          <a class="nav-link optional" data-request>Request a brain</a>
+          <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark theme"></button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Asymmetric editorial split gate: plain paper + email form on left, pink-duotone contact sheet on right -->
+    <main id="wrapped-gate" class="wrap w-gate" tabindex="-1">
+      <div class="w-gate-grid">
+        <div class="w-gate-copy">
+          <!-- Step 1: Enter email -->
+          <section class="w-step" id="step-email">
+            <p class="w-kicker">Brains Wrapped · 2026</p>
+            <h1>Your 2026 in brains.</h1>
+            <p class="w-lead">
+              Enter the email you used to connect a brain. We'll email you a 6-digit code to unlock your year.
+            </p>
+
+            <form id="wrapped-email-form" class="w-form" novalidate>
+              <label for="w-email">Email</label>
+              <input
+                id="w-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@company.com"
+                required
+                autofocus
+              />
+              <button class="btn btn-primary btn-block w-submit" id="w-email-submit" type="submit">
+                <span>Send code</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+              <div class="w-error" id="w-email-error" role="alert" aria-live="polite"></div>
+            </form>
+
+            <div class="w-gate-alt">
+              <span>Haven't connected a brain yet?</span>
+              <button class="w-text-btn" id="w-demo-btn" type="button">Preview a sample</button>
+            </div>
+          </section>
+
+          <!-- Step 2: 6-digit code -->
+          <section class="w-step" id="step-code" hidden>
+            <p class="w-kicker">Check your inbox</p>
+            <h1>Enter your 6-digit code.</h1>
+            <p class="w-lead">
+              We sent a one-time code to <strong id="w-sent-to"></strong>.
+            </p>
+
+            <form id="wrapped-code-form" class="w-form" novalidate>
+              <label for="w-code">Code</label>
+              <input
+                id="w-code"
+                name="code"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                pattern="[0-9]*"
+                maxlength="6"
+                placeholder="······"
+                required
+              />
+              <button class="btn btn-primary btn-block w-submit" id="w-code-submit" type="submit">
+                <span>Unlock Wrapped</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+              <div class="w-error" id="w-code-error" role="alert" aria-live="polite"></div>
+            </form>
+
+            <div class="w-code-links">
+              <button class="w-text-btn" id="w-resend" type="button">Send a new code</button>
+              <button class="w-text-btn" id="w-change-email" type="button">Use a different email</button>
+            </div>
+          </section>
+
+          <!-- Step 3: Not a user yet -->
+          <section class="w-step" id="step-not-found" hidden>
+            <p class="w-kicker">Not on the list yet</p>
+            <h1>We didn't find that email.</h1>
+            <p class="w-lead">
+              <strong id="w-missing-email"></strong> hasn't connected a brain yet. Connect one for free, or open a sample 2026 Wrapped.
+            </p>
+
+            <div class="w-not-found-actions">
+              <a class="btn btn-primary btn-block w-submit" href="/">
+                <span>Browse the brains</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <button class="btn btn-ghost btn-block" id="w-demo-btn-2" type="button">Preview a sample</button>
+            </div>
+
+            <div class="w-code-links">
+              <button class="w-text-btn" id="w-try-another" type="button">Try a different email</button>
+            </div>
+          </section>
+
+          <!-- Step 4: Brief loading handoff -->
+          <section class="w-step" id="step-unlocking" hidden>
+            <p class="w-kicker">2026</p>
+            <h1>Pulling your year together…</h1>
+            <p class="w-lead">Counting every brain, streak, and question.</p>
+          </section>
+
+          <p class="w-gate-foot">
+            Private to your email. Nothing is public unless you save or post your card.
+          </p>
+        </div>
+
+        <!-- 3x3 edge-to-edge pink-duotone founder contact sheet -->
+        <div class="w-contact-sheet" id="gate-sheet" aria-hidden="true"></div>
+      </div>
+    </main>
+
+    <!-- Full-viewport Story Theatre: flat color plates, zero gradients, maximum pink duotone -->
+    <div
+      class="w-stage"
+      id="wrapped-stage"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Brains Wrapped 2026"
+      hidden
+    >
+      <header class="w-stage-top">
+        <div class="w-progress" id="w-progress" role="tablist" aria-label="Wrapped slides"></div>
+        <div class="w-stage-bar">
+          <div class="w-stage-brand">
+            <span class="w-stage-mark">The Brains · 2026</span>
+            <span class="w-demo-pill" id="w-demo-pill" hidden>Sample</span>
+          </div>
+          <div class="w-stage-controls">
+            <button
+              class="w-ctrl-btn"
+              id="w-pause-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Pause auto-advance"
+              title="Pause (Space)"
+            ></button>
+            <button
+              class="w-ctrl-btn"
+              id="w-close-btn"
+              type="button"
+              aria-label="Close Wrapped"
+              title="Close (Esc)"
+            ></button>
+          </div>
+        </div>
+      </header>
+
+      <div class="w-viewport" id="w-viewport">
+        <div class="w-tap-zone w-tap-prev" id="w-tap-prev" aria-hidden="true"></div>
+        <div class="w-tap-zone w-tap-next" id="w-tap-next" aria-hidden="true"></div>
+        <div class="w-slide-mount" id="w-slide-mount"></div>
+      </div>
+
+      <footer class="w-stage-foot">
+        <button class="w-nav-btn" id="w-prev-btn" type="button" aria-label="Previous slide">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" /></svg>
+          <span>Prev</span>
+        </button>
+        <div class="w-slide-counter tnum" id="w-slide-counter" aria-live="polite">01 / 09</div>
+        <button class="w-nav-btn w-nav-next" id="w-next-btn" type="button" aria-label="Next slide">
+          <span>Next</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </button>
+      </footer>
+    </div>
+
+    <div class="sr-only" id="w-live" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>Made by <a href="https://vic.ceo" target="_blank" rel="noopener">Vic</a>. Unofficial brains built from public content, every answer cited.</span>
+        <span><a data-repo>Open source on GitHub</a> · <a href="/love">Wall of love</a> · <a data-request>Request a brain</a> · <a data-mail="Claim my brain">Claim yours</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -9,7 +9,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { adminOverview, adminUser, adminXbot, requireAdmin, toCsv } from "./admin.js";
-import { AuthError, requestCode, resolveKey, verifyEmailCode } from "./auth.js";
+import { AuthError, normalizeEmail, requestCode, resolveKey, verifyEmailCode } from "./auth.js";
+import { buildDemoWrapped, buildUserWrapped, findUserByEmail } from "./wrapped.js";
 import { type Brain, listSources, loadBrains, searchBrain, searchBrains } from "./brains.js";
 import { hasDatabase, migrate } from "./db.js";
 import { createSeo } from "./seo.js";
@@ -576,6 +577,46 @@ app.get("/api/brains/:slug", async (req, res) => {
   res.json(brain);
 });
 
+// ---- Brains Wrapped 2026: email + 6-digit verification unlocks a user's personalized year in review ----
+app.post("/api/wrapped/request-code", async (req, res) => {
+  try {
+    const email = normalizeEmail(req.body?.email);
+    if (!hasDatabase()) return void res.status(503).json({ error: "no_database" });
+    const existing = await findUserByEmail(email);
+    if (!existing) return void res.status(404).json({ error: "not_a_user" });
+    await requestCode(email, req.ip ?? null);
+    res.set("Cache-Control", "no-store").json({ ok: true, email });
+  } catch (error) {
+    sendAuthError(res, error);
+  }
+});
+
+app.post("/api/wrapped/verify", async (req, res) => {
+  try {
+    if (!hasDatabase()) return void res.status(503).json({ error: "no_database" });
+    const email = normalizeEmail(req.body?.email);
+    const existing = await findUserByEmail(email);
+    if (!existing) return void res.status(404).json({ error: "not_a_user" });
+    const user = await verifyEmailCode(email, req.body?.code, {
+      ip: req.ip ?? null,
+      userAgent: req.get("user-agent") ?? null,
+    });
+    const wrapped = await buildUserWrapped(user.userId, DATA_DIR, roundtables);
+    if (!wrapped) return void res.status(404).json({ error: "not_a_user" });
+    res.set("Cache-Control", "no-store").json(wrapped);
+  } catch (error) {
+    sendAuthError(res, error);
+  }
+});
+
+app.get("/api/wrapped/demo", async (_req, res) => {
+  try {
+    res.set("Cache-Control", "no-store").json(await buildDemoWrapped(DATA_DIR));
+  } catch (error) {
+    sendAuthError(res, error);
+  }
+});
+
 app.get("/media/:slug/:file", (req, res) => {
   const { slug, file } = req.params;
   if (!SLUG_RE.test(slug) || !["photo.jpg", "sketch.png"].includes(file)) return void res.status(404).end();
@@ -612,6 +653,17 @@ app.get("/terms", (_req, res) =>
   sendSeoPage(res, seo.page("terms.html", "/terms", "Terms for using The Brains: unofficial brains built from public content, free and open source."), "terms.html"),
 );
 app.get("/love", (_req, res) => sendSeoPage(res, seo.page("love.html", "/love"), "love.html"));
+app.get("/wrapped", (_req, res) =>
+  sendSeoPage(
+    res,
+    seo.page(
+      "wrapped.html",
+      "/wrapped",
+      "Brains Wrapped 2026: enter your email to unlock your 2026 board of advisors, top questions, peak thinking hour, and archetype.",
+    ),
+    "wrapped.html",
+  ),
+);
 
 // /<slug> and /<slug>/sources are the brain page (the sources view is an anchor on it).
 app.get("/roundtables", (_req, res) => sendSeoPage(res, seo.roundtablesIndex(roundtables), "roundtables.html"));

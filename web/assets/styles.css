@@ -2389,3 +2389,189 @@ kbd,
   color: var(--ink-strong);
   text-wrap: pretty;
 }
+
+/* ---------- Top-bar Brains Wrapped 2026 banner (flat, zero gradients) ---------- */
+.wrapped-bar {
+  position: relative;
+  z-index: 25;
+  background: #131313;
+  color: #f2f2f2;
+  border-bottom: 1px solid #2b2b2b;
+  transition:
+    opacity 180ms var(--ease-out),
+    transform 220ms var(--ease-out);
+}
+.wrapped-bar.is-closing {
+  opacity: 0;
+  transform: translateY(-100%);
+}
+.wrapped-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 44px;
+  padding-block: 6px;
+}
+.wrapped-bar-lead {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.wrapped-bar-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 21px;
+  padding: 0 7px;
+  border-radius: 4px;
+  background: #ff0083;
+  color: #ffffff;
+  font: 700 11px/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+.wrapped-bar-copy {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  min-width: 0;
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+.wrapped-bar-copy strong {
+  font: 700 13.5px/1.2 var(--font-serif);
+  color: #ffffff;
+  white-space: nowrap;
+}
+.wrapped-bar-sub {
+  color: #a0a0a0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wrapped-bar-form {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding: 3px 3px 3px 12px;
+  border-radius: 999px;
+  background: #1d1d1d;
+  border: 1px solid #333333;
+  transition: border-color 150ms ease;
+}
+.wrapped-bar-form:focus-within {
+  border-color: #ff2b93;
+}
+.wrapped-bar-input {
+  width: 196px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  font: 400 13px/1 var(--font-sans);
+}
+.wrapped-bar-input::placeholder {
+  color: #7d7d7d;
+}
+.wrapped-bar-input:focus {
+  outline: none;
+}
+.wrapped-bar-btn,
+.wrapped-bar-cta-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 999px;
+  background: #ff0083;
+  color: #ffffff;
+  font: 700 12.5px/1 var(--font-sans);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    transform 150ms var(--ease-out),
+    background-color 150ms ease;
+}
+.wrapped-bar-btn:active,
+.wrapped-bar-cta-mobile:active {
+  transform: scale(0.97);
+}
+.wrapped-bar-arrow {
+  font-size: 13px;
+  transition: transform 160ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .wrapped-bar-btn:hover,
+  .wrapped-bar-cta-mobile:hover {
+    background: #d4006c;
+  }
+  .wrapped-bar-btn:hover .wrapped-bar-arrow,
+  .wrapped-bar-cta-mobile:hover .wrapped-bar-arrow {
+    transform: translateX(2px);
+  }
+}
+.wrapped-bar-cta-mobile {
+  display: none;
+  margin-left: auto;
+}
+.wrapped-bar-close {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-right: -4px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #888888;
+  font-size: 14px;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    transform 150ms var(--ease-out);
+}
+.wrapped-bar-close:active {
+  transform: scale(0.94);
+}
+@media (hover: hover) and (pointer: fine) {
+  .wrapped-bar-close:hover {
+    color: #ffffff;
+    background: #242424;
+  }
+}
+@media (max-width: 960px) {
+  .wrapped-bar-sub {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .wrapped-bar-form {
+    display: none;
+  }
+  .wrapped-bar-cta-mobile {
+    display: inline-flex;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wrapped-bar,
+  .wrapped-bar-form,
+  .wrapped-bar-btn,
+  .wrapped-bar-cta-mobile,
+  .wrapped-bar-arrow,
+  .wrapped-bar-close {
+    transition: none;
+  }
+  .wrapped-bar-btn:active,
+  .wrapped-bar-cta-mobile:active,
+  .wrapped-bar-close:active {
+    transform: none;
+  }
+}

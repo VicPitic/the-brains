@@ -221,6 +221,7 @@ export function createSeo(webDir: string, siteUrl: string) {
     const latest = ready.map((b) => b.updatedAt).filter(Boolean).sort().at(-1) ?? null;
     const entries: { loc: string; lastmod?: string | null }[] = [
       { loc: `${site}/`, lastmod: latest },
+      { loc: `${site}/wrapped` },
       { loc: `${site}/love` },
       { loc: `${site}/roundtables` },
       ...roundtableSlugs.map((slug) => ({ loc: `${site}/${slug}` })),
