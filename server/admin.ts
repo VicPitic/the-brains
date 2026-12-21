@@ -100,6 +100,7 @@ export async function adminOverview(range: number, brainName: (slug: string) => 
     userClients,
     userDaily,
     questions,
+    [wrapped],
   ] = await Promise.all([
     rows(
       `with t as (
@@ -202,6 +203,11 @@ export async function adminOverview(range: number, brainName: (slug: string) => 
        from tool_calls t left join users u on u.id = t.user_id
        where t.created_at >= $1 and t.query is not null order by t.created_at desc limit 200`,
       [since],
+    ),
+    // All time, and without our own inboxes, so it answers "how many people opened their Wrapped?"
+    rows(
+      `select count(*) as people, coalesce(sum(w.opens), 0) as opens
+       from wrapped_unlocks w join users u on u.id = w.user_id where u.email not like '%@brains.ceo'`,
     ),
   ]);
 
@@ -340,6 +346,7 @@ export async function adminOverview(range: number, brainName: (slug: string) => 
       returning: withPrev("returning"),
       calls: withPrev("calls"),
       installs: withPrev("installs"),
+      wrapped: { people: num(wrapped.people), opens: num(wrapped.opens) },
     },
     funnel: {
       signedUp: num(funnel.signed_up),

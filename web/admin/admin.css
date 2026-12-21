@@ -353,6 +353,12 @@
   width: 10px;
   height: 10px;
 }
+/* Six tiles up top (the X bot row below has five): one row, then 3 + 3, then 2 + 2 + 2. */
+@media (min-width: 1001px) {
+  #kpis {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
 @media (max-width: 1000px) {
   .kpis {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -379,6 +385,9 @@
   }
   .kpi:last-child {
     grid-column: span 2;
+  }
+  #kpis .kpi:last-child {
+    grid-column: auto;
   }
   .kpi-value {
     font-size: 26px;

@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { adminOverview, adminUser, adminXbot, requireAdmin, toCsv } from "./admin.js";
 import { AuthError, normalizeEmail, requestCode, resolveKey, verifyEmailCode } from "./auth.js";
-import { buildDemoWrapped, buildUserWrapped, findUserByEmail } from "./wrapped.js";
+import { buildDemoWrapped, buildUserWrapped, findUserByEmail, recordUnlock } from "./wrapped.js";
 import { type Brain, listSources, loadBrains, searchBrain, searchBrains } from "./brains.js";
 import { hasDatabase, migrate } from "./db.js";
 import { createSeo } from "./seo.js";
@@ -603,6 +603,7 @@ app.post("/api/wrapped/verify", async (req, res) => {
     });
     const wrapped = await buildUserWrapped(user.userId, DATA_DIR, roundtables);
     if (!wrapped) return void res.status(404).json({ error: "not_a_user" });
+    await recordUnlock(user.userId);
     res.set("Cache-Control", "no-store").json(wrapped);
   } catch (error) {
     sendAuthError(res, error);

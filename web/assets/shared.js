@@ -202,8 +202,11 @@ function mountWrappedBanner() {
       class: "wrapped-bar-form",
       onsubmit: (e) => {
         e.preventDefault();
-        const email = input.value.trim();
-        location.href = email ? `/wrapped?email=${encodeURIComponent(email)}` : "/wrapped";
+        // Handed over in sessionStorage, not the URL, so the address never reaches analytics or request logs.
+        try {
+          sessionStorage.setItem("brains.wrapped26.email", input.value.trim());
+        } catch {}
+        location.href = "/wrapped";
       },
     },
     input,

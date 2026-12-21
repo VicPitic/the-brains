@@ -105,6 +105,13 @@ const MIGRATIONS = [
      created_at timestamptz not null default now(),
      revoked_at timestamptz
    )`,
+  // One row per person who unlocked their Brains Wrapped; `opens` counts repeat unlocks.
+  `create table if not exists wrapped_unlocks (
+     user_id bigint primary key references users(id) on delete cascade,
+     opens int not null default 1,
+     first_unlocked_at timestamptz not null default now(),
+     last_unlocked_at timestamptz not null default now()
+   )`,
 ];
 
 export async function migrate(): Promise<void> {

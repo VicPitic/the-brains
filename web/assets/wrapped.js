@@ -392,7 +392,7 @@ function buildSlides(data, { onReplay }) {
           "div",
           { class: "w-s2-hero" },
           numEl,
-          h("h2", { class: "w-h w-reveal", style: "--d:90ms" }, hasCalls ? "questions asked." : "brains installed."),
+          h("h2", { class: "w-h w-reveal", style: "--d:90ms" }, hasCalls ? (data.totals.calls === 1 ? "question asked." : "questions asked.") : data.totals.brainsInstalled === 1 ? "brain installed." : "brains installed."),
         ),
         h(
           "div",
@@ -469,7 +469,7 @@ function buildSlides(data, { onReplay }) {
             ? h("blockquote", { class: "w-s3-quote w-reveal", style: "--d:220ms" }, h("mark", {}, `“${hero.quote}”`))
             : null,
           hero?.firstAskedAt
-            ? h("span", { class: "w-hand-note w-reveal", style: "--d:300ms" }, `first asked ${fmtIsoDate(hero.firstAskedAt)}`)
+            ? h("span", { class: "w-hand-note w-reveal", style: "--d:300ms" }, `${hero.calls > 0 ? "first asked" : "added"} ${fmtIsoDate(hero.firstAskedAt)}`)
             : null,
         ),
       );
@@ -488,7 +488,7 @@ function buildSlides(data, { onReplay }) {
           "div",
           { class: "w-s4-col" },
           h("p", { class: "w-label w-reveal", style: "--d:0ms" }, "Your 2026 lineup"),
-          h("h2", { class: "w-h w-reveal", style: "--d:60ms" }, "Your top 5 brains."),
+          h("h2", { class: "w-h w-reveal", style: "--d:60ms" }, list.length > 1 ? `Your top ${list.length} brains.` : "Your top brain."),
           list.length
             ? h(
                 "ol",
@@ -533,8 +533,8 @@ function buildSlides(data, { onReplay }) {
       const slide = h(
         "article",
         { class: "w-slide w-s5" },
-        h("p", { class: "w-label w-reveal", style: "--d:0ms" }, "Themes & real queries"),
-        h("h2", { class: "w-h w-reveal", style: "--d:50ms" }, "What you kept asking."),
+        h("p", { class: "w-label w-reveal", style: "--d:0ms" }, data.totals.calls > 0 ? "Themes & real queries" : "Themes in your brains"),
+        h("h2", { class: "w-h w-reveal", style: "--d:50ms" }, data.totals.calls > 0 ? "What you kept asking." : "What you could ask next."),
         data.themes.length
           ? h(
               "div",
@@ -1366,9 +1366,13 @@ async function mountContactSheet() {
 
 mountContactSheet();
 
-/* ---------- Handle ?email= (from top-bar banner) and ?demo=1 ---------- */
+/* ---------- Handle the email typed into the top-bar banner, and ?demo=1 ---------- */
 const queryParams = new URLSearchParams(location.search);
-const prefillEmail = queryParams.get("email")?.trim();
+let prefillEmail = "";
+try {
+  prefillEmail = sessionStorage.getItem("brains.wrapped26.email") ?? "";
+  sessionStorage.removeItem("brains.wrapped26.email"); // once only, so a refresh doesn't send another code
+} catch {}
 if (queryParams.get("demo") === "1") {
   launchDemo();
 } else if (prefillEmail) {

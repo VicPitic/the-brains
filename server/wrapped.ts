@@ -125,6 +125,19 @@ export async function findUserByEmail(email: string): Promise<UserRow | null> {
   return rows[0] ?? null;
 }
 
+/** Count an unlock for the admin dashboard. Never throws: a counting problem shouldn't cost someone their Wrapped. */
+export async function recordUnlock(userId: string): Promise<void> {
+  try {
+    await db().query(
+      `insert into wrapped_unlocks (user_id) values ($1)
+       on conflict (user_id) do update set opens = wrapped_unlocks.opens + 1, last_unlocked_at = now()`,
+      [userId],
+    );
+  } catch (error) {
+    console.error("wrapped unlock not recorded:", (error as Error).message);
+  }
+}
+
 export function computeLongestStreak(dayStrings: string[]): number {
   const unique = [...new Set(dayStrings)].sort();
   if (!unique.length) return 0;

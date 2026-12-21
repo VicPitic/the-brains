@@ -229,6 +229,7 @@ function renderKpis(d) {
     { label: "Tool calls", value: k.calls.value, prev: k.calls.prev, foot: `${k.active.value ? (k.calls.value / k.active.value).toFixed(1) : 0} per active user` },
     { label: "New signups", value: k.signups.value, prev: k.signups.prev, foot: `${fmt(k.usersTotal)} users total` },
     { label: "Installs", value: k.installs.value, prev: k.installs.prev, foot: "brain connections" },
+    { label: "Wrapped unlocks", value: k.wrapped.people, prev: null, foot: `all time, ${fmt(k.wrapped.opens)} ${k.wrapped.opens === 1 ? "open" : "opens"}` },
   ];
   const root = $("#kpis");
   const existing = root.children.length === tiles.length;
