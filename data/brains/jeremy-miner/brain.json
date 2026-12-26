@@ -1,0 +1,2796 @@
+{
+  "schemaVersion": 1,
+  "slug": "jeremy-miner",
+  "name": "Jeremy Miner",
+  "shortName": "Jeremy Miner",
+  "tagline": "Founder of 7th Level and creator of the NEPQ sales method",
+  "role": "Founder",
+  "company": "7th Level",
+  "categories": [
+    "marketers",
+    "operators"
+  ],
+  "quote": {
+    "text": "Your tone is how the prospect interprets your intention behind everything you say and ask.",
+    "sourceId": "yt-l6PICHC7Wac"
+  },
+  "topics": [
+    {
+      "id": "discovery-and-nepq-questions",
+      "label": "Discovery and NEPQ questions",
+      "summary": "Question sequence, probing and consequence questions that build the gap and let prospects persuade themselves.",
+      "sampleQuestion": "What do I ask when a prospect only gives me surface-level answers?",
+      "sourceIds": [
+        "yt-wEIpD_M_tME",
+        "yt-5enPMakCGXU",
+        "yt-5O-sLe6iOns",
+        "yt-KCu1EyMxHcE",
+        "yt-q5P4Za63Tlk",
+        "yt-7prf7vfCFx0",
+        "yt-Y8-aXBzKm3o",
+        "li-7257086019131363329"
+      ]
+    },
+    {
+      "id": "objections",
+      "label": "Preventing and handling objections",
+      "summary": "Closing open loops early, then clarifying think-it-over, price, spouse and timing objections.",
+      "sampleQuestion": "What do I say when a prospect tells me they need to think about it?",
+      "sourceIds": [
+        "yt-LzGdNhcU5tg",
+        "yt-CoKpoKTU8Tk",
+        "yt-hseycifZ5iU",
+        "yt-_YEpn6s6DIY",
+        "yt--dajNggzz5Y",
+        "yt-500jEVIAeVk",
+        "yt-BWArxY_3vgU",
+        "yt-wErEsjOrQv8"
+      ]
+    },
+    {
+      "id": "tonality",
+      "label": "Tonality and pacing",
+      "summary": "Curious, confused, challenging, concerned and playful tones, plus verbal pauses and verbal cues.",
+      "sampleQuestion": "Which tone should I use at each stage of a sales call?",
+      "sourceIds": [
+        "yt-2yPjnNeFCnQ",
+        "yt-CHPYC7aZFYc",
+        "yt-l6PICHC7Wac",
+        "yt-C4ywf-XlI0Y",
+        "yt-b6R4yCdsl_c",
+        "yt-vsWerF0nuqM",
+        "li-7300699007033483264"
+      ]
+    },
+    {
+      "id": "cold-calling-and-openers",
+      "label": "Cold calling and openers",
+      "summary": "Pattern interrupts, problem statements and neutral wording for cold calls, lead calls and doors.",
+      "sampleQuestion": "How do I open a cold call without getting hung up on?",
+      "sourceIds": [
+        "yt-RK5uOlxo7wA",
+        "yt-il2p-OD4Res",
+        "yt-pjf5uhOMcTc",
+        "yt-W-WHmvBtjlc",
+        "yt-hzgmC3s4P0U",
+        "yt-vkzlRvsMMNQ",
+        "yt-TJq5x1Lg8no",
+        "li-7179525886256238592"
+      ]
+    },
+    {
+      "id": "follow-up",
+      "label": "Lead follow-up and ghosting",
+      "summary": "What to say instead of \"just following up\", and a short message for prospects who go silent.",
+      "sampleQuestion": "How do I follow up with a lead who went quiet?",
+      "sourceIds": [
+        "yt-MYgXS_zTfdo",
+        "yt-janQTa3ay5w",
+        "yt-C1zcYpoV4k8",
+        "essay-jeremy-miner-the-neuroscience-of-selling-master-the-secrets-",
+        "li-7306841033353392128",
+        "li-7350879243301511168",
+        "x-1705582879189696700"
+      ]
+    },
+    {
+      "id": "sales-career-and-training",
+      "label": "Sales careers and training",
+      "summary": "Where new reps should start, which skills to learn first, daily schedules and training a team.",
+      "sampleQuestion": "I'm new to sales. What job should I take and what should I learn first?",
+      "sourceIds": [
+        "yt-biqzmhZpu-o",
+        "yt-03OyVEQ_yb8",
+        "yt-ZuMKzh0D4ys",
+        "yt-ZATTtYD_rO8",
+        "yt-LD82mXMFrg4",
+        "yt-KEVc0Fbb4ac",
+        "li-7228052496772919296",
+        "x-1718213557072896273"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "The most persuasive way to sell is to get others to persuade themselves.",
+      "sourceIds": [
+        "essay-my-story-how-i-created-neuro-emotional-persuasion-questionin",
+        "yt-Y8-aXBzKm3o",
+        "yt-5O-sLe6iOns"
+      ]
+    },
+    {
+      "text": "If you want to sell more, you have to find more problems. Be a problem finder; problem solving comes after they buy.",
+      "sourceIds": [
+        "yt-wEIpD_M_tME",
+        "yt-5O-sLe6iOns",
+        "essay-jeremy-miner-the-neuroscience-of-selling-master-the-secrets-"
+      ]
+    },
+    {
+      "text": "It's not about objection handling, it's about objection prevention. Objections are triggered by uncertainty.",
+      "sourceIds": [
+        "yt-LzGdNhcU5tg",
+        "yt-_YEpn6s6DIY",
+        "yt-hseycifZ5iU"
+      ]
+    },
+    {
+      "text": "The close is about 2% of the sale. The sale is made in discovery, where you build the gap.",
+      "sourceIds": [
+        "yt-vsWerF0nuqM",
+        "yt-wEIpD_M_tME",
+        "yt-ZATTtYD_rO8"
+      ]
+    },
+    {
+      "text": "Have high intent to help the prospect solve their problems, but low attachment to the outcome.",
+      "sourceIds": [
+        "yt-Clnl-2QYXsE",
+        "yt-vsWerF0nuqM",
+        "yt-ur06-XDp_pw"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "What do I say when a prospect tells me they need to think about it?",
+      "answer": [
+        {
+          "text": "Treat it as a defense that hides the real objection. Agree first so their guard comes down; pushing back draws more objections.",
+          "sourceIds": [
+            "yt-CoKpoKTU8Tk",
+            "yt-HP4K5KOOdac"
+          ]
+        },
+        {
+          "text": "Don't accept a vague \"I'll call you later\". Have them book a specific time on your calendar.",
+          "sourceIds": [
+            "yt-CoKpoKTU8Tk"
+          ]
+        },
+        {
+          "text": "Before you go, ask: \"What were you wanting to go over in your mind, just so I know what questions you have when we talk again?\"",
+          "sourceIds": [
+            "x-1716401594038653292",
+            "yt-LzGdNhcU5tg"
+          ]
+        },
+        {
+          "text": "To prevent it next time, build a bigger gap in discovery so they feel urgency to change.",
+          "sourceIds": [
+            "li-7210722448881700864",
+            "yt-_YEpn6s6DIY"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I open a cold call without getting hung up on?",
+      "answer": [
+        {
+          "text": "Don't lead with your name, your company and the reason for your call. It sounds like every other caller and triggers resistance.",
+          "sourceIds": [
+            "yt-pjf5uhOMcTc",
+            "li-7227327755279847424"
+          ]
+        },
+        {
+          "text": "Use a familiar, slightly confused tone, mention a document you're holding that ties to the problem you solve, and ask for help.",
+          "sourceIds": [
+            "yt-RK5uOlxo7wA",
+            "yt-il2p-OD4Res"
+          ]
+        },
+        {
+          "text": "Ask who is responsible for looking at possible hidden gaps, and name the consequence those gaps could be causing.",
+          "sourceIds": [
+            "yt-RK5uOlxo7wA",
+            "yt-pjf5uhOMcTc"
+          ]
+        },
+        {
+          "text": "Ask \"Would you be opposed to that?\" instead of \"Would you be open to that?\", so a \"no\" moves the call forward.",
+          "sourceIds": [
+            "yt-RK5uOlxo7wA",
+            "yt-il2p-OD4Res"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How do I follow up with a lead who went quiet?",
+      "answer": [
+        {
+          "text": "Drop \"following up\", \"checking in\" and \"circling back\". Every salesperson says them, so they trigger resistance.",
+          "sourceIds": [
+            "yt-MYgXS_zTfdo",
+            "yt-janQTa3ay5w"
+          ]
+        },
+        {
+          "text": "On a call, restate their problem and the result they wanted, then ask if they gave up on it or what actually happened.",
+          "sourceIds": [
+            "yt-janQTa3ay5w",
+            "yt-Clnl-2QYXsE"
+          ]
+        },
+        {
+          "text": "In writing, keep it very short: say you tried to reach them a few times and didn't hear back, then ask \"Where should we go from here?\"",
+          "sourceIds": [
+            "li-7306841033353392128",
+            "yt-C1zcYpoV4k8",
+            "essay-jeremy-miner-the-neuroscience-of-selling-master-the-secrets-"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-wEIpD_M_tME",
+    "yt-5enPMakCGXU",
+    "yt-vsWerF0nuqM",
+    "yt-CHPYC7aZFYc",
+    "yt-C1zcYpoV4k8",
+    "yt-Clnl-2QYXsE"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/1762646415552196608/aopUFvf8_400x400.jpg",
+    "alt": "Photo of Jeremy Miner"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/jeremyleeminer",
+      "label": "@jeremyleeminer"
+    },
+    {
+      "kind": "linkedin",
+      "url": "https://www.linkedin.com/in/jeremyleeminer",
+      "label": "LinkedIn"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/@JeremyMiner"
+    },
+    {
+      "kind": "website",
+      "url": "https://7thlevelhq.com",
+      "label": "7th Level"
+    },
+    {
+      "kind": "website",
+      "url": "https://www.instagram.com/jeremyleeminer/",
+      "label": "Instagram"
+    }
+  ],
+  "followers": {
+    "x": 12312,
+    "linkedin": 66367,
+    "youtube": 487000,
+    "asOf": "2026-12-26"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 57,
+    "xPostCount": 120,
+    "linkedinPostCount": 47,
+    "byType": {
+      "x_post": 120,
+      "linkedin_post": 47,
+      "x_article": 0,
+      "youtube": 50,
+      "podcast": 0,
+      "essay": 7
+    },
+    "transcriptMinutes": 1728,
+    "dateRange": {
+      "from": "2021-12",
+      "to": "2026-12"
+    }
+  },
+  "createdAt": "2026-12-26T19:19:00.728Z",
+  "updatedAt": "2026-12-26T19:19:00.728Z",
+  "sources": [
+    {
+      "id": "yt-pjf5uhOMcTc",
+      "type": "youtube",
+      "title": "How Jeremy Miner opens cold calls with a confused tone and problem-based pattern interrupts",
+      "url": "https://www.youtube.com/watch?v=pjf5uhOMcTc",
+      "publishedAt": "2023-10-16",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1551,
+      "views": 1156265,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner shows why standard cold call openers trigger resistance and replaces them with a confused-tone request for help, a question about possible hidden gaps and their consequences, and neutral or push"
+    },
+    {
+      "id": "yt-KCu1EyMxHcE",
+      "type": "youtube",
+      "title": "How Jeremy Miner uses NEPQ probing questions to get prospects to open up and relive their pain",
+      "url": "https://www.youtube.com/watch?v=KCu1EyMxHcE",
+      "publishedAt": "2025-08-21",
+      "outlet": "Jeremy Miner",
+      "durationSec": 729,
+      "views": 424184,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner teaches \"precision probing\": repeating emotional words, asking how long and how it affects them, and asking for specific examples, delivered slowly with a concerned tone. The goal is to get belo"
+    },
+    {
+      "id": "yt-l6PICHC7Wac",
+      "type": "youtube",
+      "title": "How Jeremy Miner opens sales conversations: skip predictable questions and use five tones",
+      "url": "https://www.youtube.com/watch?v=l6PICHC7Wac",
+      "publishedAt": "2025-12-02",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1372,
+      "views": 363019,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "Miner argues a sale can be won or lost in the opening. Predictable questions like \"how's your day going\" raise sales resistance. Disarm prospects with a pattern interrupt and the right tone (curious, "
+    },
+    {
+      "id": "yt-vkzlRvsMMNQ",
+      "type": "youtube",
+      "title": "How Jeremy Miner builds rapport with results-based opening questions instead of small talk",
+      "url": "https://www.youtube.com/watch?v=vkzlRvsMMNQ",
+      "publishedAt": "2023-11-20",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1175,
+      "views": 356606,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner argues small-talk openers lower a seller's status. He shows openers that confirm the prospect's desired end result, using neutral words like \"possibly\", a slower tone, and tweaks for inbound, ag"
+    },
+    {
+      "id": "yt-CoKpoKTU8Tk",
+      "type": "youtube",
+      "title": "How Miner handles \"I need to think about it\": agree, book a time, then ask what they want to go over",
+      "url": "https://www.youtube.com/watch?v=CoKpoKTU8Tk",
+      "publishedAt": "2023-09-15",
+      "outlet": "Jeremy Miner",
+      "durationSec": 565,
+      "views": 407224,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner treats \"I need to think it over\" as a defensive cover for the real objection. Agree, lock a specific callback time in a way that raises your status, then as you appear to be leaving, ask in a cu"
+    },
+    {
+      "id": "yt-5O-sLe6iOns",
+      "type": "youtube",
+      "title": "How Jeremy Miner teaches insurance agents to disarm resistance and get prospects to persuade themselves",
+      "url": "https://www.youtube.com/watch?v=5O-sLe6iOns",
+      "publishedAt": "2024-01-01",
+      "outlet": "Jeremy Miner",
+      "durationSec": 3443,
+      "views": 1601048,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner's insurance-agent training: sales is change, so find problems instead of pitching, ask NEPQ questions in sequence (connecting, situation, problem, solution, consequence, commitment), and lower s"
+    },
+    {
+      "id": "yt-mDWUpuumAuo",
+      "type": "youtube",
+      "title": "How Jeremy Miner reframes \"not right now\" with consequence questions and a concerned tone",
+      "url": "https://www.youtube.com/watch?v=mDWUpuumAuo",
+      "publishedAt": "2025-05-08",
+      "outlet": "Jeremy Miner",
+      "durationSec": 540,
+      "views": 354074,
+      "topicIds": [],
+      "excerpt": "In a live role play, Miner turns a \"not a good time\" brush-off around by asking a consequence question in a concerned tone, probing what happens if the problem persists (job, family, spouse), then usi"
+    },
+    {
+      "id": "yt-5enPMakCGXU",
+      "type": "youtube",
+      "title": "How Jeremy Miner runs a sales call with NEPQ, from connection questions to commitment",
+      "url": "https://www.youtube.com/watch?v=5enPMakCGXU",
+      "publishedAt": "2024-05-17",
+      "outlet": "Jeremy Miner",
+      "durationSec": 4604,
+      "views": 743710,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner contrasts the old pitch-and-close model with NEPQ and walks through connection, situation, problem awareness, solution awareness, consequence and commitment questions, with tonality and scripts "
+    },
+    {
+      "id": "yt-hzgmC3s4P0U",
+      "type": "youtube",
+      "title": "How Jeremy Miner sells door to door: pattern interrupts, disarming tone and NEPQ framing",
+      "url": "https://www.youtube.com/watch?v=hzgmC3s4P0U",
+      "publishedAt": "2024-10-05",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1902,
+      "views": 287489,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner walks through a door-to-door script, mainly using solar: break the salesperson pattern with dress and a confused tone, lower resistance, reference neighbors, deframe objections before they arise"
+    },
+    {
+      "id": "yt-W-WHmvBtjlc",
+      "type": "youtube",
+      "title": "How Jeremy Miner calls outbound leads with NEPQ connection questions",
+      "url": "https://www.youtube.com/watch?v=W-WHmvBtjlc",
+      "publishedAt": "2025-01-21",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1780,
+      "views": 267231,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner contrasts typical lead-call openers, which trigger resistance, with a familiar-tone intro, neutral connection questions that move prospects from price to results thinking, and a status frame tha"
+    },
+    {
+      "id": "yt-2yPjnNeFCnQ",
+      "type": "youtube",
+      "title": "Tonality: how Jeremy Miner uses five tones to get prospects to open up",
+      "url": "https://www.youtube.com/watch?v=2yPjnNeFCnQ",
+      "publishedAt": "2024-02-17",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1538,
+      "views": 226839,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "Miner argues prospects read intent from tone, so tone and pacing decide whether answers are shallow or emotional. He demonstrates confused, curious, challenging, concerned and playful tones, plus verb"
+    },
+    {
+      "id": "yt-Uytq1t3zAz8",
+      "type": "youtube",
+      "title": "How Jeremy Miner ran a live strategy session with a police officer exploring a home business",
+      "url": "https://www.youtube.com/watch?v=Uytq1t3zAz8",
+      "publishedAt": "2023-12-17",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1152,
+      "views": 215038,
+      "topicIds": [],
+      "excerpt": "A live demo of Miner's question-led close: situation, what the prospect likes and would change, motives, ideal income, root stress, cost of staying put and urgency, then a pitch tied back to the prosp"
+    },
+    {
+      "id": "yt-il2p-OD4Res",
+      "type": "youtube",
+      "title": "How Jeremy Miner opens cold calls with pattern interrupts, a sold exit and a problem statement",
+      "url": "https://www.youtube.com/watch?v=il2p-OD4Res",
+      "publishedAt": "2026-04-16",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1404,
+      "views": 201730,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner breaks down an NEPQ cold call opener: a familiar tone with verbal pauses, an \"I'm holding a copy of your...\" pattern interrupt, pushing away to lower the guard, a problem-and-consequence questio"
+    },
+    {
+      "id": "yt-7prf7vfCFx0",
+      "type": "youtube",
+      "title": "How Jeremy Miner uses NEPQ lead-in, probing and clarifying questions to take prospects below the surface",
+      "url": "https://www.youtube.com/watch?v=7prf7vfCFx0",
+      "publishedAt": "2022-09-08",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1548,
+      "views": 187136,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Surface-level questions trigger sales resistance and vague stalls. Miner gives lead-in phrases (\"walk me through\", \"unpack that for me\"), then probing and clarifying questions, delivered with delibera"
+    },
+    {
+      "id": "yt-_YEpn6s6DIY",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevents spouse, think-it-over and price-first objections",
+      "url": "https://www.youtube.com/watch?v=_YEpn6s6DIY",
+      "publishedAt": "2025-01-13",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1866,
+      "views": 177953,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner argues objections are reactions to prospect uncertainty that the salesperson controls. He shows how to prevent three: spouse approval, \"I want to think it over\" and early price demands, using pr"
+    },
+    {
+      "id": "yt-wEIpD_M_tME",
+      "type": "youtube",
+      "title": "How Jeremy Miner structures a sale in five stages to double closing rates",
+      "url": "https://www.youtube.com/watch?v=wEIpD_M_tME",
+      "publishedAt": "2025-11-06",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1802,
+      "views": 154763,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner walks through NEPQ's five stages: connection, engagement (situation, problem awareness, solution awareness, consequence questions), transition, presentation and commitment. The sale is won in di"
+    },
+    {
+      "id": "yt-LD82mXMFrg4",
+      "type": "youtube",
+      "title": "How Jeremy Miner outsold reps who worked longer hours: prospect time blocking",
+      "url": "https://www.youtube.com/watch?v=LD82mXMFrg4",
+      "publishedAt": "2023-10-04",
+      "outlet": "Jeremy Miner",
+      "durationSec": 719,
+      "views": 125000,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Miner argues reps should spend the day on income-producing activities by blocking time for cold calls, leads, old prospects and referrals, and checking email only three times a day. He stresses that t"
+    },
+    {
+      "id": "yt-NdalqKoWLz8",
+      "type": "youtube",
+      "title": "How Jeremy Miner builds trust with a stranger: 7 techniques from nervous-system control to leaving on a high",
+      "url": "https://www.youtube.com/watch?v=NdalqKoWLz8",
+      "publishedAt": "2026-04-29",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1148,
+      "views": 144601,
+      "topicIds": [],
+      "excerpt": "Miner gives seven ways to lower someone's guard: calm your nervous system, stop keeping score, state your agenda, ask deeper questions, probe what people mean, share a small real flaw, and leave while"
+    },
+    {
+      "id": "yt-500jEVIAeVk",
+      "type": "youtube",
+      "title": "How Jeremy Miner handles \"it's too expensive\": clarify, then compare cost or risk",
+      "url": "https://www.youtube.com/watch?v=500jEVIAeVk",
+      "publishedAt": "2023-08-04",
+      "outlet": "Jeremy Miner",
+      "durationSec": 630,
+      "views": 112905,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner says \"too expensive\" can mean many things, so first ask a curious clarifying question. If it's really price thinking, have the prospect compare which is more expensive or more risky: funding the"
+    },
+    {
+      "id": "yt-q5P4Za63Tlk",
+      "type": "youtube",
+      "title": "How Jeremy Miner builds urgency with NEPQ consequence questions across industries",
+      "url": "https://www.youtube.com/watch?v=q5P4Za63Tlk",
+      "publishedAt": "2024-05-28",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1504,
+      "views": 96717,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner teaches consequence questions: asked late in the call, using the prospect's own problem, starting in a challenging tone and ending in a concerned one. Follow-ups like \"why look at doing this now"
+    },
+    {
+      "id": "yt-Y8-aXBzKm3o",
+      "type": "youtube",
+      "title": "How Jeremy Miner uses probing questions and verbal pauses to build buying urgency",
+      "url": "https://www.youtube.com/watch?v=Y8-aXBzKm3o",
+      "publishedAt": "2024-07-27",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1286,
+      "views": 92000,
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "Miner argues prospects stall because they haven't relived their pain or feared future pain. He teaches NEPQ probing: repeat emotional words in a confused or concerned tone, ask about duration, impact "
+    },
+    {
+      "id": "yt-MYgXS_zTfdo",
+      "type": "youtube",
+      "title": "How to follow up with cold leads without saying \"just following up\"",
+      "url": "https://www.youtube.com/watch?v=MYgXS_zTfdo",
+      "publishedAt": "2025-08-19",
+      "outlet": "Jeremy Miner",
+      "durationSec": 659,
+      "views": 81450,
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Miner replaces \"following up\" with a pattern interrupt: a familiar, paced tone, a restatement of the prospect's problem and desired result, then asking whether they gave up on it. He also covers handl"
+    },
+    {
+      "id": "yt-janQTa3ay5w",
+      "type": "youtube",
+      "title": "How Jeremy Miner follows up with stalled leads without triggering sales resistance",
+      "url": "https://www.youtube.com/watch?v=janQTa3ay5w",
+      "publishedAt": "2024-11-28",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1435,
+      "views": 80000,
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Miner replaces \"just following up\" with a connection question: a familiar tone and verbal pause, a reminder of the prospect's problem and desired result, then \"did you give up on that, or what actuall"
+    },
+    {
+      "id": "yt-ZATTtYD_rO8",
+      "type": "youtube",
+      "title": "How Jeremy Miner tier-ranks sales skills: tonality, sales resistance and problem finding on top",
+      "url": "https://www.youtube.com/watch?v=ZATTtYD_rO8",
+      "publishedAt": "2023-11-11",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1529,
+      "views": 79000,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Miner ranks sales skills. S tier: tonality, lowering sales resistance and problem finding. A: preventing objections and learning from top performers. B: time management. C: objection handling. D: clos"
+    },
+    {
+      "id": "yt-RK5uOlxo7wA",
+      "type": "youtube",
+      "title": "How Jeremy Miner structures a cold call opener: pattern interrupt, curiosity and soft asks",
+      "url": "https://www.youtube.com/watch?v=RK5uOlxo7wA",
+      "publishedAt": "2025-06-19",
+      "outlet": "Jeremy Miner",
+      "durationSec": 825,
+      "views": 78146,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner lays out his cold call framework: open with a familiar, lightly confused tone, name a document you're holding to spark curiosity, say you're not sure it makes sense to talk, ask who is responsib"
+    },
+    {
+      "id": "yt--uwI8EltdZs",
+      "type": "youtube",
+      "title": "How Jeremy Miner replaces four high-pressure sales techniques with neutral language and tone",
+      "url": "https://www.youtube.com/watch?v=-uwI8EltdZs",
+      "publishedAt": "2023-08-25",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1340,
+      "views": 77000,
+      "topicIds": [],
+      "excerpt": "Miner says to drop forced-yes questions, hard agenda setting, early assumptive closes and over-excited tonality. He replaces them with neutral, feeling-based questions, a \"status frame\" opening, a sli"
+    },
+    {
+      "id": "yt--dajNggzz5Y",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevents the \"I need to talk to my spouse\" objection with NEPQ pre-framing",
+      "url": "https://www.youtube.com/watch?v=-dajNggzz5Y",
+      "publishedAt": "2024-03-22",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1196,
+      "views": 57501,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner shows how to prevent the spouse objection: partway through the call, ask how the spouse feels about the prospect getting their desired outcome, repeating their own words. If unsure, ask about th"
+    },
+    {
+      "id": "yt-BWArxY_3vgU",
+      "type": "youtube",
+      "title": "Cheaper competitor: how Jeremy Miner moves prospects from price-based to results-based thinking",
+      "url": "https://www.youtube.com/watch?v=BWArxY_3vgU",
+      "publishedAt": "2022-08-18",
+      "outlet": "Jeremy Miner",
+      "durationSec": 643,
+      "views": 51152,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "When a prospect cites a cheaper quote, don't discount. Ask what was quoted and for what, review the proposal, ask whether price or the result matters more, expose gaps, then offer options tied to thei"
+    },
+    {
+      "id": "yt-ur06-XDp_pw",
+      "type": "youtube",
+      "title": "How to talk to wealthy, high-status people: Jeremy Miner on detachment, tone and questions",
+      "url": "https://www.youtube.com/watch?v=ur06-XDp_pw",
+      "publishedAt": "2026-04-08",
+      "outlet": "Jeremy Miner",
+      "durationSec": 808,
+      "views": 52000,
+      "topicIds": [],
+      "excerpt": "Miner explains how people lose status around wealthier people by over-explaining and seeking approval. He advises staying detached from the outcome, opening inside their world with a researched questi"
+    },
+    {
+      "id": "yt-DGZIbDFGIv0",
+      "type": "youtube",
+      "title": "How Jeremy Miner reads tone and uses four persuasion levels to prevent and handle sales objections",
+      "url": "https://www.youtube.com/watch?v=DGZIbDFGIv0",
+      "publishedAt": "2026-05-29",
+      "outlet": "Cole Gordon and Jeremy Miner",
+      "durationSec": 4468,
+      "views": 70519,
+      "topicIds": [],
+      "excerpt": "Miner, with Cole Gordon, lays out four persuasion levels (features/benefits, behaviors, beliefs, identity), tonality practice and camera-on tactics, and role-plays \"think it over\", spouse and competit"
+    },
+    {
+      "id": "yt-KbPOjDE-DVs",
+      "type": "youtube",
+      "title": "How Jeremy Miner would tweak a Jordan Belfort sales call: gap, playful tone, objection prevention",
+      "url": "https://www.youtube.com/watch?v=KbPOjDE-DVs",
+      "publishedAt": "2024-12-11",
+      "outlet": "Jeremy Miner",
+      "durationSec": 2875,
+      "views": 44225,
+      "topicIds": [],
+      "excerpt": "Miner critiques a Belfort sales call (which turns out to be a roleplay). He praises Belfort's certainty, then shows how to disarm with playful tone, open with neutral questions, build a gap before clo"
+    },
+    {
+      "id": "yt-C4ywf-XlI0Y",
+      "type": "youtube",
+      "title": "How to stop sounding scripted: Jeremy Miner on verbal cues and verbal pausing",
+      "url": "https://www.youtube.com/watch?v=C4ywf-XlI0Y",
+      "publishedAt": "2025-01-04",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1452,
+      "views": 44166,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "Miner says reps sound scripted because of filler praise, overused mirroring and fumbling for the next question. He teaches bridging with verbal cues and pausing before key words, shown in NEPQ problem"
+    },
+    {
+      "id": "yt-C1zcYpoV4k8",
+      "type": "youtube",
+      "title": "How Jeremy Miner gets prospects to sell themselves with tone, questions and disarming language",
+      "url": "https://www.youtube.com/watch?v=C1zcYpoV4k8",
+      "publishedAt": "2023-07-17",
+      "outlet": "Ryan Pineda",
+      "durationSec": 6331,
+      "views": 185567,
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Miner explains NEPQ: view selling as a learned, collaborative skill, use questions and tone to build a gap between current and desired state, and disarm prospects so the decision is theirs. Covers col"
+    },
+    {
+      "id": "yt-Clnl-2QYXsE",
+      "type": "youtube",
+      "title": "How Jeremy Miner outsells the 99%: tone, objection prevention, specific questions, pattern interrupts",
+      "url": "https://www.youtube.com/watch?v=Clnl-2QYXsE",
+      "publishedAt": "2026-09-14",
+      "outlet": "Jeremy Miner",
+      "durationSec": 2693,
+      "views": 64767,
+      "topicIds": [],
+      "excerpt": "Miner gives seven fixes: calm, certain tonality; preventing objections by closing open loops; specific, unpredictable questions; dropping salesy trigger words; pacing questions; bridging with verbal c"
+    },
+    {
+      "id": "yt-vsWerF0nuqM",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevents objections with verbal cues, gap-building questions and five tones",
+      "url": "https://www.youtube.com/watch?v=vsWerF0nuqM",
+      "publishedAt": "2026-11-14",
+      "outlet": "Jeremy Miner",
+      "durationSec": 2737,
+      "views": 32619,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "A live training on why salespeople stay average: sounding scripted, asking vague questions and selling to stated needs. Miner teaches bridging with verbal cues, quantifying a problem's cost, deframing"
+    },
+    {
+      "id": "yt-b6R4yCdsl_c",
+      "type": "youtube",
+      "title": "How Jeremy Miner uses tonality, pattern interrupts and questions so prospects sell themselves",
+      "url": "https://www.youtube.com/watch?v=b6R4yCdsl_c",
+      "publishedAt": "2024-02-07",
+      "outlet": "Russell Brunson",
+      "durationSec": 1971,
+      "views": 82445,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "Miner tells Russell Brunson how NEPQ works: hear what prospects mean, use a question framework without sounding scripted, shift among five tones, open cold calls with a pattern interrupt, and use ques"
+    },
+    {
+      "id": "yt-hseycifZ5iU",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevents objections by closing open loops early",
+      "url": "https://www.youtube.com/watch?v=hseycifZ5iU",
+      "publishedAt": "2026-11-05",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1310,
+      "views": 21525,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner argues objections come from uncertainty that salespeople can prevent. He shows how to spot open loops (vague answers, hesitant tone, body language), reframe non-committal language, and use NEPQ "
+    },
+    {
+      "id": "yt-vtEFDPkjZj0",
+      "type": "youtube",
+      "title": "How Jeremy Miner structures a pitch: problems, root cause, consequence, objective, then price options",
+      "url": "https://www.youtube.com/watch?v=vtEFDPkjZj0",
+      "publishedAt": "2023-11-30",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1307,
+      "views": 40000,
+      "topicIds": [],
+      "excerpt": "Miner's presentation and proposal structure: restate the prospect's problems, name the root cause, spell out the consequences and their goal so price is weighed against the cost of the gap. Then prese"
+    },
+    {
+      "id": "yt-wErEsjOrQv8",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevents objections with clarifying questions, tone and reframing",
+      "url": "https://www.youtube.com/watch?v=wErEsjOrQv8",
+      "publishedAt": "2026-09-19",
+      "outlet": "Lauren Tickner and Jeremy Miner",
+      "durationSec": 3159,
+      "views": 52659,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner argues that end-of-call objections come from shallow, surface-level discovery early on. He shows how to disarm with playful tone, clarify and probe for emotion, interject to steer the call, refr"
+    },
+    {
+      "id": "yt-TJq5x1Lg8no",
+      "type": "youtube",
+      "title": "How Jeremy Miner runs the first five minutes of a sales call with connection and situation questions",
+      "url": "https://www.youtube.com/watch?v=TJq5x1Lg8no",
+      "publishedAt": "2026-12-08",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1842,
+      "views": 15881,
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "Miner argues deals are mostly lost in the opening minutes. He shows how to lower guard with a calm tone, connection questions and a neutral agenda, loop on non-committal answers, interject to keep con"
+    },
+    {
+      "id": "yt-biqzmhZpu-o",
+      "type": "youtube",
+      "title": "How Jeremy Miner says new salespeople should survive year one: where to start and what to learn first",
+      "url": "https://www.youtube.com/watch?v=biqzmhZpu-o",
+      "publishedAt": "2026-11-25",
+      "outlet": "Jeremy Miner",
+      "durationSec": 2334,
+      "views": 24233,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Miner tells new reps to start in high-volume roles (cold calling, door-to-door, outbound), pick employers that train, and learn skills in order: question sequence, natural delivery, presence, tonality"
+    },
+    {
+      "id": "yt-O074onw3Ebk",
+      "type": "youtube",
+      "title": "How Jeremy Miner frames calls: pattern interrupts, results-based thinking and concerned tonality",
+      "url": "https://www.youtube.com/watch?v=O074onw3Ebk",
+      "publishedAt": "2025-03-31",
+      "outlet": "BRAD LEA TV",
+      "durationSec": 4588,
+      "views": 15657,
+      "topicIds": [],
+      "excerpt": "Miner explains NEPQ on Brad Lea's show: break salesperson patterns, use connection questions to lower guard and shift prospects from price to results, sell the outcome, and use curious, confused or co"
+    },
+    {
+      "id": "yt-LzGdNhcU5tg",
+      "type": "youtube",
+      "title": "How Jeremy Miner handles the 5 common objections: think it over, money, timing, trust, spouse",
+      "url": "https://www.youtube.com/watch?v=LzGdNhcU5tg",
+      "publishedAt": "2026-10-22",
+      "outlet": "Jeremy Miner",
+      "durationSec": 4890,
+      "views": 29078,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Miner teaches clarify, de-frame and reframe for five objections. He treats think-it-over and spouse as smokescreens, ties money to the buyer's stated outcome, and stresses that concerned tone, earned "
+    },
+    {
+      "id": "yt-03OyVEQ_yb8",
+      "type": "youtube",
+      "title": "How Jeremy Miner sells: skill over talent, pacing and tone to surface problems, preventing objections",
+      "url": "https://www.youtube.com/watch?v=03OyVEQ_yb8",
+      "publishedAt": "2024-05-15",
+      "outlet": "School of Hard Knocks Podcast",
+      "durationSec": 2508,
+      "views": 20545,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Miner argues selling is a learned skill, not a born trait. He shows how paced questions and curious, confused, concerned and playful tones disarm prospects and surface pain, why objections come from u"
+    },
+    {
+      "id": "yt-3q3wPSw7iBw",
+      "type": "youtube",
+      "title": "How Jeremy Miner frames buyers: four persuasion levels, reframes, tonality and pattern recognition",
+      "url": "https://www.youtube.com/watch?v=3q3wPSw7iBw",
+      "publishedAt": "2026-10-06",
+      "outlet": "Dan Henry and Jeremy Miner",
+      "durationSec": 3925,
+      "views": 14851,
+      "topicIds": [],
+      "excerpt": "Miner outlines four persuasion levels (features, behaviors, beliefs, identity), shows how to reframe objections, spot non-committal words and use a concerned tone, and argues top reps learn faster by "
+    },
+    {
+      "id": "yt-3sYuxr1cVxY",
+      "type": "youtube",
+      "title": "How Jeremy Miner frames top performance: commitment, problem-finding and tonality",
+      "url": "https://www.youtube.com/watch?v=3sYuxr1cVxY",
+      "publishedAt": "2025-10-14",
+      "outlet": "Dr. Gabrielle Lyon and Jeremy Miner",
+      "durationSec": 4419,
+      "views": 7769,
+      "topicIds": [],
+      "excerpt": "Miner ties success to commitment and learning from proven mentors, and shows NEPQ basics: break predictable openers, anchor on the prospect's desired result, dig past the surface problem, shift tone, "
+    },
+    {
+      "id": "yt-ZuMKzh0D4ys",
+      "type": "youtube",
+      "title": "Career in the AI era: Jeremy Miner on mastery and skill level with Net Revenue's founders",
+      "url": "https://www.youtube.com/watch?v=ZuMKzh0D4ys",
+      "publishedAt": "2026-04-09",
+      "outlet": "Next Level Podcast with Jeremy Miner and Jeremy Miner",
+      "durationSec": 3224,
+      "views": 1595,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Jeremy Miner and Net Revenue's team discuss AI and sales careers. Miner argues AI will mostly replace low-level selling, skill level beats call volume, reps should train before taking a job, and self-"
+    },
+    {
+      "id": "yt-CHPYC7aZFYc",
+      "type": "youtube",
+      "title": "How Jeremy Miner uses five tones to disarm prospects and open them up",
+      "url": "https://www.youtube.com/watch?v=CHPYC7aZFYc",
+      "publishedAt": "2024-10-15",
+      "outlet": "30 Minutes to President’s Club",
+      "durationSec": 2161,
+      "views": 14754,
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "Miner breaks down the curious (including familiar), confused, concerned, challenging and playful tones, with scripts for cold calls, discovery and consequence questions. He also covers results-based t"
+    },
+    {
+      "id": "yt-HP4K5KOOdac",
+      "type": "youtube",
+      "title": "How Jeremy Miner prevented objections selling door to door: pattern interrupts, problem gaps, lowered guard",
+      "url": "https://www.youtube.com/watch?v=HP4K5KOOdac",
+      "publishedAt": "2024-05-02",
+      "outlet": "D2D Experts",
+      "durationSec": 3197,
+      "views": 19065,
+      "topicIds": [],
+      "excerpt": "Miner explains how he sold alarms door to door and in B2B: disarm prospects with a confused tone and a non-salesy look, build a gap with pain and future pain to prevent objections, and agree with \"thi"
+    },
+    {
+      "id": "yt-KEVc0Fbb4ac",
+      "type": "youtube",
+      "title": "How Jeremy Miner developed NEPQ: from door-to-door rejection to a question-based sales process",
+      "url": "https://www.youtube.com/watch?v=KEVc0Fbb4ac",
+      "publishedAt": "2022-03-03",
+      "outlet": "Jeremy Miner",
+      "durationSec": 1573,
+      "views": 4681,
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Miner tells how failing at door-to-door alarm sales led him to apply behavioral science, neutral wording, a calmer voice and easy-to-answer questions, refined over about 12 years into NEPQ. He also ex"
+    },
+    {
+      "id": "essay-the-top-52-objections",
+      "type": "essay",
+      "title": "Objections: how Jeremy Miner and Matthew Ryder frame the 52 common ones (episode notes)",
+      "url": "https://7thlevelhq.com/the-top-52-objections",
+      "publishedAt": "2022-05-19",
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "Show notes for an episode on handling objections. They name three common ones (money, spouse or partner, thinking it over), note that some objections are specific to B2C or B2B, and pair each response"
+    },
+    {
+      "id": "essay-the-3-core-differences-between-traditional-sales-techniques-",
+      "type": "essay",
+      "title": "NEPQ vs traditional selling: show notes on objections and combative techniques",
+      "url": "https://7thlevelhq.com/the-3-core-differences-between-traditional-sales-techniques-and-nepq",
+      "publishedAt": "2022-07-21",
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "Short podcast show notes contrasting traditional sales techniques with NEPQ. They say old-school methods can be combative, boiler room selling triggers objections, consultative selling stays surface l"
+    },
+    {
+      "id": "essay-how-to-diffuse-prospect-objections",
+      "type": "essay",
+      "title": "Diffusing objections: NEPQ check-in questions and Clarify, Discuss, Diffuse",
+      "url": "https://7thlevelhq.com/how-to-diffuse-prospect-objections",
+      "publishedAt": null,
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "An essay from Miner's 7th Level that treats objections as concerns to hear out, not attack. It gives check-in questions to surface doubts early and a three-step method (Clarify, Discuss, Diffuse) that"
+    },
+    {
+      "id": "essay-how-your-tonality-is-keeping-you-broke-in-sales",
+      "type": "essay",
+      "title": "Tonality: why good questions alone don't close sales in NEPQ",
+      "url": "https://7thlevelhq.com/how-your-tonality-is-keeping-you-broke-in-sales",
+      "publishedAt": "2022-09-08",
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "Show notes for a Jeremy Miner and Matthew Ryder podcast episode. The core point is that the right questions aren't enough: the wrong tonality loses the sale, and how you ask should not trigger resista"
+    },
+    {
+      "id": "essay-how-to-prevent-the-christmas-objection",
+      "type": "essay",
+      "title": "Christmas objection: how Jeremy Miner frames prevention through the sales process",
+      "url": "https://7thlevelhq.com/how-to-prevent-the-christmas-objection",
+      "publishedAt": "2021-12-09",
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "Short show notes for a podcast episode. Miner says the \"after Christmas\" stall is certain to come up, and your sales process decides whether you still get the sale. The same process applies to other o"
+    },
+    {
+      "id": "essay-my-story-how-i-created-neuro-emotional-persuasion-questionin",
+      "type": "essay",
+      "title": "How Jeremy Miner created NEPQ: from failing door-to-door to questions that let prospects persuade themselves",
+      "url": "https://7thlevelhq.com/my-story-how-i-created-neuro-emotional-persuasion-questioning-nepq",
+      "publishedAt": null,
+      "outlet": "7thlevelhq.com",
+      "topicIds": [],
+      "excerpt": "Miner describes struggling to sell home security with a feature-pitching script, concluding he lacked skills, and building NEPQ over 12 years by testing questions and cutting words that triggered resi"
+    },
+    {
+      "id": "essay-jeremy-miner-the-neuroscience-of-selling-master-the-secrets-",
+      "type": "essay",
+      "title": "How Jeremy Miner uses neutral language and problem-finding to get prospects to sell themselves",
+      "url": "https://podcasts.happyscribe.com/young-and-profiting-with-hala-taha/jeremy-miner-the-neuroscience-of-selling-master-the-secrets-to-effortless-sales-e297",
+      "publishedAt": null,
+      "outlet": "podcasts.happyscribe.com",
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Miner explains NEPQ: interrupt salesy patterns with neutral, downplayed language, find several problems and their consequences to build a gap, read what prospects mean through tone, and re-engage ghos"
+    },
+    {
+      "id": "li-7280613823458201600",
+      "type": "linkedin_post",
+      "title": "7 unconventional sales tips that made me over $1M/year in commissions: 1️⃣ On a cold call ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_7-unconventional-sales-tips-that-made-me-activity-7280613823458201600-gt51",
+      "publishedAt": "2025-01-02",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "7 unconventional sales tips that made me over $1M/year in commissions:\n\n1️⃣ On a cold call (not outbound or inbound leads)\n\nPick up with:\n\n“It’s just [your name].”\n\nThe word ‘just’ implies familiarity"
+    },
+    {
+      "id": "li-7277714714195824640",
+      "type": "linkedin_post",
+      "title": "In 2000, I got a sales job to provide for my family. I almost quit seven weeks later. But ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_in-2000-i-got-a-sales-job-to-provide-for-activity-7277714714195824640-2Fmy",
+      "publishedAt": "2024-12-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "In 2000, I got a sales job to provide for my family.\n\nI almost quit seven weeks later.\n\nBut then I started to implement behavior science methods into my sales process.\n\n18-yrs later, these 5 psycholog"
+    },
+    {
+      "id": "li-7261407272923234304",
+      "type": "linkedin_post",
+      "title": "At 39, I made $2,922,656 in a single year I took 3-4 inbound sales calls a day Cold called",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_at-39-i-made-2922656-in-a-single-year-activity-7261407272923234304-jgM0",
+      "publishedAt": "2024-11-10",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "At 39, I made $2,922,656 in a single year\n\nI took 3-4 inbound sales calls a day\n\nCold called in between booked calls\n\nSold a service that cost between 40k-350k\n\nMade ~$61,000 in commission a week.\n\nHe"
+    },
+    {
+      "id": "li-7228052496772919296",
+      "type": "linkedin_post",
+      "title": "Here’s the daily schedule I followed when I made $2.9M in commissions in a single year: I ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_heres-the-daily-schedule-i-followed-when-activity-7228052496772919296-VFkc",
+      "publishedAt": "2024-08-10",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Here’s the daily schedule I followed when I made $2.9M in commissions in a single year:\n\nI worked for 8 ½ hours a day.\n\nI’d start working at 7 AM and I’d be done by 4:30 PM.\n\nMonday to Friday.\n\nI had "
+    },
+    {
+      "id": "li-7287136876572921859",
+      "type": "linkedin_post",
+      "title": "No one likes cold calling. But cold calling can be extremely profitable if you understand ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_no-one-likes-cold-calling-but-cold-calling-activity-7287136876572921859-rYkv",
+      "publishedAt": "2025-01-20",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "No one likes cold calling.\n\nBut cold calling can be extremely profitable if you understand how to trigger curiosity.\n\nHere's how to ACTUALLY get people to talk with you (and close more sales in the pr"
+    },
+    {
+      "id": "li-7359213851365507072",
+      "type": "linkedin_post",
+      "title": "Losing hope for your sales team? 👇🏼 It’s probably because they don’t have the right skil",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_losing-hope-for-your-sales-team-it-activity-7359213851365507072-Xzoi",
+      "publishedAt": "2025-08-07",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Losing hope for your sales team? 👇🏼\n\nIt’s probably because they don’t have the right skill set.\n\nWhen I started, I did what every sales trainer told me:\n⏩ Overcome objections\n⏩ Always be closing\n⏩ S"
+    },
+    {
+      "id": "li-7210722448881700864",
+      "type": "linkedin_post",
+      "title": "In sales, “I need to think about it” is not a real objection… If someone says “I need to t",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_in-sales-i-need-to-think-about-it-is-not-activity-7210722448881700864-LBh7",
+      "publishedAt": "2024-06-23",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "In sales, “I need to think about it” is not a real objection…\n\nIf someone says “I need to think about it,” it’s because you didn’t build a big enough gap in your prospects mind to make them feel the u"
+    },
+    {
+      "id": "li-7345443260829474817",
+      "type": "linkedin_post",
+      "title": "If you’re only focused on pitching and closing, do you think you’ll win more deals? My mon",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_if-youre-only-focused-on-pitching-and-closing-activity-7345443260829474817-IfZ0",
+      "publishedAt": "2025-06-30",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If you’re only focused on pitching and closing, do you think you’ll win more deals?\n\nMy money’s on no.\n\nProspects can feel when you’re just after the sale and not invested in actually helping them.\n\nT"
+    },
+    {
+      "id": "li-7338919557559951362",
+      "type": "linkedin_post",
+      "title": "Bad salespeople try to prevent objections from happening. The best salespeople listen for ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_bad-salespeople-try-to-prevent-objections-activity-7338919557559951362-F0A6",
+      "publishedAt": "2025-06-12",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Bad salespeople try to prevent objections from happening.\n\nThe best salespeople listen for uncertainty.\n \nIf your prospects don’t feel the consequence of inaction, they won’t move.\n\nWhen prospects say"
+    },
+    {
+      "id": "li-7215368907782553600",
+      "type": "linkedin_post",
+      "title": "It took me 17 years to learn these 8 sales lessons, but you can read them in under 3 minut",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_it-took-me-17-years-to-learn-these-8-sales-activity-7215368907782553600-jFtt",
+      "publishedAt": "2024-07-06",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "It took me 17 years to learn these 8 sales lessons, but you can read them in under 3 minutes.\n\n1. Sales isn’t adversarial. Sales is collaborative.\n\n2. You shouldn’t be pitching. You should be listenin"
+    },
+    {
+      "id": "li-7351965638585651201",
+      "type": "linkedin_post",
+      "title": "Cold calls. Emails. DMs. Your prospects get pitched every single day. Yet most reps still ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_cold-calls-emails-dms-your-prospects-get-activity-7351965638585651201-6qDd",
+      "publishedAt": "2025-07-18",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Cold calls. Emails. DMs. Your prospects get pitched every single day.\n\nYet most reps still open cold calls with: \n“Hi, I’m XYZ, and the reason I’m calling is this…”\n\n… and you lost them.\n\nTo stand out"
+    },
+    {
+      "id": "li-7343269066217816065",
+      "type": "linkedin_post",
+      "title": "The top 1% of salespeople ask questions that PULL their prospects into the conversation, n",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_4-powerful-sales-questions-every-top-1-salesperson-activity-7343269066217816065-Mfwl",
+      "publishedAt": "2025-06-24",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The top 1% of salespeople ask questions that PULL their prospects into the conversation, not PUSH them away.\n\nWhen they relive the pain of staying the same,\nChange becomes the obvious next step."
+    },
+    {
+      "id": "li-7306841033353392128",
+      "type": "linkedin_post",
+      "title": "Why Your Follow-Ups Are Getting Ignored \"Hey Jim, just following up… do you have any more ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_why-your-follow-ups-are-getting-ignored-activity-7306841033353392128-y_M0",
+      "publishedAt": "2025-03-16",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Why Your Follow-Ups Are Getting Ignored\n\"Hey Jim, just following up… do you have any more questions?\" ❌ Instantly lowers your status.\n\"We’d really love to work with you!\" ❌ Reeks of desperation.\nIf yo"
+    },
+    {
+      "id": "li-7350879243301511168",
+      "type": "linkedin_post",
+      "title": "There’s a right way and a wrong way to talk to your prospects. (You’re probably doing it t",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_theres-a-right-way-and-a-wrong-way-to-talk-activity-7350879243301511168-j5gN",
+      "publishedAt": "2025-07-15",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "There’s a right way and a wrong way to talk to your prospects.\n(You’re probably doing it the wrong way)\n\n❌ “Hey John, I’m just calling to check in… I left a couple of voicemails last week but didn’t h"
+    },
+    {
+      "id": "li-7371215669683458048",
+      "type": "linkedin_post",
+      "title": "The moment you realize sales objections aren’t personal, Everything changes. Selling isn’t",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_the-moment-you-realize-sales-objections-aren-activity-7371215669683458048-HRro",
+      "publishedAt": "2025-09-09",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The moment you realize sales objections aren’t personal,\nEverything changes.\n\nSelling isn’t just offering a solution.\n\nIt’s asking someone to change, and you know, we humans,\nWe’re wired to resist cha"
+    },
+    {
+      "id": "li-7348341958248910849",
+      "type": "linkedin_post",
+      "title": "Price objections are NOT about the price itself. It’s a prospect’s concern about what’s NO",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_price-objections-are-not-about-the-price-activity-7348341958248910849-yaLh",
+      "publishedAt": "2025-07-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Price objections are NOT about the price itself.\nIt’s a prospect’s concern about what’s NOT clear to them.\n\nIf you’re a sales leader, and 95% of your salespeople do this:\n\n→ Stops pitching when the pr"
+    },
+    {
+      "id": "li-7259595336422215681",
+      "type": "linkedin_post",
+      "title": "When I worked as a W-2 sales rep, companies would try to offer me a $250,000-$450,000 base",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_when-i-worked-as-a-w-2-sales-rep-companies-activity-7259595336422215681-uhVE",
+      "publishedAt": "2024-11-05",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "When I worked as a W-2 sales rep, companies would try to offer me a $250,000-$450,000 base salary and 5% in commissions.\n\nI'd always negotiate it to $0 in base salary and 11-16% in commissions.\n\nThat'"
+    },
+    {
+      "id": "li-7381361657974784000",
+      "type": "linkedin_post",
+      "title": "If your prospect can’t see the size of the problem, they’ll never see the value in solving",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_if-your-prospect-cant-see-the-size-of-the-activity-7381361657974784000--1WZ",
+      "publishedAt": "2025-10-07",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If your prospect can’t see the size of the problem, they’ll never see the value in solving it.\n\nThat’s why problem awareness questions are a game changer.\n\nThey don’t just scratch the surface, they ge"
+    },
+    {
+      "id": "li-7340377763163308034",
+      "type": "linkedin_post",
+      "title": "If you've been in sales longer than one day, you've heard every excuse: \"Summer slump.\" \"E",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_if-youve-been-in-sales-longer-than-one-day-activity-7340377763163308034-0ULx",
+      "publishedAt": "2025-06-16",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If you've been in sales longer than one day, you've heard every excuse:\n\n\"Summer slump.\" \n\"Economic uncertainty.\" \n\"Nobody buys right now.\"\n \"Mercury is in retrograde.\"\n\n(Yes, I've actually heard that"
+    },
+    {
+      "id": "li-7227327755279847424",
+      "type": "linkedin_post",
+      "title": "99% of sales reps cold call the wrong way. Here’s how to get people to talk with you (and ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_99-of-sales-reps-cold-call-the-wrong-way-activity-7227327755279847424-CIv5",
+      "publishedAt": "2024-08-08",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "99% of sales reps cold call the wrong way.\n\nHere’s how to get people to talk with you (and make 3x more sales):\n\n99% of people suck at cold calling.\n\nWhy?\n\nBecause they’ve been taught the wrong way.\n\n"
+    },
+    {
+      "id": "li-7300353322492858370",
+      "type": "linkedin_post",
+      "title": "You’re leaving money on the table if you don’t do this.. 👀 👉 COMMENT “Tonality” and I’ll",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_youre-leaving-money-on-the-table-if-you-activity-7300353322492858370-lZ7O",
+      "publishedAt": "2025-02-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "You’re leaving money on the table if you don’t do this.. 👀\n\n👉 COMMENT “Tonality” and I’ll send you my best training video on this!\n\nMost salespeople think closing is all about what you say… but the "
+    },
+    {
+      "id": "li-7285687272534892546",
+      "type": "linkedin_post",
+      "title": "Over my 17-year career, I averaged $2.4M/year in commissions as a W-2 sales rep. That’s 38",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_over-my-17-year-career-i-averaged-24m-activity-7285687272534892546-Jfxy",
+      "publishedAt": "2025-01-16",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Over my 17-year career, I averaged $2.4M/year in commissions as a W-2 sales rep.\n\nThat’s 38.7x the median income of a sales rep.\n\nHere’s the strategy I used to be in the top 1% of the Top 1%\n\nThe #1 t"
+    },
+    {
+      "id": "li-7257837592077881344",
+      "type": "linkedin_post",
+      "title": "If you had to start a career in sales from 0, and wanted to get to $350,000/year in the ne",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_if-you-had-to-start-a-career-in-sales-from-activity-7257837592077881344-lgXU",
+      "publishedAt": "2024-10-31",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "If you had to start a career in sales from 0, and wanted to get to $350,000/year in the next 12 months…\n\nHere are 7 powerful questions I’d use in every sales call:\n\n1. Connection Question\n\nExample for"
+    },
+    {
+      "id": "li-7368699980821200897",
+      "type": "linkedin_post",
+      "title": "The status quo = sales will drop. Most salespeople are still using outdated scripts, which",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_the-status-quo-sales-will-drop-most-salespeople-activity-7368699980821200897-7MNL",
+      "publishedAt": "2025-09-02",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The status quo = sales will drop.\n\nMost salespeople are still using outdated scripts, which trigger resistance from prospects.\n\nThe top 1% salespeople?\nThey don’t push hard.\n\nThey ask better questions"
+    },
+    {
+      "id": "li-7222254388705132546",
+      "type": "linkedin_post",
+      "title": "17 lessons on persuasion that took me 17 years in sales to learn: 1. Being liked doesn’t m",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_17-lessons-on-persuasion-that-took-me-17-activity-7222254388705132546-vIOA",
+      "publishedAt": "2024-07-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "17 lessons on persuasion that took me 17 years in sales to learn:\n\n1. Being liked doesn’t mean prospects will buy from you.\n\n2. If you sound biased, prospects will view you as just another salesperson"
+    },
+    {
+      "id": "li-7241823291462586368",
+      "type": "linkedin_post",
+      "title": "I’ve worked in sales all my life. Earned multiple 7 figures a year in commissions during m",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_ive-worked-in-sales-all-my-life-earned-activity-7241823291462586368-mpJ4",
+      "publishedAt": "2024-09-17",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I’ve worked in sales all my life.\n\nEarned multiple 7 figures a year in commissions during my 17 yr career before retiring.\n\nSold $279M+ worth of services and products across 4 different industries.\n\nH"
+    },
+    {
+      "id": "li-7343630714275266562",
+      "type": "linkedin_post",
+      "title": "Sales prospects give vague answers for 3 reasons: → You asked too fast → You missed your c",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_sales-prospects-give-vague-answers-for-3-activity-7343630714275266562-Giin",
+      "publishedAt": "2025-06-25",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Sales prospects give vague answers for 3 reasons:\n\n→ You asked too fast\n→ You missed your chance to connect\n→ They need time to think\n\nPacing your tone is what changes everything ‼️\n\nInstead of rushin"
+    },
+    {
+      "id": "li-7257086019131363329",
+      "type": "linkedin_post",
+      "title": "The best way to avoid objections? Get prospects to open up emotionally with you during the",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_the-best-way-to-avoid-objections-get-prospects-activity-7257086019131363329-3E8g",
+      "publishedAt": "2024-10-29",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "discovery-and-nepq-questions"
+      ],
+      "excerpt": "The best way to avoid objections?\n\nGet prospects to open up emotionally with you during the sales process.\n\nYou can do that using NEPQ Probing questions.\n\nLet's dive deeper:\n\nYou want to ask probing q"
+    },
+    {
+      "id": "li-7241098456688168960",
+      "type": "linkedin_post",
+      "title": "7 daily habits that helped me to go from broke college student at 21 to best-selling autho",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_7-daily-habits-that-helped-me-to-go-from-activity-7241098456688168960-qa9s",
+      "publishedAt": "2024-09-15",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "7 daily habits that helped me to go from broke college student at 21 to best-selling author at 45:\n\n1. Investing in myself\n\nBetween seminars, books, masterminds, training programs and mentors…\n\nI’ve i"
+    },
+    {
+      "id": "li-7284600118664716291",
+      "type": "linkedin_post",
+      "title": "I was a W-2 sales rep for 17 years. When I retired, I was ranked the 45th highest sales ea",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_i-was-a-w-2-sales-rep-for-17-years-when-activity-7284600118664716291-px1D",
+      "publishedAt": "2025-01-13",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "I was a W-2 sales rep for 17 years.\n\nWhen I retired, I was ranked the 45th highest sales earner from over 100M salespeople.\n\nHere's how I did it (and how you can replicate it):\n\nHere’s a timeline of m"
+    },
+    {
+      "id": "li-7220079974676893696",
+      "type": "linkedin_post",
+      "title": "Here are 4 powerful sales questions every top 1% salesperson asks: (And why they work like",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_here-are-4-powerful-sales-questions-every-activity-7220079974676893696-tQ1W",
+      "publishedAt": "2024-07-19",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Here are 4 powerful sales questions every top 1% salesperson asks:\n\n(And why they work like a charm)\n\nQuestion 1.\n\n“Can you walk me through what you meant by that?”\n\nQuestion 2.\n\n“Can you tell me more"
+    },
+    {
+      "id": "li-7308493167912194050",
+      "type": "linkedin_post",
+      "title": "The RIGHT way to SELL effectively 💯 The secret to closing more deals isn’t being more agg",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_the-right-way-to-sell-effectively-the-activity-7308493167912194050-2xyB",
+      "publishedAt": "2025-03-20",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "The RIGHT way to SELL effectively 💯\n\nThe secret to closing more deals isn’t being more aggressive—it’s about making prospects feel understood.\n\n🔥 Influence isn’t about pressure—it’s about emotional "
+    },
+    {
+      "id": "li-7271191744388485120",
+      "type": "linkedin_post",
+      "title": "Don't ignore these next 7 sales tips if you want to become a 1% sales rep. The biggest mis",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_dont-ignore-these-next-7-sales-tips-if-you-activity-7271191744388485120-HLOC",
+      "publishedAt": "2024-12-07",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Don't ignore these next 7 sales tips if you want to become a 1% sales rep.\n\nThe biggest mistake you can make in sales is not learning the right skills.\n\nMost salespeople wing it and hope for the best."
+    },
+    {
+      "id": "li-7269017421640859648",
+      "type": "linkedin_post",
+      "title": "5 sales calls techniques you were taught that are WRONG (and what to do instead): 1. \"Hey,",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_5-sales-calls-techniques-you-were-taught-activity-7269017421640859648-WZVO",
+      "publishedAt": "2024-12-01",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "5 sales calls techniques you were taught that are WRONG (and what to do instead):\n\n1. \"Hey, how is your day going? How’s the weather there?\"\n\nInstead say: \"Hey John, it’s ____________with XYZ it looks"
+    },
+    {
+      "id": "li-7262132056455860225",
+      "type": "linkedin_post",
+      "title": "24 years ago, I struggled to sell a thing. Today, we run the fastest-growing sales trainin",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_24-years-ago-i-struggled-to-sell-a-thing-activity-7262132056455860225-73rG",
+      "publishedAt": "2024-11-12",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "24 years ago, I struggled to sell a thing.\n\nToday, we run the fastest-growing sales training company in the US.\n\nAll thanks to this...\n\nI was expecting my first-born 23 years ago.\n\nI took a door-to-do"
+    },
+    {
+      "id": "li-7278801878044266496",
+      "type": "linkedin_post",
+      "title": "Someone at the office just asked me: “What’s the best way to ask better questions to make ",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_someone-at-the-office-just-asked-me-what-activity-7278801878044266496-KJ2L",
+      "publishedAt": "2024-12-28",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Someone at the office just asked me:\n\n“What’s the best way to ask better questions to make more sales?”\n\nHere’s my response👇\n\nWhen it comes to questions, there’s a lot to unpack.\n\nSo I’ll split this "
+    },
+    {
+      "id": "li-7308293784759369728",
+      "type": "linkedin_post",
+      "title": "“Your price is too high” means NOTHING. 🙄 It’s a knee-jerk reaction, not a real objection",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_your-price-is-too-high-means-nothing-activity-7308293784759369728-jo_8",
+      "publishedAt": "2025-03-20",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "“Your price is too high” means NOTHING. 🙄\n\nIt’s a knee-jerk reaction, not a real objection. 🤷‍♂️\n\nNext time, ask:\n👉 “Compared to what?”\n\n99% of the time, they have NO answer—because they weren’t ev"
+    },
+    {
+      "id": "li-7278077106679406593",
+      "type": "linkedin_post",
+      "title": "You get to the end of a sales call, and they say: 🗣️ “This looks good… I just need more t",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_you-get-to-the-end-of-a-sales-call-and-they-activity-7278077106679406593-9Tjf",
+      "publishedAt": "2024-12-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "You get to the end of a sales call, and they say:\n\n🗣️ “This looks good… I just need more time to do research”\n\nThis happens when you haven’t built a GAP from where they are, to where they want to be."
+    },
+    {
+      "id": "li-7179525886256238592",
+      "type": "linkedin_post",
+      "title": "If you cold call, your golden key to NOT getting hung up on is this… ​ You have to interru",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_if-you-cold-call-your-golden-key-to-not-activity-7179525886256238592-ggHv",
+      "publishedAt": "2024-03-29",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "cold-calling-and-openers"
+      ],
+      "excerpt": "If you cold call, your golden key to NOT getting hung up on is this…\n​\nYou have to interrupt patterns of what they already think about salespeople. \n​\nHere’s a cold call opener that we teach our clien"
+    },
+    {
+      "id": "li-7300699007033483264",
+      "type": "linkedin_post",
+      "title": "🔥 The #1 Reason Your Prospects Shut Down in Seconds (Fix This) If your tonality is off, i",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_the-1-reason-your-prospects-shut-down-activity-7300699007033483264-PU5z",
+      "publishedAt": "2025-02-27",
+      "outlet": "LinkedIn",
+      "topicIds": [
+        "tonality"
+      ],
+      "excerpt": "🔥 The #1 Reason Your Prospects Shut Down in Seconds (Fix This)\n\nIf your tonality is off, it doesn’t matter what you say—your prospects will tune out, resist, or shut down.\n\nMost sales reps unknowingl"
+    },
+    {
+      "id": "li-7200843214390493184",
+      "type": "linkedin_post",
+      "title": "Cold calling works. You just haven't been taught how to do it the right way. Here's how to",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_cold-calling-works-you-just-havent-been-activity-7200843214390493184-DCeL",
+      "publishedAt": "2024-05-27",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Cold calling works.\n\nYou just haven't been taught how to do it the right way.\n\nHere's how to stop getting rejected every time (and close more deals):\n\nThe majority of salespeople approach cold calling"
+    },
+    {
+      "id": "li-7255998868742434816",
+      "type": "linkedin_post",
+      "title": "Building rapport & trust is crucial. But not the way you've been taught to. \"How's your da",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_building-rapport-trust-is-crucial-but-activity-7255998868742434816-16_S",
+      "publishedAt": "2024-10-26",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Building rapport & trust is crucial.\n\nBut not the way you've been taught to.\n\n\"How's your day going?\"\n\"You catch the game last night?”\n\"How's the weather down there?\"\n\nThese generic questions won't cu"
+    },
+    {
+      "id": "li-7276627550582300672",
+      "type": "linkedin_post",
+      "title": "7 sales mistakes that are preventing you from being in the top 1% of your industry: 1. Fak",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_7-sales-mistakes-that-are-preventing-you-activity-7276627550582300672-P_u_",
+      "publishedAt": "2024-12-22",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "7 sales mistakes that are preventing you from being in the top 1% of your industry:\n\n1. Fake qualifying\n\n“Mr. Prospect, we’re gonna have a conversation to see if you’re a good fit for our company, bec"
+    },
+    {
+      "id": "li-7280976216105373696",
+      "type": "linkedin_post",
+      "title": "Prospect asks: 🗣️ “Is this a scam?” If you sell network marketing/business opportunities/",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_prospect-asks-is-this-a-scam-if-activity-7280976216105373696-gSli",
+      "publishedAt": "2025-01-03",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Prospect asks:\n\n🗣️ “Is this a scam?”\n\nIf you sell network marketing/business opportunities/affiliate marketing – you’ll get this some.\n\nHere’s how to handle it the best way:\n\nAnd it usually doesn’t e"
+    },
+    {
+      "id": "li-7311415770897383425",
+      "type": "linkedin_post",
+      "title": "This is what they REALLY mean 👇 1️⃣You haven't built a Big enough GAP from where they are",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_sales-salestips-activity-7311415770897383425-7wh2",
+      "publishedAt": "2025-03-28",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "This is what they REALLY mean 👇\n\n1️⃣You haven't built a Big enough GAP from where they are to where they want to go\n\n2️⃣ You didn't get them to Re-live their pain of their current situation & fear FU"
+    },
+    {
+      "id": "li-7168273577115430912",
+      "type": "linkedin_post",
+      "title": "7-12 seconds… ​ that's all you’ve got according to behavioral science… ​ …to set your pros",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_7-12-seconds-thats-all-youve-got-according-activity-7168273577115430912-p5Ds",
+      "publishedAt": "2024-02-27",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "7-12 seconds…\n​\nthat's all you’ve got according to behavioral science…\n​\n…to set your prospect on 1 of 2 paths.\n​\n1: Trusting you\n​\n2: Trying to get rid of you\n​\nVery scary if you don’t know exactly w"
+    },
+    {
+      "id": "li-7209585793407889408",
+      "type": "linkedin_post",
+      "title": "Don’t “be honest” with prospects. Try this one thing instead. ​ (Don’t be silly—I’m not te",
+      "url": "https://www.linkedin.com/posts/jeremyleeminer_dont-be-honest-with-prospects-try-this-activity-7209585793407889408-02rW",
+      "publishedAt": "2024-06-20",
+      "outlet": "LinkedIn",
+      "topicIds": [],
+      "excerpt": "Don’t “be honest” with prospects. Try this one thing instead.\n​\n(Don’t be silly—I’m not telling you to lie.)\n​\nLast week in my office here in Scottsdale, Arizona, I jumped on Zoom with our NEPQ™ Inner"
+    },
+    {
+      "id": "x-1721490134091121008",
+      "type": "x_post",
+      "title": "The most successful salespeople: 1) Sound human 2) Don’t complain 3) Follow a framework 4)",
+      "url": "https://x.com/jeremyleeminer/status/1721490134091121008",
+      "publishedAt": "2023-11-06",
+      "outlet": "X",
+      "views": 8856,
+      "topicIds": [],
+      "excerpt": "The most successful salespeople:\n\n1) Sound human\n2) Don’t complain\n3) Follow a framework\n4) Use the right tonality\n5) Know how to disarm their prospects\n6) Ask great questions\n7) Know how to prevent a"
+    },
+    {
+      "id": "x-1720818262462578866",
+      "type": "x_post",
+      "title": "Selling is like dating: Neediness is unattractive Desperation repels Chasing doesn’t work ",
+      "url": "https://x.com/jeremyleeminer/status/1720818262462578866",
+      "publishedAt": "2023-11-04",
+      "outlet": "X",
+      "views": 4443,
+      "topicIds": [],
+      "excerpt": "Selling is like dating:\n\nNeediness is unattractive\n\nDesperation repels\n\nChasing doesn’t work so well\n\nIf you want people to respect you, you need to raise your status"
+    },
+    {
+      "id": "x-1879361161663295722",
+      "type": "x_post",
+      "title": "Act like you have a packed calendar for the week. Act like you’re on the sales call to hel",
+      "url": "https://x.com/jeremyleeminer/status/1879361161663295722",
+      "publishedAt": "2025-01-15",
+      "outlet": "X",
+      "views": 3535,
+      "topicIds": [],
+      "excerpt": "Act like you have a packed calendar for the week.\n\nAct like you’re on the sales call to help, not to make a commission.\n\nAct like you have a lot of clients.\n\nProspect can sense your neediness and desp"
+    },
+    {
+      "id": "x-1693261654421614813",
+      "type": "x_post",
+      "title": "My sales income over the years: 2001: $187,318 2004: $327,661 2006: $785,982 2008: $1,367,",
+      "url": "https://x.com/jeremyleeminer/status/1693261654421614813",
+      "publishedAt": "2023-08-20",
+      "outlet": "X",
+      "views": 5387,
+      "topicIds": [],
+      "excerpt": "My sales income over the years:\n\n2001:  $187,318\n2004:  $327,661\n2006:  $785,982\n2008:  $1,367,218\n2012:  $2,488,746 \n2015:  $2,955,088\n2017:  Retired\n\nAlways worked commission-only sales jobs\n\nThis i"
+    },
+    {
+      "id": "x-1802809527248773164",
+      "type": "x_post",
+      "title": "Selling is a skill. Persuasion is a skill. Cold calling is a skill. Negotiation is a skill",
+      "url": "https://x.com/jeremyleeminer/status/1802809527248773164",
+      "publishedAt": "2024-06-17",
+      "outlet": "X",
+      "views": 2925,
+      "topicIds": [],
+      "excerpt": "Selling is a skill.\nPersuasion is a skill.\nCold calling is a skill.\nNegotiation is a skill.\nEmotional intelligence is a skill.\nGreat sales people are made, not born."
+    },
+    {
+      "id": "x-1705582879189696700",
+      "type": "x_post",
+      "title": "Sales is a status game. This lowers your status: ❌ I’m just following up with you This inc",
+      "url": "https://x.com/jeremyleeminer/status/1705582879189696700",
+      "publishedAt": "2023-09-23",
+      "outlet": "X",
+      "views": 4278,
+      "topicIds": [
+        "follow-up"
+      ],
+      "excerpt": "Sales is a status game.\n\nThis lowers your status:\n\n❌ I’m just following up with you\n\nThis increases your status:\n\n✅ Hey John, I just had a few mins to get back to you before my next appointment"
+    },
+    {
+      "id": "x-1721180646243029366",
+      "type": "x_post",
+      "title": "Hard pill to swallow: you’re only anxious about taking sales calls because you’ve been for",
+      "url": "https://x.com/jeremyleeminer/status/1721180646243029366",
+      "publishedAt": "2023-11-05",
+      "outlet": "X",
+      "views": 6988,
+      "topicIds": [],
+      "excerpt": "Hard pill to swallow: you’re only anxious about taking sales calls because you’ve been forced to use sales techniques that work against human behavior, which triggers sales resistance."
+    },
+    {
+      "id": "x-1770580669951078603",
+      "type": "x_post",
+      "title": "Prospect: “I want to look around at other vendors prices, then I’ll get back to you” Good ",
+      "url": "https://x.com/jeremyleeminer/status/1770580669951078603",
+      "publishedAt": "2024-03-20",
+      "outlet": "X",
+      "views": 8318,
+      "topicIds": [],
+      "excerpt": "Prospect: “I want to look around at other vendors prices, then I’ll get back to you”\n\nGood Sales Rep: “What are you hoping they’ll tell you?”\n\nProspect: “We just want to see what they offer too”\n\nGood"
+    },
+    {
+      "id": "x-1703408519049867652",
+      "type": "x_post",
+      "title": "Study tonality. Study influence. Study questioning Study persuasion. Study body language. ",
+      "url": "https://x.com/jeremyleeminer/status/1703408519049867652",
+      "publishedAt": "2023-09-17",
+      "outlet": "X",
+      "views": 3329,
+      "topicIds": [],
+      "excerpt": "Study tonality.\n\nStudy influence.\n\nStudy questioning \n\nStudy persuasion.\n\nStudy body language.\n\nTOP Selling isn’t just about memorizing a few closing lines at the end."
+    },
+    {
+      "id": "x-1688188209803509760",
+      "type": "x_post",
+      "title": "Sleep early. Hit the gym. Study more training courses. Get back with old leads. Cold-call ",
+      "url": "https://x.com/jeremyleeminer/status/1688188209803509760",
+      "publishedAt": "2023-08-06",
+      "outlet": "X",
+      "views": 2622,
+      "topicIds": [],
+      "excerpt": "Sleep early.\n\nHit the gym.\n\nStudy more training courses.\n\nGet back with old leads.\n\nCold-call to build a pipeline.\n\nInvest in acquiring advanced sales ability.\n\nHang around top performers.\n\nSales isn’"
+    },
+    {
+      "id": "x-1679428208637116416",
+      "type": "x_post",
+      "title": "Study these (to become a top 1% earner in sales): 1. Tonality 2. Persuasion 3. Negotiation",
+      "url": "https://x.com/jeremyleeminer/status/1679428208637116416",
+      "publishedAt": "2023-07-13",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Study these (to become a top 1% earner in sales):\n\n1. Tonality\n2. Persuasion\n3. Negotiation\n4. Questioning\n5. Problem-finding\n6. Human behavior\n7. Emotional intelligence"
+    },
+    {
+      "id": "x-1721127731901948320",
+      "type": "x_post",
+      "title": "Harsh truth: If someone in your industry sells more than you, your problems aren't the lea",
+      "url": "https://x.com/jeremyleeminer/status/1721127731901948320",
+      "publishedAt": "2023-11-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Harsh truth:\n\nIf someone in your industry sells more than you, your problems aren't the leads, the offer, or the economy.\n\nExcuses don't get you paid.\n\nBetter sales ability does."
+    },
+    {
+      "id": "x-1713555332155260981",
+      "type": "x_post",
+      "title": "The 3 pillars of a great sales professionals: Mentality: • Detached • Unbiased Skills: • Q",
+      "url": "https://x.com/jeremyleeminer/status/1713555332155260981",
+      "publishedAt": "2023-10-15",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "The 3 pillars of a great sales professionals:\n\nMentality:\n\n• Detached\n• Unbiased\n\nSkills:\n\n• Questioning skills\n• Objection handling skills\n\nPosture:\n\n• Right tonality\n• Right body language"
+    },
+    {
+      "id": "x-1675086602794684416",
+      "type": "x_post",
+      "title": "Selling in a nutshell: Talk like a friend. Listen like a psychologist. Ask questions like ",
+      "url": "https://x.com/jeremyleeminer/status/1675086602794684416",
+      "publishedAt": "2023-07-01",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Selling in a nutshell:  \n\nTalk like a friend.  \n\nListen like a psychologist.  \n\nAsk questions like a teacher.  \n\nFocus on tonality like an actor."
+    },
+    {
+      "id": "x-1699059817883824521",
+      "type": "x_post",
+      "title": "7 habits of highly successful salespeople: 1. Seek mentors 2. Wake up early 3. 20-min lunc",
+      "url": "https://x.com/jeremyleeminer/status/1699059817883824521",
+      "publishedAt": "2023-09-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "7 habits of highly successful salespeople:\n\n1. Seek mentors\n2. Wake up early\n3. 20-min lunch breaks\n4. Invest in advanced training\n5. Use weekends to get ahead\n6. Take care of their physical health\n7."
+    },
+    {
+      "id": "x-1691759208276849030",
+      "type": "x_post",
+      "title": "Things that will NOT help you close more sales: • Meditation • Taking cold showers • Liste",
+      "url": "https://x.com/jeremyleeminer/status/1691759208276849030",
+      "publishedAt": "2023-08-16",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Things that will NOT help you close more sales:\n\n• Meditation\n• Taking cold showers \n• Listening to \"self-help\" videos\n• Saying affirmations in the mirror\n• Pep talks\n\nThings that will:\n\n• The right s"
+    },
+    {
+      "id": "x-1709153891529400650",
+      "type": "x_post",
+      "title": "Side-effects of getting good at sales: → You get better at negotiating → You become better",
+      "url": "https://x.com/jeremyleeminer/status/1709153891529400650",
+      "publishedAt": "2023-10-03",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Side-effects of getting good at sales:\n\n→ You get better at negotiating\n→ You become better at reading tonality\n→ You learn to read body language\n→ You become more socially confident\n→ You get to unde"
+    },
+    {
+      "id": "x-1719678177511952839",
+      "type": "x_post",
+      "title": "Salespeople burn out for a simple reason: They were taught sales techniques that trigger s",
+      "url": "https://x.com/jeremyleeminer/status/1719678177511952839",
+      "publishedAt": "2023-11-01",
+      "outlet": "X",
+      "views": 3423,
+      "topicIds": [],
+      "excerpt": "Salespeople burn out for a simple reason:\n\nThey were taught sales techniques that trigger sales resistance.\n\nI would of burned out to if I was in a boxing match with prospects all the time.\n\nThe thick"
+    },
+    {
+      "id": "x-1700456519559496152",
+      "type": "x_post",
+      "title": "Cold call tip: Use the word \"just\" before introducing yourself. It implies they should be ",
+      "url": "https://x.com/jeremyleeminer/status/1700456519559496152",
+      "publishedAt": "2023-09-09",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Cold call tip:\n\nUse the word \"just\" before introducing yourself.\n\nIt implies they should be familiar with you.  \n\n\"Hey it's just ___, I was wondering if you could help me out for a moment?\"\n\n🔑 The ke"
+    },
+    {
+      "id": "x-1701181312709562840",
+      "type": "x_post",
+      "title": "Things you can't control 100% in sales: - Your product/service - Your leads - The economy ",
+      "url": "https://x.com/jeremyleeminer/status/1701181312709562840",
+      "publishedAt": "2023-09-11",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Things you can't control 100%  in sales:\n\n- Your product/service\n- Your leads\n- The economy\n\nThings you can:\n\n- Your skill level\n- Your attitude\n- Your work ethic\n\n Focus on what you can control."
+    },
+    {
+      "id": "x-1718213557072896273",
+      "type": "x_post",
+      "title": "Sales is a skills game: You're not born with advanced persuasion skills You're not born wi",
+      "url": "https://x.com/jeremyleeminer/status/1718213557072896273",
+      "publishedAt": "2023-10-28",
+      "outlet": "X",
+      "topicIds": [
+        "sales-career-and-training"
+      ],
+      "excerpt": "Sales is a skills game:\n\nYou're not born with advanced persuasion skills\n\nYou're not born with advanced negotiation skills\n\nYou're not born with advanced tonality skills\n\nYou're not born with advanced"
+    },
+    {
+      "id": "x-1700871807870316584",
+      "type": "x_post",
+      "title": "Everyone wants to be more persuasive. But not all will learn advanced questioning skills. ",
+      "url": "https://x.com/jeremyleeminer/status/1700871807870316584",
+      "publishedAt": "2023-09-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Everyone wants to be more persuasive.\nBut not all will learn advanced questioning skills.\n\nEveryone wants to sound natural.\nBut not all will practice for hours a week.\n\nEveryone wants to sell more.\nBu"
+    },
+    {
+      "id": "x-1697557416995381346",
+      "type": "x_post",
+      "title": "Sales is a must-have skill: Selling helps you help people solve problems Selling helps you",
+      "url": "https://x.com/jeremyleeminer/status/1697557416995381346",
+      "publishedAt": "2023-09-01",
+      "outlet": "X",
+      "views": 1869,
+      "topicIds": [],
+      "excerpt": "Sales is a must-have skill:\n\nSelling helps you help people solve problems\n\nSelling helps you build confidence\n\nSelling helps you communicate your ideas\n\nSelling helps you make a lot of money\n\nSelling "
+    },
+    {
+      "id": "x-1692536837313577350",
+      "type": "x_post",
+      "title": "Breakdown of my best year as a W-2 sales rep: I took 5-6 sales calls a day. Closed around ",
+      "url": "https://x.com/jeremyleeminer/status/1692536837313577350",
+      "publishedAt": "2023-08-18",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Breakdown of my best year as a W-2 sales rep:\n\nI took 5-6 sales calls a day.\n\nClosed around 64.7% of my calls/appointments \n\nEach call took me 30-40 min on average\n\nIn between calls I'd cold call pros"
+    },
+    {
+      "id": "x-1716401594038653292",
+      "type": "x_post",
+      "title": "Prospect: 🗣️ \"I need to think about it\" ❌ You said you liked it, what do you really need ",
+      "url": "https://x.com/jeremyleeminer/status/1716401594038653292",
+      "publishedAt": "2023-10-23",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Prospect: 🗣️ \"I need to think about it\"\n\n❌ You said you liked it, what do you really need to think about?\n\n✅ Not a problem….Now before I leave, what were you wanting to go over in your mind, just so "
+    },
+    {
+      "id": "x-1676593848103862277",
+      "type": "x_post",
+      "title": "7 mindset mistakes by salespeople: 1. I don't need to review my calls 2. Sales is just a n",
+      "url": "https://x.com/jeremyleeminer/status/1676593848103862277",
+      "publishedAt": "2023-07-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "7 mindset mistakes by salespeople:\n\n1. I don't need to review my calls\n2. Sales is just a numbers game\n3. No one buys in this economy\n4. Roleplaying is for beginners\n5. I always get the \"bad\" leads\n6."
+    },
+    {
+      "id": "x-1682337163675926528",
+      "type": "x_post",
+      "title": "Selling in a nutshell: Study persuasion like a hostage negotiator. Study human behavior li",
+      "url": "https://x.com/jeremyleeminer/status/1682337163675926528",
+      "publishedAt": "2023-07-21",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Selling in a nutshell:\n\nStudy persuasion like a hostage negotiator.\n\nStudy human behavior like a psychologist.\n\nAsk questions like Dr. Phil\n\nTalk like a friend."
+    },
+    {
+      "id": "x-1682389978238656516",
+      "type": "x_post",
+      "title": "Sales become simple when you understand it's never about you. It's about them 100% of the ",
+      "url": "https://x.com/jeremyleeminer/status/1682389978238656516",
+      "publishedAt": "2023-07-21",
+      "outlet": "X",
+      "views": 1807,
+      "topicIds": [],
+      "excerpt": "Sales become simple when you understand it's never about you.\n\nIt's about them 100% of the time\n\nSelling is NOT adversarial.  \n\nIt's collaborative\n\nThe top 1% earning salespeople know this."
+    },
+    {
+      "id": "x-1862932790582669742",
+      "type": "x_post",
+      "title": "When I was a sales rep, most sales people during lunch time would go out for food, chit ch",
+      "url": "https://x.com/jeremyleeminer/status/1862932790582669742",
+      "publishedAt": "2024-11-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "When I was a sales rep, most sales people during lunch time would go out for food, chit chat, and fool around until their next calls.\n\nWhat I did instead was bring my own lunches and would take 5 mins"
+    },
+    {
+      "id": "x-1684138855908212736",
+      "type": "x_post",
+      "title": "Don't focus on pitching, focus on better questioning Don't focus on closing, focus on disa",
+      "url": "https://x.com/jeremyleeminer/status/1684138855908212736",
+      "publishedAt": "2023-07-26",
+      "outlet": "X",
+      "views": 1313,
+      "topicIds": [],
+      "excerpt": "Don't focus on pitching, focus on better questioning\n\nDon't focus on closing, focus on disarming\n\nDon't focus on benefits, focus on selling the result\n\nDon't focus on you, focus on them"
+    },
+    {
+      "id": "x-1699784593896055035",
+      "type": "x_post",
+      "title": "Them: \"I love your sales tips, how did you learn them?\" Me: \"I invested over $288,000 in m",
+      "url": "https://x.com/jeremyleeminer/status/1699784593896055035",
+      "publishedAt": "2023-09-07",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Them:\n\n\"I love your sales tips, how did you learn them?\"\n\nMe:\n\n\"I invested over $288,000 in myself in acquiring those advanced skills, worked 10h+ a day, and followed \"boring\" daily routines.\"\n\nAlso t"
+    },
+    {
+      "id": "x-1703718020974059806",
+      "type": "x_post",
+      "title": "Old model of selling: - 10% Rapport - 10% Identifying problems - 50% Pitching - 30% Closin",
+      "url": "https://x.com/jeremyleeminer/status/1703718020974059806",
+      "publishedAt": "2023-09-18",
+      "outlet": "X",
+      "views": 2801,
+      "topicIds": [],
+      "excerpt": "Old model of selling:\n\n- 10% Rapport\n- 10% Identifying problems\n- 50% Pitching\n- 30% Closing\n\nNew model of selling:\n\n- 85% Building trust & the GAP\n- 10% Presentation\n- 5% Closing"
+    },
+    {
+      "id": "x-1700818907236311441",
+      "type": "x_post",
+      "title": "Clients care about price. But they care more about getting results. Clients care about the",
+      "url": "https://x.com/jeremyleeminer/status/1700818907236311441",
+      "publishedAt": "2023-09-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Clients care about price.\nBut they care more about getting results.\n\nClients care about the deliveries.\nBut they care more about having their problems solved.\n\nClients justify their purchases with log"
+    },
+    {
+      "id": "x-1703046117368139963",
+      "type": "x_post",
+      "title": "5 things you shouldn't underestimate in sales: • Focusing on your skill level, not just th",
+      "url": "https://x.com/jeremyleeminer/status/1703046117368139963",
+      "publishedAt": "2023-09-16",
+      "outlet": "X",
+      "views": 1937,
+      "topicIds": [],
+      "excerpt": "5 things you shouldn't underestimate in sales:\n\n• Focusing on your skill level, not just the numbers\n• Setting intentions before a call\n• Getting back with old leads\n• Reviewing your calls\n• Working o"
+    },
+    {
+      "id": "x-1605894948410122241",
+      "type": "x_post",
+      "title": "If I could meet my 18-year-old self, I'd tell him… \"Forget going to college for a \"real jo",
+      "url": "https://x.com/jeremyleeminer/status/1605894948410122241",
+      "publishedAt": "2022-12-22",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If I could meet my 18-year-old self, I'd tell him…\n\n\"Forget going to college for a \"real job\". Go all-in on sales. Learn how human behavior works, get a commission-only job, and never stop learning. M"
+    },
+    {
+      "id": "x-1686738640712470528",
+      "type": "x_post",
+      "title": "Imagine how much more you would sell if you approached every sales call as an opportunity ",
+      "url": "https://x.com/jeremyleeminer/status/1686738640712470528",
+      "publishedAt": "2023-08-02",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Imagine how much more you would sell if you approached every sales call as an opportunity to help someone get where they want to be instead of as another \"to-do\" in your calendar."
+    },
+    {
+      "id": "x-1691812122760471021",
+      "type": "x_post",
+      "title": "If I had to start my career from 0: The first thing I'd do would be to learn the right ski",
+      "url": "https://x.com/jeremyleeminer/status/1691812122760471021",
+      "publishedAt": "2023-08-16",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If I had to start my career from 0:\n\nThe first thing I'd do would be to learn the right skills from the right person.\n\nYou'll never be able to soak up 100% of their knowledge.\n\nBut if you can get 30% "
+    },
+    {
+      "id": "x-1689947340935680000",
+      "type": "x_post",
+      "title": "Average salespeople push prospects to buy. Great salespeople get prospects to pull them in",
+      "url": "https://x.com/jeremyleeminer/status/1689947340935680000",
+      "publishedAt": "2023-08-11",
+      "outlet": "X",
+      "views": 1492,
+      "topicIds": [],
+      "excerpt": "Average salespeople push prospects to buy.\n\nGreat salespeople get prospects to pull them in.\n\nSelling isn't adversarial.\n\nSelling is collaborative.\n\nBig difference."
+    },
+    {
+      "id": "x-1696885488655700363",
+      "type": "x_post",
+      "title": "Clients only care about the price. (if that's what you focus on) Clients want to get rid o",
+      "url": "https://x.com/jeremyleeminer/status/1696885488655700363",
+      "publishedAt": "2023-08-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Clients only care about the price.\n(if that's what you focus on)\n\nClients want to get rid of you.\n(if you trigger sales resistance)\n\nClients don't trust you.\n(if you lower your status in their mind)\n\n"
+    },
+    {
+      "id": "x-1598637194767368192",
+      "type": "x_post",
+      "title": "Sales Tip 2. Don't sound like every other salesperson. When you say things like: - I'm jus",
+      "url": "https://x.com/jeremyleeminer/status/1598637194767368192",
+      "publishedAt": "2022-12-02",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Sales Tip 2.\n\nDon't sound like every other salesperson.\n\nWhen you say things like:\n\n- I'm just following up\n- I'm just checking in\n\nAll you do is trigger sales resistance with older leads.\n\nInstead, s"
+    },
+    {
+      "id": "x-1709931453184966686",
+      "type": "x_post",
+      "title": "If you want to build urgency in the sale, ask prospects a consequence question. That's whe",
+      "url": "https://x.com/jeremyleeminer/status/1709931453184966686",
+      "publishedAt": "2023-10-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If you want to build urgency in the sale, ask prospects a consequence question.\n\nThat's when they realize they must do something to change their current situation."
+    },
+    {
+      "id": "x-1678459152031465472",
+      "type": "x_post",
+      "title": "Every salesperson gets bad leads. Every salesperson gets moody prospects. Every salesperso",
+      "url": "https://x.com/jeremyleeminer/status/1678459152031465472",
+      "publishedAt": "2023-07-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Every salesperson gets bad leads.\n\nEvery salesperson gets moody prospects.\n\nEvery salesperson gets some objections\n\nDon't use that as an excuse.\n\nBecause those who sell 5-10x more than you don't."
+    },
+    {
+      "id": "x-1836177880319230284",
+      "type": "x_post",
+      "title": "One of my favorite sayings in sales: \"Let go of the outcome if you want to increase your i",
+      "url": "https://x.com/jeremyleeminer/status/1836177880319230284",
+      "publishedAt": "2024-09-17",
+      "outlet": "X",
+      "views": 1523,
+      "topicIds": [],
+      "excerpt": "One of my favorite sayings in sales:\n\n\"Let go of the outcome if you want to increase your income.\"\n\nSounding detached highly increases your chances of closing the deal."
+    },
+    {
+      "id": "x-1708119519669969368",
+      "type": "x_post",
+      "title": "At 22, I was knocking on doors 12h a day and barely making sales. At 27, I had made my fir",
+      "url": "https://x.com/jeremyleeminer/status/1708119519669969368",
+      "publishedAt": "2023-09-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "At 22, I was knocking on doors 12h a day and barely making sales.\n\nAt 27, I had made my first $1M/year in commissions.\n\nNo one is a \"born\" salesperson.\n\nSales is a skill that you acquire/learn just li"
+    },
+    {
+      "id": "x-1815195546833076663",
+      "type": "x_post",
+      "title": "The most successful salespeople have this one trait: Genuine commitment and interest in he",
+      "url": "https://x.com/jeremyleeminer/status/1815195546833076663",
+      "publishedAt": "2024-07-22",
+      "outlet": "X",
+      "views": 1368,
+      "topicIds": [],
+      "excerpt": "The most successful salespeople have this one trait:\n\nGenuine commitment and interest in helping the other person find and solve their problems."
+    },
+    {
+      "id": "x-1770588640097538158",
+      "type": "x_post",
+      "title": "How do you close the deal? Simple just ask a few NEPQ Commitment questions: Examples of th",
+      "url": "https://x.com/jeremyleeminer/status/1770588640097538158",
+      "publishedAt": "2024-03-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "How do you close the deal?  Simple just ask a few NEPQ Commitment questions:\n\nExamples of these questions are:\n\n\"Do you feel like this could be the… answer for you? Why though?\"\n\n\"Do you feel like thi"
+    },
+    {
+      "id": "x-1715367329259757715",
+      "type": "x_post",
+      "title": "Asking no questions builds no urgency. Asking bad questions gets you no sale. Asking skill",
+      "url": "https://x.com/jeremyleeminer/status/1715367329259757715",
+      "publishedAt": "2023-10-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Asking no questions builds no urgency.\n\nAsking bad questions gets you no sale.\n\nAsking skilled questions gets you some sales.\n\nAsking skilled questions with right tonality and timing, gets you even mo"
+    },
+    {
+      "id": "x-1620372816515436544",
+      "type": "x_post",
+      "title": "Bad salespeople wing it. Average salespeople use mediocre frameworks. The top 1% earning s",
+      "url": "https://x.com/jeremyleeminer/status/1620372816515436544",
+      "publishedAt": "2023-01-31",
+      "outlet": "X",
+      "views": 1522,
+      "topicIds": [],
+      "excerpt": "Bad salespeople wing it.\n\nAverage salespeople use mediocre frameworks.\n\nThe top 1% earning salespeople use frameworks that work with human behavior."
+    },
+    {
+      "id": "x-1695745517387460977",
+      "type": "x_post",
+      "title": "Funny how every TOP 1% salespersons I speak with never complains about \"bad leads\", \"no-sh",
+      "url": "https://x.com/jeremyleeminer/status/1695745517387460977",
+      "publishedAt": "2023-08-27",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Funny how every TOP 1% salespersons I speak with never complains about \"bad leads\", \"no-shows\", and \"how bad the economy is\"."
+    },
+    {
+      "id": "x-1693624061660635593",
+      "type": "x_post",
+      "title": "The risk of investing in yourself to acquire more skills to make more money is nothing com",
+      "url": "https://x.com/jeremyleeminer/status/1693624061660635593",
+      "publishedAt": "2023-08-21",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "The risk of investing in yourself to acquire more skills to make more money is nothing compared to the risk of staying at the same level financially year after year."
+    },
+    {
+      "id": "x-1595486713887047689",
+      "type": "x_post",
+      "title": "At my peak, I closed over $29.5M in sales in a year I had a 64.7% closing rate 4 to 5 sale",
+      "url": "https://x.com/jeremyleeminer/status/1595486713887047689",
+      "publishedAt": "2022-11-23",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "At my peak, I closed over $29.5M in sales in a year\n\nI had a 64.7% closing rate\n\n4 to 5 sales calls a day\n\nThat year I made over $2.9M in commissions\n\nCommission-only sales job are underrated\n\nYou get"
+    },
+    {
+      "id": "x-1691034444293885952",
+      "type": "x_post",
+      "title": "Unpopular opinion: When acquiring advanced sales skills, working commission-only is far su",
+      "url": "https://x.com/jeremyleeminer/status/1691034444293885952",
+      "publishedAt": "2023-08-14",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Unpopular opinion:\n\nWhen acquiring advanced sales skills, working commission-only is far superior to base pay + smaller commission."
+    },
+    {
+      "id": "x-1713502510193754436",
+      "type": "x_post",
+      "title": "It's not your fault that prospects default to pushing salespeople away. But it IS your res",
+      "url": "https://x.com/jeremyleeminer/status/1713502510193754436",
+      "publishedAt": "2023-10-15",
+      "outlet": "X",
+      "views": 2071,
+      "topicIds": [],
+      "excerpt": "It's not your fault that prospects default to pushing salespeople away.\n\nBut it IS your responsibility to make sure they don't do the same to you."
+    },
+    {
+      "id": "x-1607349974366408704",
+      "type": "x_post",
+      "title": "The best salespeople have skin in the game. They show up daily. They take ownership of the",
+      "url": "https://x.com/jeremyleeminer/status/1607349974366408704",
+      "publishedAt": "2022-12-26",
+      "outlet": "X",
+      "views": 923,
+      "topicIds": [],
+      "excerpt": "The best salespeople have skin in the game.\n\nThey show up daily.\n\nThey take ownership of their results.\n\nThey invest their hard-earned money in learning better sales skills.\n\nTo get better results: in"
+    },
+    {
+      "id": "x-1821935793755320513",
+      "type": "x_post",
+      "title": "People care about your price. But they care more about solving their problems and getting ",
+      "url": "https://x.com/jeremyleeminer/status/1821935793755320513",
+      "publishedAt": "2024-08-09",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "People care about your price.\n\nBut they care more about solving their problems and getting results.\n\nEx. $10,000 can be a lot of money.\n\nBut $10,000 to solve a $150,000 problem is a steal.\n\nThat's why"
+    },
+    {
+      "id": "x-1813967589242175871",
+      "type": "x_post",
+      "title": "Did you know average-performing sales reps talk a whopping 72% of the time during a sales ",
+      "url": "https://x.com/jeremyleeminer/status/1813967589242175871",
+      "publishedAt": "2024-07-18",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Did you know average-performing sales reps talk a whopping 72% of the time during a sales call, while all the rainmakers talk for less than 25% of the time…\n\nThat means in a 60-min sales conversation,"
+    },
+    {
+      "id": "x-1605160085101109248",
+      "type": "x_post",
+      "title": "Sales Tip 4. Remove the f* bomb from your dictionary. No more: \"I'm just following up\" (ev",
+      "url": "https://x.com/jeremyleeminer/status/1605160085101109248",
+      "publishedAt": "2022-12-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Sales Tip 4.\n\nRemove the f* bomb from your dictionary.\n\nNo more: \"I'm just following up\" (every salesperson says this)\n\nYour prospects interpret that as:\n\n\"I'm just calling you trying to get your mone"
+    },
+    {
+      "id": "x-1717903986806636563",
+      "type": "x_post",
+      "title": "In 2012, I made a bit under $2.4M in sales commissions. I was on a commission-only deal. I",
+      "url": "https://x.com/jeremyleeminer/status/1717903986806636563",
+      "publishedAt": "2023-10-27",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "In 2012, I made a bit under $2.4M in sales commissions.\n\nI was on a commission-only deal.\n\nI took 5 to 6 sales calls a day\n\nI had a 64.7% closing rate of prospects I talked to\n\nI'd cold call outbound "
+    },
+    {
+      "id": "x-1710656229444386847",
+      "type": "x_post",
+      "title": "The best salespeople don't tell people they have a problem. They get people to figure out ",
+      "url": "https://x.com/jeremyleeminer/status/1710656229444386847",
+      "publishedAt": "2023-10-07",
+      "outlet": "X",
+      "views": 1642,
+      "topicIds": [],
+      "excerpt": "The best salespeople don't tell people they have a problem.\n\nThey get people to figure out on their own they have a problem and need to change their situation."
+    },
+    {
+      "id": "x-1559130082177859588",
+      "type": "x_post",
+      "title": "People care about prices. But they care more about solving problems. Solving a big enough ",
+      "url": "https://x.com/jeremyleeminer/status/1559130082177859588",
+      "publishedAt": "2022-08-15",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "People care about prices.\n\nBut they care more about solving problems.\n\nSolving a big enough problem justifies a big enough price.\n\n$30k to solve a $50k problem is a steal.\n\nThat's why you want people "
+    },
+    {
+      "id": "x-1798857463065903612",
+      "type": "x_post",
+      "title": "Selling becomes far easier once you start doing more of what works, and less of what doesn",
+      "url": "https://x.com/jeremyleeminer/status/1798857463065903612",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Selling becomes far easier once you start doing more of what works, and less of what doesn't.\n\nHere's what the average sales rep does:\n\n-Pitches more than they listen.\n-Pushes their product before eve"
+    },
+    {
+      "id": "x-1795651169894928610",
+      "type": "x_post",
+      "title": "I almost quit my first sales job. I started selling door-to-door while still in college. C",
+      "url": "https://x.com/jeremyleeminer/status/1795651169894928610",
+      "publishedAt": "2024-05-29",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "I almost quit my first sales job.\n\nI started selling door-to-door while still in college.\n\nCommission only.\n\nWorking 12h+ a day.\n\nBarely closed sales my first 8 weeks."
+    },
+    {
+      "id": "x-1624130827859767306",
+      "type": "x_post",
+      "title": "Price-based thinking: 🤔 \"I'll save $4,500 if I go with Company A\" Results-based thinking:",
+      "url": "https://x.com/jeremyleeminer/status/1624130827859767306",
+      "publishedAt": "2023-02-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Price-based thinking:\n\n🤔 \"I'll save $4,500 if I go with Company A\"\n\nResults-based thinking:\n\n🤔 \"These guys are going to solve XYZ problems and get us to where we want to be\""
+    },
+    {
+      "id": "x-1631821764182392832",
+      "type": "x_post",
+      "title": "I wasn't born a natural salesperson. I even thought about quitting. Then I acquired the ri",
+      "url": "https://x.com/jeremyleeminer/status/1631821764182392832",
+      "publishedAt": "2023-03-04",
+      "outlet": "X",
+      "views": 982,
+      "topicIds": [],
+      "excerpt": "I wasn't born a natural salesperson.\n\nI even thought about quitting.\n\nThen I acquired the right sales skills.\n\nWent from worst performer to best performer within the company quickly\n\nNo one hates sell"
+    },
+    {
+      "id": "x-1830695219232469229",
+      "type": "x_post",
+      "title": "I've spent a bit under 700k on sales training courses and seminars in my sales career… and",
+      "url": "https://x.com/jeremyleeminer/status/1830695219232469229",
+      "publishedAt": "2024-09-02",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "I've spent a bit under 700k on sales training courses and seminars in my sales career… and one of the best trainings I've done was hire an acting coach in Hollywood.\n\nThey taught me how to use my tona"
+    },
+    {
+      "id": "x-1651896624853966848",
+      "type": "x_post",
+      "title": "These will get you to $20k/mo and above: • Getting back with older leads • Cold calling to",
+      "url": "https://x.com/jeremyleeminer/status/1651896624853966848",
+      "publishedAt": "2023-04-28",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "These will get you to $20k/mo and above:\n\n• Getting back with older leads\n• Cold calling to build a pipeline\n• Your questioning ability\n• Learning how to master your tonality\n• Negotiating a commissio"
+    },
+    {
+      "id": "x-1798860816642724139",
+      "type": "x_post",
+      "title": "NEPQ has been proven in 158 different industries. Including yours. And no matter the indus",
+      "url": "https://x.com/jeremyleeminer/status/1798860816642724139",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "NEPQ has been proven in 158 different industries. Including yours.\n\nAnd no matter the industry…\n\nThere are only 3 things I need to know to sell anything.\n\n-What's the prospect's problem?\n-What are the"
+    },
+    {
+      "id": "x-1630727404036521985",
+      "type": "x_post",
+      "title": "Don't say: ❌ If this was free, would you do it? Say: ✅ What parts/aspects of what we went ",
+      "url": "https://x.com/jeremyleeminer/status/1630727404036521985",
+      "publishedAt": "2023-03-01",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Don't say:\n\n❌ If this was free, would you do it?\n\nSay:\n\n✅ What parts/aspects of what we went over do you feel are going to help you ______ (repeat back what they wanted) the most?\n\nReason: You want pe"
+    },
+    {
+      "id": "x-1719006350179520807",
+      "type": "x_post",
+      "title": "Is your ego holding you back from earning more? As I like to say: You are what your commis",
+      "url": "https://x.com/jeremyleeminer/status/1719006350179520807",
+      "publishedAt": "2023-10-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Is your ego holding you back from earning more?\n\nAs I like to say:\n\nYou are what your commission check says you are.\n\nIf you're not earning more money, it's because you haven't acquired the necessary "
+    },
+    {
+      "id": "x-1654211661492899844",
+      "type": "x_post",
+      "title": "If you: - Keep a healthy routine - Hang around top performers - Learn the right sales skil",
+      "url": "https://x.com/jeremyleeminer/status/1654211661492899844",
+      "publishedAt": "2023-05-04",
+      "outlet": "X",
+      "views": 843,
+      "topicIds": [],
+      "excerpt": "If you:\n\n- Keep a healthy routine\n- Hang around top performers\n- Learn the right sales skills\n- Be intentional with each sales call\n- Work smart\n\nYou'll be on a completely different income level in ju"
+    },
+    {
+      "id": "x-1862930944589709776",
+      "type": "x_post",
+      "title": "Crazy how much your ability to sell improves when you: -Don't assume your solution is the ",
+      "url": "https://x.com/jeremyleeminer/status/1862930944589709776",
+      "publishedAt": "2024-11-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Crazy how much your ability to sell improves when you:\n\n-Don't assume your solution is the best\n-Don't trigger sales resistance\n-Dialogue instead of pitching\n-Listen more than you talk\n-Talk with the "
+    },
+    {
+      "id": "x-1680283596886532097",
+      "type": "x_post",
+      "title": "Adversarial salespeople: • Product-pushers • Comes off as salesly • ABC's of Closing Colla",
+      "url": "https://x.com/jeremyleeminer/status/1680283596886532097",
+      "publishedAt": "2023-07-15",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Adversarial salespeople:\n\n• Product-pushers\n• Comes off as salesly\n• ABC's of Closing\n\nCollaborative salespeople:\n\n• Eliminates Sales Resistance\n• Problem-finder & problem-solver\n• Diffuses objections"
+    },
+    {
+      "id": "x-1778196963374276897",
+      "type": "x_post",
+      "title": "\"Hi my name is John and I'm calling from xyz company\" This is what every other sales perso",
+      "url": "https://x.com/jeremyleeminer/status/1778196963374276897",
+      "publishedAt": "2024-04-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "\"Hi my name is John and I'm calling from xyz company\"\n\nThis is what every other sales person says\n\nAnd if you sound like 99% of other sales people on a cold call, you're going to get the same results "
+    },
+    {
+      "id": "x-1719315833288102207",
+      "type": "x_post",
+      "title": "Them: \"Oh, I'm just looking for the best price\" You: If the price the most important thing",
+      "url": "https://x.com/jeremyleeminer/status/1719315833288102207",
+      "publishedAt": "2023-10-31",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Them: \"Oh, I'm just looking for the best price\"\n\nYou: If the price the most important thing to you or actually getting XYZ Result?\n\nDon't fall for the bait or else you'll be commoditized in their mind"
+    },
+    {
+      "id": "x-1699369356231065609",
+      "type": "x_post",
+      "title": "When I worked an office job: I didn't go out drinking on the weekends. My lunch break was ",
+      "url": "https://x.com/jeremyleeminer/status/1699369356231065609",
+      "publishedAt": "2023-09-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "When I worked an office job:\n\nI didn't go out drinking on the weekends.\n\nMy lunch break was 15 minutes max.\n\nI didn't get all of the \"good leads\".\n\nYou might not resonate with me...\n\nBut these made me"
+    },
+    {
+      "id": "x-1652688574729338882",
+      "type": "x_post",
+      "title": "You're not special. Every other sales professional gets unqualified, impatient, unresponsi",
+      "url": "https://x.com/jeremyleeminer/status/1652688574729338882",
+      "publishedAt": "2023-04-30",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "You're not special. \n\nEvery other sales professional gets unqualified, impatient, unresponsive leads. It's your job to help your prospect overcome the fear of change. That's what you get paid for."
+    },
+    {
+      "id": "x-1621549044223950848",
+      "type": "x_post",
+      "title": "How I made $2.9M in commissions in a single year as a sales rep: Sold $29,476,000.00 worth",
+      "url": "https://x.com/jeremyleeminer/status/1621549044223950848",
+      "publishedAt": "2023-02-03",
+      "outlet": "X",
+      "views": 811,
+      "topicIds": [],
+      "excerpt": "How I made $2.9M in commissions in a single year as a sales rep:\n\nSold $29,476,000.00 worth of product/services\nSpoke to 347 prospects\nMy closing ratio was 64.7%\n\nI wasn't a born salesperson.\n\nI just "
+    },
+    {
+      "id": "x-1689584911714340864",
+      "type": "x_post",
+      "title": "Pitching too early triggers sales resistance Sales resistance causes objections Objections",
+      "url": "https://x.com/jeremyleeminer/status/1689584911714340864",
+      "publishedAt": "2023-08-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Pitching too early triggers sales resistance\n\nSales resistance causes objections\n\nObjections cause the wall to go up\n\nYou're always better off asking NEPQ questions with the right tone.\n\nThere's a tim"
+    },
+    {
+      "id": "x-1631087747749367808",
+      "type": "x_post",
+      "title": "Sales lies that hold you back: 1. If people like you, they will buy from you. 2. Follow th",
+      "url": "https://x.com/jeremyleeminer/status/1631087747749367808",
+      "publishedAt": "2023-03-02",
+      "outlet": "X",
+      "views": 917,
+      "topicIds": [],
+      "excerpt": "Sales lies that hold you back:\n\n1. If people like you, they will buy from you.\n2. Follow the ABC's of sales (Always be Closing)\n3. My prospects are all broke\n4. Show your prospect how much you believe"
+    },
+    {
+      "id": "x-1915795486151495814",
+      "type": "x_post",
+      "title": "You're the expert — act like it. Not by pushing. Not by pitching. But by guiding the conve",
+      "url": "https://x.com/jeremyleeminer/status/1915795486151495814",
+      "publishedAt": "2025-04-25",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "You're the expert — act like it.\nNot by pushing. Not by pitching.\nBut by guiding the conversation like the professional you are.\n\nHere's what that actually looks like:\n✅ You set the frame early.\n✅ You"
+    },
+    {
+      "id": "x-1812662043671208236",
+      "type": "x_post",
+      "title": "Harsh truth: The top 1% sales reps in your industry get the work done even when they don't",
+      "url": "https://x.com/jeremyleeminer/status/1812662043671208236",
+      "publishedAt": "2024-07-15",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Harsh truth:\n\nThe top 1% sales reps in your industry get the work done even when they don't feel like it.\n\nThey study their sales scripts.\nThey prepare for common objections.\nThey get back with leads "
+    },
+    {
+      "id": "x-1798847021765525816",
+      "type": "x_post",
+      "title": "Leads not biting? No one buying? Is it the marketing? Is it the offer? Are the leads just ",
+      "url": "https://x.com/jeremyleeminer/status/1798847021765525816",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Leads not biting?  No one buying?\n\nIs it the marketing? Is it the offer?  Are the leads just plain bad?\n\nMaybe so…\n\nBut far more likely it's something you're NOT saying or asking that's sucking the sa"
+    },
+    {
+      "id": "x-1661108951776108556",
+      "type": "x_post",
+      "title": "Things you shouldn't do when you start earning 6-figures: - Buy a new luxury car - Inflate",
+      "url": "https://x.com/jeremyleeminer/status/1661108951776108556",
+      "publishedAt": "2023-05-23",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Things you shouldn't do when you start earning 6-figures:  \n\n- Buy a new luxury car \n- Inflate your lifestyle \n- Get complacent  \n\nThings you should:  \n\n- Invest your money  \n- Invest in more advanced"
+    },
+    {
+      "id": "x-1592480206077693955",
+      "type": "x_post",
+      "title": "You can always learn how to ask much better questions. You can always improve your body la",
+      "url": "https://x.com/jeremyleeminer/status/1592480206077693955",
+      "publishedAt": "2022-11-15",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "You can always learn how to ask much better questions.\n\nYou can always improve your body language.\n\nYou can always acquire more advanced tonality.\n\nThere's no end to learning in sales."
+    },
+    {
+      "id": "x-1876265011540304096",
+      "type": "x_post",
+      "title": "Just because you don't want to sound scripted on a sales call doesn't mean you shouldn't h",
+      "url": "https://x.com/jeremyleeminer/status/1876265011540304096",
+      "publishedAt": "2025-01-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Just because you don't want to sound scripted on a sales call doesn't mean you shouldn't have a script.\n\nLeonardo DiCaprio has a script for his movies, yet nobody thinks he sounds scripted… but why?\n\n"
+    },
+    {
+      "id": "x-1560356727379427330",
+      "type": "x_post",
+      "title": "10 seconds sales tips: • Ask better questions • Never sound desperate • Don't become defen",
+      "url": "https://x.com/jeremyleeminer/status/1560356727379427330",
+      "publishedAt": "2022-08-18",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "10 seconds sales tips:\n\n• Ask better questions\n• Never sound desperate\n• Don't become defensive\n• Improve your body language\n• Stop sounding like a salesperson\n• Become a problem finder and problem so"
+    },
+    {
+      "id": "x-1768389338096943156",
+      "type": "x_post",
+      "title": "Back when I was cold calling in the (Debt Relief) industry, one day simply by accident I w",
+      "url": "https://x.com/jeremyleeminer/status/1768389338096943156",
+      "publishedAt": "2024-03-14",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Back when I was cold calling in the (Debt Relief) industry, one day simply by accident I was shuffling around some papers in my hand.\n\nAnd when I did this, I noticed that the prospect seemed to slow d"
+    },
+    {
+      "id": "x-1654801402160373778",
+      "type": "x_post",
+      "title": "Harsh truth: Getting \"pumped up\" to sell will only get you so far. External Motivation isn",
+      "url": "https://x.com/jeremyleeminer/status/1654801402160373778",
+      "publishedAt": "2023-05-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Harsh truth:   \n\nGetting \"pumped up\" to sell will only get you so far. External Motivation isn't self-sustaining. It will always wear off. If you want to sell more, learn the right words, questions an"
+    },
+    {
+      "id": "x-1762680622576005499",
+      "type": "x_post",
+      "title": "Are introverts or extroverts better at sales? The truth is… It doesn't matter I know tons ",
+      "url": "https://x.com/jeremyleeminer/status/1762680622576005499",
+      "publishedAt": "2024-02-28",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Are introverts or extroverts better at sales?\n\nThe truth is… It doesn't matter\n\nI know tons of introverts AND extroverts making 7 figures a year in commission in their industries while the average rep"
+    },
+    {
+      "id": "x-1705167594930548767",
+      "type": "x_post",
+      "title": "When I started my career in sales: I used to think making $15k per month was impossible. T",
+      "url": "https://x.com/jeremyleeminer/status/1705167594930548767",
+      "publishedAt": "2023-09-22",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "When I started my career in sales:\n\nI used to think making $15k per month was impossible.\n\nThen I started hanging around and learning from people who were already making 15k per month in commissions."
+    },
+    {
+      "id": "x-1588100925888950272",
+      "type": "x_post",
+      "title": "How successful salespeople operate: • Review where they could do better • Diligently prepa",
+      "url": "https://x.com/jeremyleeminer/status/1588100925888950272",
+      "publishedAt": "2022-11-03",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "How successful salespeople operate:\n\n• Review where they could do better\n• Diligently preparing for calls\n• Never ever stop learning\n\nWhy salespeople fail:\n\n• Don't take ownership\n• Develop an ego pro"
+    },
+    {
+      "id": "x-1963777422005780632",
+      "type": "x_post",
+      "title": "Try saying THIS instead 👇👇 ❌ DON'T SAY: \"I'm just calling to follow up\" ✅ SAY THIS: \"I w",
+      "url": "https://x.com/jeremyleeminer/status/1963777422005780632",
+      "publishedAt": "2025-09-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Try saying THIS instead 👇👇\n\n❌ DON'T SAY: \"I'm just calling to follow up\"\n\n✅ SAY THIS: \"I was thinking about our last conversation and had a couple of ideas that might be helpful, would you be open t"
+    },
+    {
+      "id": "x-1782126319113027611",
+      "type": "x_post",
+      "title": "I see a lot of motivation videos online to help you build confidence in sales… they're coo",
+      "url": "https://x.com/jeremyleeminer/status/1782126319113027611",
+      "publishedAt": "2024-04-21",
+      "outlet": "X",
+      "views": 1621,
+      "topicIds": [],
+      "excerpt": "I see a lot of motivation videos online to help you build confidence in sales… they're cool and all, but the truth is this:\n\nYour confidence level will always come down to your skill Level.  Nothing m"
+    },
+    {
+      "id": "x-1874172013881024825",
+      "type": "x_post",
+      "title": "I turned down a $450,000 base + 5% commission… For a $0 BASE + 9% commission The following",
+      "url": "https://x.com/jeremyleeminer/status/1874172013881024825",
+      "publishedAt": "2024-12-31",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "I turned down a $450,000 base + 5% commission…\n\nFor a $0 BASE + 9% commission\n\nThe following year, I made a little under $1.8 million as a W2 sales rep…\n\nHad I taken the base, I would have made just a"
+    },
+    {
+      "id": "x-1798861661820059965",
+      "type": "x_post",
+      "title": "So what IS the ultimate way to \"sell a pen\" to a modern skeptical buyer??? Well, consider ",
+      "url": "https://x.com/jeremyleeminer/status/1798861661820059965",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "So what IS the ultimate way to \"sell a pen\" to a modern skeptical buyer???\n\nWell, consider handling it this way:\n\nImagine it's a high-powered CEO you're talking with when suddenly he stops mid-sentenc"
+    },
+    {
+      "id": "x-1550060613145067520",
+      "type": "x_post",
+      "title": "Get better at sales: Replace talking with listening. Replace excitement with neutrality Re",
+      "url": "https://x.com/jeremyleeminer/status/1550060613145067520",
+      "publishedAt": "2022-07-21",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Get better at sales:\n\nReplace talking with listening.\n\nReplace excitement with neutrality \n\nReplace neediness with detachment.\n\nReplace product pitching with problem-finding.\n\nReplace surface-level qu"
+    },
+    {
+      "id": "x-1821918519321358741",
+      "type": "x_post",
+      "title": "5 words that will commoditize you as a salesperson: -We're the cheapest -We offer the best",
+      "url": "https://x.com/jeremyleeminer/status/1821918519321358741",
+      "publishedAt": "2024-08-09",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "5 words that will commoditize you as a salesperson:\n\n-We're the cheapest\n-We offer the best discount\n-What's your budget for this?\n-We offer competitive prices\n-We have the best price in the market\n\nA"
+    },
+    {
+      "id": "x-1770580782027030928",
+      "type": "x_post",
+      "title": "If somebody says \"we don't have the funds right now, call us back later\" or \"It's too expe",
+      "url": "https://x.com/jeremyleeminer/status/1770580782027030928",
+      "publishedAt": "2024-03-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If somebody says \"we don't have the funds right now, call us back later\" or \"It's too expensive,\" then you haven't learned YET how to get them in 'results' based thinking over 'price or cost' based th"
+    },
+    {
+      "id": "x-1795538674379358715",
+      "type": "x_post",
+      "title": "Old model of selling: -Build fake report -Price based thinking -Asking surface level quest",
+      "url": "https://x.com/jeremyleeminer/status/1795538674379358715",
+      "publishedAt": "2024-05-28",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Old model of selling:\n-Build fake report\n-Price based thinking\n-Asking surface level questions\n-Focused on features & benefits\n-High-pressure sales tactics"
+    },
+    {
+      "id": "x-1762680320707776828",
+      "type": "x_post",
+      "title": "How average sales people contact old leads: \"Hey Jim just following up to see how things a",
+      "url": "https://x.com/jeremyleeminer/status/1762680320707776828",
+      "publishedAt": "2024-02-28",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "How average sales people contact old leads: \"Hey Jim just following up to see how things are going…\" ❌\n\nHow the pros contact old leads: \"Hey Jim, its Jeremy…Jeremy Miner… I just had time to actually g"
+    },
+    {
+      "id": "x-1770581162735657320",
+      "type": "x_post",
+      "title": "Pattern interrupts can make or break your cold calls… For example, if you're cold calling ",
+      "url": "https://x.com/jeremyleeminer/status/1770581162735657320",
+      "publishedAt": "2024-03-20",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Pattern interrupts can make or break your cold calls…\n\nFor example, if you're cold calling for distressed properties, shuffle around some papers in the beginning of the calls and say \"Hey (name), I'ts"
+    },
+    {
+      "id": "x-1853504294273863737",
+      "type": "x_post",
+      "title": "Your prospects have the money to buy your product or service… You're just not good enough ",
+      "url": "https://x.com/jeremyleeminer/status/1853504294273863737",
+      "publishedAt": "2024-11-04",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Your prospects have the money to buy your product or service…\n\nYou're just not good enough yet on switching them from priced based thinking to results based thinking"
+    },
+    {
+      "id": "x-1717541599154962898",
+      "type": "x_post",
+      "title": "Winning in sales = Having skin in the game. The Best salespeople show up daily. The Best s",
+      "url": "https://x.com/jeremyleeminer/status/1717541599154962898",
+      "publishedAt": "2023-10-26",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Winning in sales = Having skin in the game.\n\nThe Best salespeople show up daily.\n\nThe Best salespeople invest money into Advanced training.\n\nThe Best salespeople prefer commissions over a base salary."
+    },
+    {
+      "id": "x-1782127327893471487",
+      "type": "x_post",
+      "title": "Most sales trainers will tell you to be super energetic on a cold call, but here's the tru",
+      "url": "https://x.com/jeremyleeminer/status/1782127327893471487",
+      "publishedAt": "2024-04-21",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Most sales trainers will tell you to be super energetic on a cold call, but here's the truth…Its costing you tons of deals, you could be making…\n\nEvery other sales person cold calls like they're super"
+    },
+    {
+      "id": "x-1786510233252270475",
+      "type": "x_post",
+      "title": "Sales people ask me all the time \"Whats the best way to start learning NEPQ\" My answer is ",
+      "url": "https://x.com/jeremyleeminer/status/1786510233252270475",
+      "publishedAt": "2024-05-03",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Sales people ask me all the time \"Whats the best way to start learning NEPQ\"\n\nMy answer is always the same.\n\n\"Start using it on your dad\"\n\"Start using it on your girlfriend\"\n\"Start using it at the McD"
+    },
+    {
+      "id": "x-1567081083505721347",
+      "type": "x_post",
+      "title": "People used to ask me my secret to staying in the top 1% of my industry. I would tell them",
+      "url": "https://x.com/jeremyleeminer/status/1567081083505721347",
+      "publishedAt": "2022-09-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "People used to ask me my secret to staying in the top 1% of my industry.\n\nI would tell them it's the amount of books I read.\n\nThe amount of money I invested in training.\n\nAnd the amount of time I'd ta"
+    },
+    {
+      "id": "x-1910909612762833325",
+      "type": "x_post",
+      "title": "If a prospect says \"I'm not interested\" say THIS word for word👇 \"Oh, yeah, John, and just",
+      "url": "https://x.com/jeremyleeminer/status/1910909612762833325",
+      "publishedAt": "2025-04-12",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "If a prospect says \"I'm not interested\" say THIS word for word👇\n\n\"Oh, yeah, John, and just so you're aware, I'm not quite sure we can even help you yet. We'd have to understand a little bit more abou"
+    },
+    {
+      "id": "x-1501918777050644481",
+      "type": "x_post",
+      "title": "I had a 16-year career in sales. Here's what my commissions looked like: Age 22: 0 Age 25:",
+      "url": "https://x.com/jeremyleeminer/status/1501918777050644481",
+      "publishedAt": "2022-03-10",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "I had a 16-year career in sales.\n\nHere's what my commissions looked like:\n\nAge 22: 0\nAge 25: 250k/yr\nAge 27: 750k/yr\nAge 31: 1.3M/yr\nAge 33: 2.4M/yr\nAge 38: 3M/yr\n\nI sold in 4 different industries and"
+    },
+    {
+      "id": "x-1569803495586267137",
+      "type": "x_post",
+      "title": "Sales 101: 1. Right mindset (detached, not needy) 2. Right tonality (neutral, and curious)",
+      "url": "https://x.com/jeremyleeminer/status/1569803495586267137",
+      "publishedAt": "2022-09-13",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Sales 101:\n\n1. Right mindset\n(detached, not needy)\n\n2. Right tonality\n(neutral, and curious)\n\n3. Find the problem\n(ask the right NEPQ questions)\n\n4. Listen to their answers\n(To restate their points)\n\n"
+    },
+    {
+      "id": "x-1513577999098171393",
+      "type": "x_post",
+      "title": "Sales is the best skill anyone can learn. Sales is all about understanding human psycholog",
+      "url": "https://x.com/jeremyleeminer/status/1513577999098171393",
+      "publishedAt": "2022-04-11",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Sales is the best skill anyone can learn.\n\nSales is all about understanding human psychology.\n\nUnderstanding humans leads to better relationships.\n\nBetter relationships are the foundation of a happy l"
+    },
+    {
+      "id": "x-1798861272659968063",
+      "type": "x_post",
+      "title": "What makes a top 1% earning sales legend a top 1% earning sales legend? It's easy to say t",
+      "url": "https://x.com/jeremyleeminer/status/1798861272659968063",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "What makes a top 1% earning sales legend a top 1% earning sales legend?\n\nIt's easy to  say they have better leads, a better product, \"talent,\" or they were born with the \"gift of the gab.\"\n\nAfter almo"
+    },
+    {
+      "id": "x-2011121253244088410",
+      "type": "x_post",
+      "title": "Please STOP saying this... You want to \"Sell the exit\" which means you're acting as if you",
+      "url": "https://x.com/jeremyleeminer/status/2011121253244088410",
+      "publishedAt": "2026-01-13",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Please STOP saying this...\n\nYou want to \"Sell the exit\" which means you're acting as if you're okay with hopping off the call right now & not trying to sell them, this gets their guard down.\n\nTo do th"
+    },
+    {
+      "id": "x-1798860670877978826",
+      "type": "x_post",
+      "title": "Typically in any sales conversation after you've connected, you want to find out about you",
+      "url": "https://x.com/jeremyleeminer/status/1798860670877978826",
+      "publishedAt": "2024-06-06",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Typically in any sales conversation after you've connected, you want to find out about your prospect… what their situation is, and how they got there.\n\nNow, it's common to assume a prospect already kn"
+    },
+    {
+      "id": "x-1544312402279366666",
+      "type": "x_post",
+      "title": "Get rid of this to make more sales: 1. Commission breath 2. Overexcited tonality 3. 80% pi",
+      "url": "https://x.com/jeremyleeminer/status/1544312402279366666",
+      "publishedAt": "2022-07-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Get rid of this to make more sales:\n\n1. Commission breath\n2. Overexcited tonality\n3. 80% pitch sales calls\n4. Me vs prospect attitude\n5. Objection-handling mode\n6. Attachment to the outcome\n7. Forcing"
+    },
+    {
+      "id": "x-1524525113969889280",
+      "type": "x_post",
+      "title": "The old way of selling: always be closing The new way of selling: always be diffusing The ",
+      "url": "https://x.com/jeremyleeminer/status/1524525113969889280",
+      "publishedAt": "2022-05-11",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "The old way of selling: always be closing\nThe new way of selling: always be diffusing\n\nThe old way of selling: pitching\nThe new way of selling: dialoguing\n\nThe old way triggers sales resistance.\n\nThe "
+    },
+    {
+      "id": "x-1511356901250023427",
+      "type": "x_post",
+      "title": "You don't need to handle objections You need to prevent them You don't need to push your p",
+      "url": "https://x.com/jeremyleeminer/status/1511356901250023427",
+      "publishedAt": "2022-04-05",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "You don't need to handle objections\nYou need to prevent them\n\nYou don't need to push your product\nYou need prospects persuading themselves into buying\n\nYou don't need more leads\nYou need better skills"
+    },
+    {
+      "id": "x-1519714787306971139",
+      "type": "x_post",
+      "title": "What used to work (old economy): - Sell the benefits - Assume the sale - Always be closing",
+      "url": "https://x.com/jeremyleeminer/status/1519714787306971139",
+      "publishedAt": "2022-04-28",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "What used to work (old economy):\n\n- Sell the benefits\n- Assume the sale\n- Always be closing\n\nWhat works now (new economy):\n\n- Always be diffusing\n- Ask NEPQ questions\n- Be a problem finder and solver\n"
+    },
+    {
+      "id": "x-1566027583166324737",
+      "type": "x_post",
+      "title": "Stone-age selling techniques don't work I used to: • Read old books • Follow outdated scri",
+      "url": "https://x.com/jeremyleeminer/status/1566027583166324737",
+      "publishedAt": "2022-09-03",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Stone-age selling techniques don't work\n\nI used to:\n\n• Read old books\n• Follow outdated scripts\n• Use adversarial techniques\n\nWas barely making bank\n\nSwitched to:\n\n• Problem finding + solving\n• Applyi"
+    },
+    {
+      "id": "x-1520143192632573952",
+      "type": "x_post",
+      "title": "When I started in sales every technique sounded shady and immoral. Instead of quitting... ",
+      "url": "https://x.com/jeremyleeminer/status/1520143192632573952",
+      "publishedAt": "2022-04-29",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "When I started in sales every technique sounded shady and immoral.\n\nInstead of quitting...\n\nI came up with new sales techniques that worked WITH human behavior.\n\nThe results?\n\nFelt great about myself."
+    },
+    {
+      "id": "x-1539638041635164160",
+      "type": "x_post",
+      "title": "Take ownership instead of blaming prospects. Prospect is fearful? Help them overcome it. P",
+      "url": "https://x.com/jeremyleeminer/status/1539638041635164160",
+      "publishedAt": "2022-06-22",
+      "outlet": "X",
+      "topicIds": [],
+      "excerpt": "Take ownership instead of blaming prospects.\n\nProspect is fearful? Help them overcome it.\n\nProspect is unemotional? Make him see his problem.\n\nProspect is skeptical? Make yourself the trusted authorit"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/jeremy-miner/mcp",
+    "serverName": "jeremy-miner-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search Jeremy Miner's playbooks on NEPQ questions, objections, tonality, cold calling and closing.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in Jeremy Miner's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

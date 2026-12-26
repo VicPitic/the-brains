@@ -1893,5 +1893,62 @@
       "search": "takes on design, landing pages, growing on X and shipping indie products",
       "sourcesLabel": "X posts, newsletters and interviews"
     }
+  },
+  {
+    "slug": "jeremy-miner",
+    "name": "Jeremy Miner",
+    "x": "jeremyleeminer",
+    "linkedin": "jeremyleeminer",
+    "youtubeChannelQuery": "Jeremy Miner",
+    "youtubeQueries": [
+      "Jeremy Miner interview",
+      "Jeremy Miner NEPQ podcast",
+      "Jeremy Miner sales objections",
+      "Jeremy Miner cold calling",
+      "Jeremy Miner closing sales questions",
+      "Jeremy Miner tonality",
+      "Next Level Podcast with Jeremy Miner",
+      "Jeremy Miner live role play sales call"
+    ],
+    "sites": [
+      {
+        "domain": "7thlevelhq.com",
+        "search": "blog articles by Jeremy Miner on sales, NEPQ questions, objections, cold calling, closing and tonality"
+      }
+    ],
+    "links": [
+      {
+        "kind": "website",
+        "url": "https://www.instagram.com/jeremyleeminer/",
+        "label": "Instagram"
+      },
+      {
+        "kind": "website",
+        "url": "https://7thlevelhq.com",
+        "label": "7th Level"
+      }
+    ],
+    "focus": {
+      "domain": "sales and persuasion (NEPQ, neuro-emotional persuasion questions, problem-finding and discovery, tonality, cold calling and lead follow-up, handling and preventing objections, closing and commitment), sales psychology, training and managing sales teams, and building a career in sales",
+      "substance": "concrete sales substance",
+      "topics": [
+        "nepq",
+        "questions",
+        "objections",
+        "closing",
+        "cold-calling",
+        "tonality",
+        "discovery",
+        "follow-up",
+        "prospecting",
+        "psychology",
+        "sales-teams",
+        "sales-career"
+      ],
+      "audience": "a salesperson, closer, sales leader or founder who sells",
+      "xTerms": "(sales OR sell OR selling OR salesperson OR prospect OR prospects OR objection OR objections OR close OR closing OR questions OR tonality OR NEPQ OR calls OR leads OR commission OR buyer)",
+      "search": "playbooks on NEPQ questions, objections, tonality, cold calling and closing",
+      "sourcesLabel": "sales trainings, podcast interviews, articles and posts"
+    }
   }
 ]
