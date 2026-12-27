@@ -1950,5 +1950,54 @@
       "search": "playbooks on NEPQ questions, objections, tonality, cold calling and closing",
       "sourcesLabel": "sales trainings, podcast interviews, articles and posts"
     }
+  },
+  {
+    "slug": "kurtis-anderton",
+    "name": "Kurtis Anderton",
+    "x": "kurtispanderton",
+    "youtubeChannelQuery": "Kurtis Anderton",
+    "youtubeQueries": [
+      "Kurtis Anderton interview",
+      "Kurtis Anderton Agency Closers",
+      "Kurtis Anderton BAD Marketing sales",
+      "Kurtis Anderton Eddie Maalouf podcast",
+      "Kurtis Anderton Growth Lab Sessions",
+      "Kurtis Anderton agency sales podcast"
+    ],
+    "sites": [],
+    "links": [
+      {
+        "kind": "website",
+        "url": "https://www.instagram.com/kurtanderton/",
+        "label": "Instagram"
+      },
+      {
+        "kind": "website",
+        "url": "https://agencyclosers.life",
+        "label": "Agency Closers"
+      }
+    ],
+    "focus": {
+      "domain": "agency sales and growth (sales process and frameworks for marketing agencies, discovery and demos, pre-handling and handling objections, pricing and high-ticket retainers, offers and payment terms, booking calls and show rates, hiring and managing closers and setters, client retention), and scaling an agency",
+      "substance": "concrete agency sales substance",
+      "topics": [
+        "sales-process",
+        "objections",
+        "closing",
+        "retainers",
+        "offers",
+        "discovery",
+        "show-rates",
+        "setters",
+        "closers",
+        "sales-teams",
+        "client-retention",
+        "agencies"
+      ],
+      "audience": "an agency owner, closer or setter who sells services",
+      "xTerms": "(sales OR sell OR closer OR closers OR closing OR agency OR agencies OR retainer OR retainers OR objection OR objections OR prospect OR prospects OR calls OR setter OR offer OR clients OR pricing)",
+      "search": "playbooks on agency sales calls, objections, pricing, retainers and hiring closers",
+      "sourcesLabel": "sales trainings, call breakdowns, interviews and posts"
+    }
   }
 ]

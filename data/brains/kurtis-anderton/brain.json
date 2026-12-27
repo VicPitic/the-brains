@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "slug": "kurtis-anderton",
+  "name": "Kurtis Anderton",
+  "shortName": "Kurtis Anderton",
+  "tagline": "Founder of Agency Closers and former head of sales at BAD Marketing",
+  "role": "Founder",
+  "company": "Agency Closers",
+  "categories": [
+    "marketers",
+    "operators"
+  ],
+  "quote": {
+    "text": "You do not need a lot of lead flow. You need a better sales process.",
+    "sourceId": "yt-AzOSrLU-7Cs"
+  },
+  "topics": [
+    {
+      "id": "sales-calls-and-discovery",
+      "label": "Sales calls and discovery",
+      "summary": "Set the frame, question-stack up to profit, then pitch in three or four pillars with check-ins.",
+      "sampleQuestion": "How should I structure a 45-minute sales call for my agency?",
+      "sourceIds": [
+        "yt-V0oXLhCV2y4",
+        "yt-5oDnR8FsTp4",
+        "yt-gDGpasCCB_g",
+        "yt-ib23OL_wgZU",
+        "yt-CP0O9QZEHmg",
+        "yt-k6CHqmm-HL0",
+        "yt-bY2JKs1Zp1Q",
+        "yt-0-ibD25x-hA"
+      ]
+    },
+    {
+      "id": "pricing-and-retainers",
+      "label": "Pricing and retainers",
+      "summary": "Price by client size, pitch the highest package first, and charge more up front before a lower retainer.",
+      "sampleQuestion": "How do I raise my retainer without changing my deliverables?",
+      "sourceIds": [
+        "yt-g5dvBdJnZ_Q",
+        "yt-N958FGGgPS0",
+        "yt-GYb2JCE0mxc",
+        "yt-sGS8u3MSC-Y",
+        "yt-1vLtAT1H2Fg",
+        "yt-5hlVS5T-X4A",
+        "yt-B2cxDF5SsI8",
+        "yt-3LYGbAeZdaI"
+      ]
+    },
+    {
+      "id": "objections",
+      "label": "Pre-handling and handling objections",
+      "summary": "Resolve partner, price, past-agency and timeline objections in discovery, before the pitch.",
+      "sampleQuestion": "What do I say when a prospect needs to talk to their partner first?",
+      "sourceIds": [
+        "yt-vk5X7tVn7PU",
+        "yt-eGXRrSf22iQ",
+        "yt-ahuT_yuyyMQ",
+        "yt-2st6rk4GS6c",
+        "yt-V0oXLhCV2y4",
+        "yt-wSNWksUa080"
+      ]
+    },
+    {
+      "id": "booking-and-show-rates",
+      "label": "Booking calls and show rates",
+      "summary": "Call new leads within minutes, follow up by hand, and book demos for the same or next day.",
+      "sampleQuestion": "How do I get more booked leads to show up to my demo calls?",
+      "sourceIds": [
+        "yt-xekdk2f1CYs",
+        "yt-RF6Ab6VVHiQ",
+        "yt-77oo2shTyvo",
+        "yt-CP0O9QZEHmg",
+        "yt-Z3zn2Xl93i4",
+        "yt-g_0wwlkxEY0",
+        "yt-sdO8dioXsZs",
+        "yt-Hm7VQfKkIqM"
+      ]
+    },
+    {
+      "id": "hiring-and-managing-closers",
+      "label": "Hiring and managing closers",
+      "summary": "Hire for expertise and coachability, set realistic on-track earnings, and review calls every week.",
+      "sampleQuestion": "What should I pay a closer, and how do I test them before hiring?",
+      "sourceIds": [
+        "yt-VwjvYvse7N4",
+        "yt-k6CHqmm-HL0",
+        "yt-ib23OL_wgZU",
+        "yt-Z3zn2Xl93i4",
+        "yt-GsAr5T3dIpk",
+        "yt-yL74vUJZmUs",
+        "yt-TWPoK00dJhA"
+      ]
+    },
+    {
+      "id": "scaling-and-retention",
+      "label": "Scaling and client retention",
+      "summary": "Fix cash or fulfillment one at a time, keep selling at capacity, and solve the client's next problem.",
+      "sampleQuestion": "We're at capacity. Should I pause sales until I can hire?",
+      "sourceIds": [
+        "yt-Y8zOkmMxIPs",
+        "yt-_rz_Ae7WUgo",
+        "yt-AzOSrLU-7Cs",
+        "yt-b6iHBDfUEqo",
+        "yt-5hlVS5T-X4A",
+        "yt-Q7c15gmxNZA",
+        "yt-Z48KdL20QJg",
+        "yt-Pnd2W1kixB0"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "text": "Pre-handle objections in discovery. If you get a price objection, you did not go deep enough.",
+      "sourceIds": [
+        "yt-V0oXLhCV2y4",
+        "yt-eGXRrSf22iQ",
+        "yt-vk5X7tVn7PU"
+      ]
+    },
+    {
+      "text": "Always ask for the biggest price first, then work your way down.",
+      "sourceIds": [
+        "yt-GYb2JCE0mxc",
+        "yt-sGS8u3MSC-Y",
+        "yt-5oDnR8FsTp4"
+      ]
+    },
+    {
+      "text": "Fix the sales process before adding leads. More volume won't repair a broken system.",
+      "sourceIds": [
+        "yt-TWPoK00dJhA",
+        "yt-AzOSrLU-7Cs",
+        "yt-b6iHBDfUEqo"
+      ]
+    },
+    {
+      "text": "Never shut off acquisition. At capacity, sell a paid waitlist and use the cash to hire.",
+      "sourceIds": [
+        "yt-Y8zOkmMxIPs",
+        "yt-_rz_Ae7WUgo",
+        "yt-AzOSrLU-7Cs"
+      ]
+    },
+    {
+      "text": "Solve your client's next problem before they realize it's going to be their problem.",
+      "sourceIds": [
+        "yt-5hlVS5T-X4A",
+        "yt-GYb2JCE0mxc",
+        "yt-g5dvBdJnZ_Q"
+      ]
+    }
+  ],
+  "sampleQA": [
+    {
+      "question": "How do I stop prospects from saying \"I need to talk to my partner\" at the end of the call?",
+      "answer": [
+        {
+          "text": "Bring it up in discovery. Start with easy questions about the team and work up to whether there is a partner or spouse.",
+          "sourceIds": [
+            "yt-vk5X7tVn7PU"
+          ]
+        },
+        {
+          "text": "Ask whether the partner knows about the call, has discussed the problem and has agreed on a budget.",
+          "sourceIds": [
+            "yt-ahuT_yuyyMQ",
+            "yt-ib23OL_wgZU"
+          ]
+        },
+        {
+          "text": "Get the prospect to say those answers out loud, then use that logic at the close.",
+          "sourceIds": [
+            "yt-vk5X7tVn7PU"
+          ]
+        },
+        {
+          "text": "If you run intro calls, tell the prospect to bring everyone involved in the decision to the demo.",
+          "sourceIds": [
+            "yt-g_0wwlkxEY0"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Should I sell paid-in-fulls or monthly retainers?",
+      "answer": [
+        {
+          "text": "Favor recurring retainers. If you only sell paid-in-fulls, one bad month can leave you with no revenue.",
+          "sourceIds": [
+            "yt-g5dvBdJnZ_Q",
+            "yt-N958FGGgPS0"
+          ]
+        },
+        {
+          "text": "To get cash sooner, charge more for the first one to three months, then step down. One example is $5K a month for 90 days, then $2K a month.",
+          "sourceIds": [
+            "yt-N958FGGgPS0",
+            "yt-Y8zOkmMxIPs"
+          ]
+        },
+        {
+          "text": "If you need to fund ads, aim for about half paid-in-full to cover ad spend and half monthly recurring revenue.",
+          "sourceIds": [
+            "yt-bY2JKs1Zp1Q",
+            "yt-g5dvBdJnZ_Q"
+          ]
+        },
+        {
+          "text": "Make any paid-in-full term at least as long as your usual churn point, so you have time to deliver results.",
+          "sourceIds": [
+            "yt-GYb2JCE0mxc",
+            "yt-g5dvBdJnZ_Q"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What should I pay a closer, and how do I pick the right one?",
+      "answer": [
+        {
+          "text": "Agencies need on-track earnings of at least $10K a month, backed by enough leads and booked meetings to make that number real.",
+          "sourceIds": [
+            "yt-VwjvYvse7N4"
+          ]
+        },
+        {
+          "text": "Commission of 12-20% is common for agencies. Pay a higher percentage when there are fewer meetings on the calendar.",
+          "sourceIds": [
+            "yt-VwjvYvse7N4"
+          ]
+        },
+        {
+          "text": "Hire first for expertise in what you sell, because sales is easier to teach than expertise.",
+          "sourceIds": [
+            "yt-k6CHqmm-HL0",
+            "yt-ib23OL_wgZU"
+          ]
+        },
+        {
+          "text": "Test coachability with a 15-minute role play, give feedback, then run it again. If they can't apply the feedback, don't hire them.",
+          "sourceIds": [
+            "yt-ib23OL_wgZU"
+          ]
+        }
+      ]
+    }
+  ],
+  "featuredSourceIds": [
+    "yt-V0oXLhCV2y4",
+    "yt-vk5X7tVn7PU",
+    "yt-g5dvBdJnZ_Q",
+    "yt-b6iHBDfUEqo",
+    "yt-GYb2JCE0mxc",
+    "yt-k6CHqmm-HL0"
+  ],
+  "avatar": {
+    "photo": "photo.jpg",
+    "remoteUrl": "https://pbs.twimg.com/profile_images/1936644272004173824/NN7VtS1f_400x400.jpg",
+    "alt": "Photo of Kurtis Anderton"
+  },
+  "links": [
+    {
+      "kind": "x",
+      "url": "https://x.com/kurtispanderton",
+      "label": "@kurtispanderton"
+    },
+    {
+      "kind": "youtube",
+      "url": "https://www.youtube.com/@kurtanderton"
+    },
+    {
+      "kind": "website",
+      "url": "https://www.instagram.com/kurtanderton/",
+      "label": "Instagram"
+    },
+    {
+      "kind": "website",
+      "url": "https://agencyclosers.life",
+      "label": "Agency Closers"
+    }
+  ],
+  "followers": {
+    "youtube": 779,
+    "asOf": "2026-12-27"
+  },
+  "claim": {
+    "status": "unofficial"
+  },
+  "stats": {
+    "longFormCount": 48,
+    "xPostCount": 0,
+    "linkedinPostCount": 0,
+    "byType": {
+      "x_post": 0,
+      "linkedin_post": 0,
+      "x_article": 0,
+      "youtube": 48,
+      "podcast": 0,
+      "essay": 0
+    },
+    "transcriptMinutes": 1218,
+    "dateRange": {
+      "from": "2024-10",
+      "to": "2026-11"
+    }
+  },
+  "createdAt": "2026-12-27T07:42:02.713Z",
+  "updatedAt": "2026-12-27T07:42:02.713Z",
+  "sources": [
+    {
+      "id": "yt-N958FGGgPS0",
+      "type": "youtube",
+      "title": "Retainers vs paid-in-fulls: a higher-priced first term that steps down to a lower monthly fee",
+      "url": "https://www.youtube.com/watch?v=N958FGGgPS0",
+      "publishedAt": "2026-11-09",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 716,
+      "views": 635,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Kurtis Anderton argues agencies shouldn't rely on paid-in-fulls. Instead, charge a higher price for the first 1-3 months, then drop to a lower ongoing retainer. This brings in cash up front for ads wh"
+    },
+    {
+      "id": "yt-vk5X7tVn7PU",
+      "type": "youtube",
+      "title": "How to pre-handle agency sales objections: partner, competitors, burnt, price, timeline, performance-only",
+      "url": "https://www.youtube.com/watch?v=vk5X7tVn7PU",
+      "publishedAt": "2026-11-04",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2377,
+      "views": 601,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Kurtis Anderton argues the best closers remove objections in discovery before pitching. He gives question stacks and talk tracks for partner/spouse, shopping around, bad past agencies, price, timeline"
+    },
+    {
+      "id": "yt-Y8zOkmMxIPs",
+      "type": "youtube",
+      "title": "How to scale an agency: fix cash or fulfillment, using a $10K month-one pricing model",
+      "url": "https://www.youtube.com/watch?v=Y8zOkmMxIPs",
+      "publishedAt": "2026-10-30",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 672,
+      "views": 334,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "Kurtis Anderton says agencies face two constraints, cash (marketing and sales) and fulfillment (ops and hiring), and should fix one at a time. He shows repricing a $6K/month retainer to $10K then $4.5"
+    },
+    {
+      "id": "yt-g5dvBdJnZ_Q",
+      "type": "youtube",
+      "title": "Agency pricing: how Kurtis Anderton charges with retainers, paid-in-fulls and performance",
+      "url": "https://www.youtube.com/watch?v=g5dvBdJnZ_Q",
+      "publishedAt": "2026-10-28",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2563,
+      "views": 529,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Anderton compares paid-in-full, quarterly, performance and retainer models. He favors high-ticket recurring retainers because they compound, uses a big paid-in-full pitch to anchor the monthly price, "
+    },
+    {
+      "id": "yt-Z3zn2Xl93i4",
+      "type": "youtube",
+      "title": "How Kurtis Anderton took an agency from $398K to $716K cash collected in 80 days",
+      "url": "https://www.youtube.com/watch?v=Z3zn2Xl93i4",
+      "publishedAt": "2026-10-25",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 949,
+      "views": 396,
+      "topicIds": [
+        "booking-and-show-rates",
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "Anderton says a client grew without changing lead flow, funnel, niche or (at first) closers. The levers: one B2B sales framework for every rep, a pre-call show-rate SOP, frequent training with call re"
+    },
+    {
+      "id": "yt-eGXRrSf22iQ",
+      "type": "youtube",
+      "title": "Objection handling for agency sales: Kurtis Anderton's \"what do you mean, this or that, logic stack\" method",
+      "url": "https://www.youtube.com/watch?v=eGXRrSf22iQ",
+      "publishedAt": "2026-10-21",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 3083,
+      "views": 575,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Anderton argues most objections are smoke screens for distrust, best pre-handled in discovery. His three steps: ask \"what do you mean\", force a this-or-that choice, then logic-stack rapid yeses and as"
+    },
+    {
+      "id": "yt-Z48KdL20QJg",
+      "type": "youtube",
+      "title": "How Kurtis Anderton restructured his retainer for more upfront cash and LTV (Founder Update)",
+      "url": "https://www.youtube.com/watch?v=Z48KdL20QJg",
+      "publishedAt": "2026-10-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 992,
+      "views": 178,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "Anderton explains lowering his monthly retainer and adding an upfront fee to stop top-tier clients downgrading, raising prices after a 65% close rate, simplifying his ad funnel, and dropping a failed "
+    },
+    {
+      "id": "yt-r_OAQl-gyWQ",
+      "type": "youtube",
+      "title": "How Agency Closers scales agencies: offer and pricing first, then sales process, then lead gen",
+      "url": "https://www.youtube.com/watch?v=r_OAQl-gyWQ",
+      "publishedAt": "2026-10-12",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 779,
+      "views": 794,
+      "topicIds": [],
+      "excerpt": "Kurtis Anderton describes his background and his three-lever method: rework the offer and payment model to charge more, dial in the sales process, then scale lead gen and ad spend. He cites client ret"
+    },
+    {
+      "id": "yt-sdO8dioXsZs",
+      "type": "youtube",
+      "title": "How Kurtis Anderton turns short-form content and YouTube into booked calls and DM sales for agencies",
+      "url": "https://www.youtube.com/watch?v=sdO8dioXsZs",
+      "publishedAt": "2026-09-17",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 4134,
+      "views": 3789,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Anderton's organic funnel: raw, high-volume reels push viewers by DM to free YouTube trainings, which build trust and drive call bookings. He covers offer clarity, call-to-action placement, manual DM "
+    },
+    {
+      "id": "yt-5hlVS5T-X4A",
+      "type": "youtube",
+      "title": "How to charge $10K+ a month: premium experience, solve the next problem, repeatable sales process",
+      "url": "https://www.youtube.com/watch?v=5hlVS5T-X4A",
+      "publishedAt": "2026-07-30",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 717,
+      "views": 521,
+      "topicIds": [
+        "pricing-and-retainers",
+        "scaling-and-retention"
+      ],
+      "excerpt": "Anderton argues high agency prices come from three things: a five-star client experience that beats expectations, solving the client's next problem before it causes churn, and a repeatable sales proce"
+    },
+    {
+      "id": "yt-V0oXLhCV2y4",
+      "type": "youtube",
+      "title": "Agency sales framework: frame, deep discovery, pre-handle objections, pillar pitch",
+      "url": "https://www.youtube.com/watch?v=V0oXLhCV2y4",
+      "publishedAt": "2026-07-27",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1641,
+      "views": 1463,
+      "topicIds": [
+        "sales-calls-and-discovery",
+        "objections"
+      ],
+      "excerpt": "Kurtis Anderton walks through his B2B agency sales framework: set the call frame, question-stack from marketing to profit, cover agency, partner and timeline objections in discovery, then skip the rec"
+    },
+    {
+      "id": "yt-GYb2JCE0mxc",
+      "type": "youtube",
+      "title": "How Kurtis Anderton took agency retainers from $4.3k to $30k a month with authority-first selling",
+      "url": "https://www.youtube.com/watch?v=GYb2JCE0mxc",
+      "publishedAt": "2026-07-13",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2784,
+      "views": 5000,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Anderton's keynote on charging higher retainers: open calls by setting the frame, run deep pain-focused discovery on marketing and metrics, then ask for the highest price first and step down. Also cov"
+    },
+    {
+      "id": "yt-c0nK1ZI_wYI",
+      "type": "youtube",
+      "title": "How to grow an agency without burnout: gratitude, the right vehicle and a detailed 10-year vision",
+      "url": "https://www.youtube.com/watch?v=c0nK1ZI_wYI",
+      "publishedAt": "2026-07-09",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1415,
+      "views": 295,
+      "topicIds": [],
+      "excerpt": "Kurtis Anderton argues mindset is the big unlock for agency owners and closers: practise daily gratitude, be in a business model that can reach your target, and map a detailed, costed dream life. That"
+    },
+    {
+      "id": "yt-bY2JKs1Zp1Q",
+      "type": "youtube",
+      "title": "How an email e-com agency went from $35K to $312K a month: sales process, pricing and offer changes",
+      "url": "https://www.youtube.com/watch?v=bY2JKs1Zp1Q",
+      "publishedAt": "2026-06-04",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 572,
+      "views": 397,
+      "topicIds": [
+        "sales-calls-and-discovery"
+      ],
+      "excerpt": "Kurtis Anderton (name apparently mis-transcribed as \"Chris Stanton\") credits three changes for an email agency's growth in under 6 months: a repeatable 45-minute sales framework, higher retainers with"
+    },
+    {
+      "id": "yt-b6iHBDfUEqo",
+      "type": "youtube",
+      "title": "How agencies scale past $200K a month: sticky service, sales-first process, high-ticket pricing, paid plus social",
+      "url": "https://www.youtube.com/watch?v=b6iHBDfUEqo",
+      "publishedAt": "2026-05-25",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2297,
+      "views": 659,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "Anderton's full course on agency growth: build a service clients can't leave, fix a repeatable sales process before adding leads, charge high-ticket retainers, and pair Meta paid ads with an organic s"
+    },
+    {
+      "id": "yt-Hm7VQfKkIqM",
+      "type": "youtube",
+      "title": "AI in agency sales: why Kurtis Anderton doubles down on human interaction to win trust",
+      "url": "https://www.youtube.com/watch?v=Hm7VQfKkIqM",
+      "publishedAt": "2026-04-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 607,
+      "views": 88,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Anderton argues AI is collapsing online trust, so agencies that automate sales will lose. He recommends a human, white-glove sales process: personal voice notes and videos, authentic calls, and bottom"
+    },
+    {
+      "id": "yt-AzOSrLU-7Cs",
+      "type": "youtube",
+      "title": "How Kurtis Anderton helped grow Bad Marketing from $400K to almost $2M a month with sales first",
+      "url": "https://www.youtube.com/watch?v=AzOSrLU-7Cs",
+      "publishedAt": "2026-04-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 854,
+      "views": 4313,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "Anderton argues agencies stall for lack of a repeatable sales process, not leads. He covers attracting with what the market wants and selling what it needs, high-ticket pricing tiers, the pricing-to-t"
+    },
+    {
+      "id": "yt-B2cxDF5SsI8",
+      "type": "youtube",
+      "title": "How Kurtis Anderton has agencies land high-ticket retainers: pricing, mindset, framework, targeting",
+      "url": "https://www.youtube.com/watch?v=B2cxDF5SsI8",
+      "publishedAt": "2026-04-10",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 735,
+      "views": 416,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Kurtis Anderton argues agencies should raise prices to fund better talent, results and clients. He covers building belief through action, matching price to the promise, using an agency-specific B2B sa"
+    },
+    {
+      "id": "yt-1JXlg1UoTwI",
+      "type": "youtube",
+      "title": "How Kurtis Anderton moved Agency Closers from a lifestyle business to aggressive scaling",
+      "url": "https://www.youtube.com/watch?v=1JXlg1UoTwI",
+      "publishedAt": "2026-02-22",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1111,
+      "views": 91,
+      "topicIds": [],
+      "excerpt": "Kurtis recounts running a mostly solo, DM-sales lifestyle business, then deciding to scale: hiring a sales director to take over calls, setting bigger goals, and taking more risk. He urges agency owne"
+    },
+    {
+      "id": "yt-VwjvYvse7N4",
+      "type": "youtube",
+      "title": "How to attract elite high-ticket closers: OTE floors, commission, lifestyle and status",
+      "url": "https://www.youtube.com/watch?v=VwjvYvse7N4",
+      "publishedAt": "2026-02-16",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 576,
+      "views": 95,
+      "topicIds": [
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "Top closers won't join an average offer. Kurtis Anderton sets on-track earnings floors (10K a month for agencies, 15K for info), explains how commission should scale with lead flow, and names what clo"
+    },
+    {
+      "id": "yt-gDGpasCCB_g",
+      "type": "youtube",
+      "title": "Ecom agency sales framework: how to one-call close high-ticket retainers",
+      "url": "https://www.youtube.com/watch?v=gDGpasCCB_g",
+      "publishedAt": "2026-02-13",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2069,
+      "views": 433,
+      "topicIds": [
+        "sales-calls-and-discovery"
+      ],
+      "excerpt": "Kurtis Anderton walks through his sales framework for ecom agencies: set an authoritative frame, question-stack through metrics, current agency, partners, timeline and goals to pre-handle objections, "
+    },
+    {
+      "id": "yt-tQWPYqM6GZQ",
+      "type": "youtube",
+      "title": "What Kurtis Anderton learned from BAD Marketing's Eddie Maalouf: speed, bigger bets, negotiation",
+      "url": "https://www.youtube.com/watch?v=tQWPYqM6GZQ",
+      "publishedAt": "2025-12-16",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 615,
+      "views": 161,
+      "topicIds": [],
+      "excerpt": "Anderton recaps lessons from working with BAD Marketing CEO Eddie Maalouf: execute fast and fail fast, play a bigger game, set your own rules for deals, treat sales and negotiation as the key skill, a"
+    },
+    {
+      "id": "yt-3B2kH-ROIaE",
+      "type": "youtube",
+      "title": "How Kurtis Anderton traded his own businesses for a sales job, then partnered with Eddie Maalouf",
+      "url": "https://www.youtube.com/watch?v=3B2kH-ROIaE",
+      "publishedAt": "2025-12-13",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2428,
+      "views": 217,
+      "topicIds": [],
+      "excerpt": "A vlog from a trip to Bad Marketing in which Anderton explains why he shut down his e-com brand and agency to work there: to build skill, SOPs and a network before launching Agency Closers. He advises"
+    },
+    {
+      "id": "yt-Q7c15gmxNZA",
+      "type": "youtube",
+      "title": "CSM authority: how Kurtis Anderton has account managers set expectations and run client calls",
+      "url": "https://www.youtube.com/watch?v=Q7c15gmxNZA",
+      "publishedAt": "2025-11-08",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2729,
+      "views": 328,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "A training for account managers and CSMs on holding authority with clients: speak first, open every call with an agenda, state requirements as non-negotiables, defer interruptions and hold clients to "
+    },
+    {
+      "id": "yt-Pnd2W1kixB0",
+      "type": "youtube",
+      "title": "How Kurtis Anderton works live events and finds business constraints after Hormozi's workshop",
+      "url": "https://www.youtube.com/watch?v=Pnd2W1kixB0",
+      "publishedAt": "2025-11-02",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1790,
+      "views": 837,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "A Vegas vlog where Anderton coaches building authority and connection on sales calls, advises setting activity targets above the cash goal, and networks at events without pitching. He recaps Hormozi's"
+    },
+    {
+      "id": "yt-_rz_Ae7WUgo",
+      "type": "youtube",
+      "title": "Sales waitlists: how agencies keep selling when fulfillment hits capacity",
+      "url": "https://www.youtube.com/watch?v=_rz_Ae7WUgo",
+      "publishedAt": "2025-10-28",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 632,
+      "views": 124,
+      "topicIds": [
+        "scaling-and-retention"
+      ],
+      "excerpt": "Anderton argues agency sales should never stop. When fulfillment nears capacity, sell onto a waitlist: it creates real urgency and trust, buys time to hire and train, and lets new cash fund the next t"
+    },
+    {
+      "id": "yt-xekdk2f1CYs",
+      "type": "youtube",
+      "title": "Setter framework: how Kurtis Anderton books agency demos that show",
+      "url": "https://www.youtube.com/watch?v=xekdk2f1CYs",
+      "publishedAt": "2025-09-10",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1338,
+      "views": 548,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Anderton's set-call playbook for agencies: call new leads fast, open with authority and no small talk, qualify surface-level on service fit, money and business partner, then assume the booking with tw"
+    },
+    {
+      "id": "yt-sGS8u3MSC-Y",
+      "type": "youtube",
+      "title": "How to charge higher agency retainers without changing deliverables",
+      "url": "https://www.youtube.com/watch?v=sGS8u3MSC-Y",
+      "publishedAt": "2025-09-03",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 885,
+      "views": 196,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Kurtis Anderton argues agencies can raise retainers with the same deliverables by knowing what's possible, projecting authority, serving bigger businesses and asking for more. He gives two methods: pi"
+    },
+    {
+      "id": "yt-ib23OL_wgZU",
+      "type": "youtube",
+      "title": "Authority-first selling: how Kurtis Anderton runs agency sales calls to close more and charge higher",
+      "url": "https://www.youtube.com/watch?v=ib23OL_wgZU",
+      "publishedAt": "2025-07-07",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2771,
+      "views": 342,
+      "topicIds": [
+        "sales-calls-and-discovery",
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "Kurtis Anderton argues agencies have an authority problem, not a lead problem. He walks through his call framework: set the frame, dig deep into metrics, past agencies, timeline and partners to pre-ha"
+    },
+    {
+      "id": "yt-2st6rk4GS6c",
+      "type": "youtube",
+      "title": "Timeline objections: how Kurtis Anderton gets agency prospects to pay now when they want to start later",
+      "url": "https://www.youtube.com/watch?v=2st6rk4GS6c",
+      "publishedAt": "2025-07-05",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 497,
+      "views": 121,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Anderton handles \"I need a week or a month\" by tying the start date to the prospect's own goal and the onboarding lead time. For longer delays, he takes payment now to lock an onboarding spot and star"
+    },
+    {
+      "id": "yt-g_0wwlkxEY0",
+      "type": "youtube",
+      "title": "How Kurtis Anderton coaches a closer whose intro calls stall: fix energy, assume the demo",
+      "url": "https://www.youtube.com/watch?v=g_0wwlkxEY0",
+      "publishedAt": "2025-07-02",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 767,
+      "views": 113,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "In a 1:1 coaching call, Kurtis tells an agency closer that pushback on intro calls likely comes partly from her own lost conviction, not just the leads. He advises being challenging and detached, keep"
+    },
+    {
+      "id": "yt-TWPoK00dJhA",
+      "type": "youtube",
+      "title": "How Kurtis Anderton fixes agency sales with one repeatable closer framework",
+      "url": "https://www.youtube.com/watch?v=TWPoK00dJhA",
+      "publishedAt": "2025-06-30",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1335,
+      "views": 1365,
+      "topicIds": [
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "Anderton argues most agencies have a sales problem, not a lead problem. The fix is one repeatable call process built on authority, weekly call reviews and trainings for closers, follow-up, and higher "
+    },
+    {
+      "id": "yt-UWZpsJtnXh8",
+      "type": "youtube",
+      "title": "The five-star resort frame: how to run B2B agency sales calls with authority and detachment",
+      "url": "https://www.youtube.com/watch?v=UWZpsJtnXh8",
+      "publishedAt": "2025-05-26",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 694,
+      "views": 116,
+      "topicIds": [],
+      "excerpt": "Anderton frames an agency sales process as a five-star experience with strict standards: lead the call, qualify prospects, refuse price negotiation, and act as the expert rather than a friend. Outcome"
+    },
+    {
+      "id": "yt-GsAr5T3dIpk",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs call reviews and closer placement at Agency Closers",
+      "url": "https://www.youtube.com/watch?v=GsAr5T3dIpk",
+      "publishedAt": "2025-05-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1117,
+      "views": 54,
+      "topicIds": [
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "A behind-the-scenes vlog where Anderton covers Agency Closers' placement service and his weekly Loom call reviews. He shows how he coaches closers: keep control when a prospect takes a phone call, avo"
+    },
+    {
+      "id": "yt-ahuT_yuyyMQ",
+      "type": "youtube",
+      "title": "Objection prevention: Kurtis Anderton's deep-discovery method for B2B agency sales calls",
+      "url": "https://www.youtube.com/watch?v=ahuT_yuyyMQ",
+      "publishedAt": "2025-05-14",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1264,
+      "views": 198,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Anderton argues the best B2B closers prevent objections rather than handle them. Deep discovery on finances, past agencies, decision-makers and timeline heads off price, agency, partner, spouse, timin"
+    },
+    {
+      "id": "yt-yL74vUJZmUs",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs a closer's day: call prep, call reviews, and walking from bad-fit deals",
+      "url": "https://www.youtube.com/watch?v=yL74vUJZmUs",
+      "publishedAt": "2025-05-12",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1333,
+      "views": 100,
+      "topicIds": [
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "A day-in-the-life from closing at BAD Marketing and coaching agency sales teams. It covers call prep, daily call reviews, protecting your process by turning away bad-fit prospects, charging more, and "
+    },
+    {
+      "id": "yt-RF6Ab6VVHiQ",
+      "type": "youtube",
+      "title": "The white glove sales process: how Bad Marketing gets agency prospects to show up and close",
+      "url": "https://www.youtube.com/watch?v=RF6Ab6VVHiQ",
+      "publishedAt": "2025-05-09",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 686,
+      "views": 137,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Kurtis Anderton argues agencies should treat prospects like five-star hotel guests: manual speed-to-lead calls, setter-booked meetings, personal confirmations and a framework-led close. He cites Bad M"
+    },
+    {
+      "id": "yt-wSNWksUa080",
+      "type": "youtube",
+      "title": "Sales call control: how closer Josh reclaimed a call from an aggressive prospect",
+      "url": "https://www.youtube.com/watch?v=wSNWksUa080",
+      "publishedAt": "2025-05-07",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 254,
+      "topicIds": [
+        "objections"
+      ],
+      "excerpt": "Kurtis Anderton breaks down a clip of closer Josh holding frame when a prospect demands he skip discovery. Josh explained why the questions matter, told a client story with numbers, kept talking over "
+    },
+    {
+      "id": "yt-kjRgbpbep1Q",
+      "type": "youtube",
+      "title": "Money mindset: how Kurtis Anderton earns big without scarcity-driven stress",
+      "url": "https://www.youtube.com/watch?v=kjRgbpbep1Q",
+      "publishedAt": "2025-03-21",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 2089,
+      "views": 126,
+      "topicIds": [],
+      "excerpt": "Anderton argues that stress at higher income comes from scarcity and hustle habits. His fix has three parts: gratitude for where you are now, the right vehicle for your income goal, and a specific, co"
+    },
+    {
+      "id": "yt-0-ibD25x-hA",
+      "type": "youtube",
+      "title": "Sales call review: cut mid-discovery coaching and diagnose the whole business before pitching SEO",
+      "url": "https://www.youtube.com/watch?v=0-ibD25x-hA",
+      "publishedAt": "2025-02-10",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 370,
+      "topicIds": [
+        "sales-calls-and-discovery"
+      ],
+      "excerpt": "Kurtis Anderton reviews a closer's SEO sales call. He says to stop coaching the prospect during discovery, dig into the whole business like a doctor (metrics, past agencies, partners, timeline, real p"
+    },
+    {
+      "id": "yt-1vLtAT1H2Fg",
+      "type": "youtube",
+      "title": "How Kurtis Anderton closes bigger retainers: ask high first, build authority through discovery",
+      "url": "https://www.youtube.com/watch?v=1vLtAT1H2Fg",
+      "publishedAt": "2024-12-06",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 664,
+      "views": 83,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Anderton's approach to raising agency retainers: actually ask for more, earn authority with better discovery questions, confirm buy-in, then quote a higher test price before the normal one, with a rar"
+    },
+    {
+      "id": "yt-5oDnR8FsTp4",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs agency demo calls: frame, deep discovery, pitch pillars and price-high closing",
+      "url": "https://www.youtube.com/watch?v=5oDnR8FsTp4",
+      "publishedAt": "2024-11-27",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1971,
+      "views": 1078,
+      "topicIds": [
+        "sales-calls-and-discovery"
+      ],
+      "excerpt": "Anderton lays out his demo-call framework for marketing agencies: take control in the intro, spend about 70% of the call on discovery (metrics, current agency, team, timeline, goals), pitch in tied-do"
+    },
+    {
+      "id": "yt-77oo2shTyvo",
+      "type": "youtube",
+      "title": "How BAD Marketing sells: manual setter touches, live audit calls and price priming",
+      "url": "https://www.youtube.com/watch?v=77oo2shTyvo",
+      "publishedAt": "2024-11-24",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 3810,
+      "views": 89,
+      "topicIds": [
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Kurtis Anderton, a lead closer at BAD Marketing, maps the agency's sales flow. Setters vet leads and manually text and call them to lift show rates. Discovery sets a rough price, and audits are presen"
+    },
+    {
+      "id": "yt-7C1T7LxIeqY",
+      "type": "youtube",
+      "title": "Elite closer mindset: authority plus abundance, per Kurtis Anderton",
+      "url": "https://www.youtube.com/watch?v=7C1T7LxIeqY",
+      "publishedAt": "2024-11-24",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 437,
+      "topicIds": [],
+      "excerpt": "Anderton names two mindset principles for closing in agency sales. Build authority by knowing your service and the prospect's business better than anyone, and believe there will always be another deal"
+    },
+    {
+      "id": "yt-3LYGbAeZdaI",
+      "type": "youtube",
+      "title": "How to collect more cash per sales call: price off the prospect's profit and current agency spend",
+      "url": "https://www.youtube.com/watch?v=3LYGbAeZdaI",
+      "publishedAt": "2024-11-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 282,
+      "topicIds": [
+        "pricing-and-retainers"
+      ],
+      "excerpt": "Kurtis Anderton shows how to use deep discovery (net profit, current agency fees) to quote the same service higher, such as $7,500 instead of $4,500. If the price is too high, step down or remove an e"
+    },
+    {
+      "id": "yt-CP0O9QZEHmg",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs a sales framework built for consistent $100-150K months in new cash",
+      "url": "https://www.youtube.com/watch?v=CP0O9QZEHmg",
+      "publishedAt": "2024-11-20",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 4901,
+      "views": 129,
+      "topicIds": [
+        "sales-calls-and-discovery",
+        "booking-and-show-rates"
+      ],
+      "excerpt": "Anderton walks through his agency sales system: manual speed-to-lead and iMessage follow-up to lift show rates, a checklist-style closer framework where deep discovery prevents objections, a pitch tie"
+    },
+    {
+      "id": "yt-Ug0s_5IXews",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs agency sales calls to collect $100k/month in new cash",
+      "url": "https://www.youtube.com/watch?v=Ug0s_5IXews",
+      "publishedAt": "2024-10-06",
+      "outlet": "Kurtis Anderton",
+      "durationSec": 1532,
+      "views": 293,
+      "topicIds": [],
+      "excerpt": "Anderton outlines his agency closer framework: set an expert frame, dissect the prospect's unit economics, marketing spend and past agencies, pre-handle partner and timeline objections, then tailor th"
+    },
+    {
+      "id": "yt-k6CHqmm-HL0",
+      "type": "youtube",
+      "title": "How Kurtis Anderton runs agency sales: frameworks, discovery, price testing and closer hiring",
+      "url": "https://www.youtube.com/watch?v=k6CHqmm-HL0",
+      "publishedAt": "2025-05-13",
+      "outlet": "Jowau",
+      "durationSec": 4257,
+      "views": 1617,
+      "topicIds": [
+        "sales-calls-and-discovery",
+        "hiring-and-managing-closers"
+      ],
+      "excerpt": "Anderton treats agency sales like an SOP: lead with authority instead of rapport, dig deep into prospect metrics in discovery, set conservative expectations, and keep control of the call. He also cove"
+    }
+  ],
+  "mcp": {
+    "url": "https://mcp.brains.ceo/kurtis-anderton/mcp",
+    "serverName": "kurtis-anderton-brain",
+    "auth": "none",
+    "tools": [
+      {
+        "name": "search_brain",
+        "description": "Search Kurtis Anderton's playbooks on agency sales calls, objections, pricing, retainers and hiring closers.",
+        "readOnly": true
+      },
+      {
+        "name": "list_sources",
+        "description": "List every source in Kurtis Anderton's brain, with links.",
+        "readOnly": true
+      }
+    ]
+  }
+}

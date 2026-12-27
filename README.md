@@ -12,7 +12,7 @@ Add one to Claude, Cursor, ChatGPT or Codex. Every answer cites its source.
 [**brains.ceo**](https://brains.ceo) · [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml) · [How it works](#how-it-works) · [Run your own](#run-it-yourself)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff0083.svg)](LICENSE)
-[![Brains](https://img.shields.io/badge/brains-75-202020.svg)](https://brains.ceo)
+[![Brains](https://img.shields.io/badge/brains-76-202020.svg)](https://brains.ceo)
 [![MCP](https://img.shields.io/badge/MCP-streamable%20HTTP%20%2B%20OAuth-4a4a4a.svg)](https://modelcontextprotocol.io)
 
 <img src="docs/assets/home.png" alt="The Brains directory" width="900">
@@ -136,6 +136,7 @@ A roundtable puts a few people on one topic behind one connector, like `https://
 | [Fred Jean-Bart](https://brains.ceo/fred-jean-bart) | Co-founder and CEO of Performance Partners, an affiliate agency for DTC brands. **Affiliate brain**: recruiting top affiliates, deal structures, running a program and growing an agency | 59 | 80 | 10 |
 | [Dudu](https://brains.ceo/dudufolio) | Maker of Toolfolio, Macfolio and Shotbase (@dudufolio). Building distribution before product, directories, affiliate income, design and landing pages | 12 | 174 | n/a |
 | [Jeremy Miner](https://brains.ceo/jeremy-miner) | Founder of 7th Level and creator of NEPQ. **Sales brain**: discovery questions, preventing objections, tonality, cold calling, follow-up and sales careers | 57 | 167 | 29 |
+| [Kurtis Anderton](https://brains.ceo/kurtis-anderton) | Founder of Agency Closers, former head of sales at BAD Marketing. **Agency sales brain**: sales calls, pre-handling objections, pricing and retainers, show rates and hiring closers | 48 | n/a | 20 |
 
 Missing someone? [Request a brain](https://github.com/VicPitic/the-brains/issues/new?template=request-a-brain.yml). The most-requested ones get built first.
 
